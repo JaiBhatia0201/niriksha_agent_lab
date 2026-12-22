@@ -25,13 +25,13 @@ Build a **framework-agnostic, reliable Agentic AI engine** for **Niriksha** wher
 ## 3. Non-Negotiable Architecture & Integration Constraints
 Because everything built in `niriksha_agent_lab` will eventually integrate surgically back into `EkamVistar_Niriksha/ai_service`:
 1. **Agentic Decisions, Deterministic Math:** Agents reason, search, choose tools, and verify — **Python tools do all arithmetic**. Never let an LLM compute ratios or sums in prose.
-2. **Respect Original Niriksha Infrastructure Contracts (CRITICAL: RUNPOD-ONLY IN PRODUCTION):**
-   - **Production LLM Constraint:** Senior directive in production Niriksha is **RunPod `Qwen/Qwen3-VL-8B-Instruct` ONLY** (do NOT rely on Gemini being available in production unless explicitly approved later).
-   - **Hard Physics Envelope (`RunPodBudgetGuard` enforced in Sandbox from Day 1):**
-     - Context window `<= 8,192` tokens (`input <= 5,500`, `output <= 900` — comfortably below RunPod's `1,024` output cap so JSON never truncates).
-     - Max `1` cropped/resized PNG (`<= 1024px` long edge) per vision micro-turn.
-     - Explicit LangGraph Python tool routing + compact JSON schemas (no reliance on multi-tool OpenAI `tools=[...]` function-calling loops).
-     - Concurrency `<= 2` (`asyncio.Semaphore(2)`).
-   - **Sandbox Free Models:** Use free-tier APIs (Google AI Studio Free `gemini-2.5-flash`, OpenRouter Free `Qwen-VL`, Groq Free, or local Ollama) **clamped inside `RunPodBudgetGuard`** so porting back to `DualLLMGateway.call_runpod_qwen` in Stage 4 is 100% friction-free.
+2. **Respect Original Niriksha Infrastructure Contracts (UPDATED APPROVED RUNPOD SPECS):**
+   - **Approved RunPod Model (Allowed in BOTH Sandbox and Production!):**
+     - `LLM_MODEL = "muse-glimmer-1.5-30b"`
+     - `RUNPOD_CONTEXT_WINDOW = 262144` (256K tokens!)
+     - `RUNPOD_SAFE_PROMPT_CHARS = 90000` (~25K–30K safe prompt tokens per call)
+     - `RUNPOD_DEFAULT_MAX_TOKENS = 32768` / `RUNPOD_HARD_CAP_MAX_TOKENS = 32768` (32K output tokens)
+     - `RUNPOD_MAX_CONCURRENT_REQUESTS = 3` (`asyncio.Semaphore(3)`)
+     - `RUNPOD_TIMEOUT_SECONDS = 90` (90-second HTTP timeout — keep per-call output bounded to ~2K–6K tokens so 30B generation never hits the 90s timeout under 3x concurrency, and auto-probe whether `muse-glimmer-1.5-30b` supports `image_url` vision inputs vs. text-only).
    - **Storage Adapters:** Keep core agent logic storage-agnostic (JSON/SQLite in sandbox) behind clean Python interfaces so it plugs straight into Niriksha's **Triple Store** (Canonical JSON Vault + PostgreSQL `AuditTemplate`/`TemplateField`/`ExtractedSourceRecord` + Qdrant `template_field_vectors`/`source_passage_vectors`).
    - **Safe Rollout:** Integrate back behind feature flags (extending `USE_AGENT_MESH` pattern) one pillar at a time.

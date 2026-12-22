@@ -42,3 +42,21 @@ Every reliable agent we build in `niriksha_agent_lab` is made of just 6 pieces:
 3. **Planner–Worker–Assessor Pattern:**
    - *Used in Pillar 3 (Draft Synthesis).*
    - Planner reads the Section Requirement Contract -> Queries the Single-Pool Source Inventory -> Calls Python Math Sandbox -> Author writes grounded prose -> Assessor checks every number & rubric point.
+
+
+---
+
+## Stage 1B: AI Agent Evaluation (Lectures 17 & 18 Applied to Niriksha)
+
+### 1. Core Principles Adopted from Lectures 17 & 18
+1. **Execution Traces Are Mandatory (`AgentExecutionTrace` / `ToolTracker`):**
+   - Evaluating final JSON alone hides lucky guesses or silent fallbacks. Every agent run must record `tools_used`, `tool_arguments`, `tool_results`, `critic_retries` (Attempt 1 -> Defect -> Attempt 2), `context_pages`, `latency_ms`, and `tokens_used`.
+2. **Fixed Golden Dataset Across All 4 Input Classes:**
+   - **Normal:** Standard sections & tables (`1.2.2`, `4.1`).
+   - **Edge Cases:** Borderless tables (`A9`, `5A`), 2D stacked fractions (`5.3`), official caption typos (`1.2.3` / `Table 1.3.3.1`), dynamic meta-tables (`9.8.1`), floor clamps (`4.6.1`), table-free rich narratives (`2.2`).
+   - **Out-of-Scope / Non-Fillable:** Reference Annexures (`WK1-WK9`, `PO1-PO11`, `Allied Clusters`) & Worked Example tables (`Example for Table 4A`) — must NOT be emitted as fillable user fields.
+   - **Adversarial / Trap Cases:** Missing external Pre-Qualifier rules (must NOT hallucinate `Ph.D. >= 20%` when only the 62-page SAR PDF is given) & conflicting multi-PDF thresholds (must flag `NEEDS_HUMAN_REVIEW`).
+3. **Evaluation Priority Order:**
+   - **Layer 1 — Deterministic Code Checks (Fast, Free, Binary):** Schema validity, exact column counts, marks sum `== 1000`, `simpleeval` AST compilation + Worked-Example math pass, verbatim quote grounding, expected tools invoked.
+   - **Layer 2 — LLM-as-a-Judge (`1–5` Rubrics, Higher = Better):** Evaluates qualitative semantic quality (`relevance`, `correctness`, `faithfulness`, `helpfulness` for downstream single-pool matching & human clarity, and `hallucinationFree`). `finalPass = deterministicPass AND all_5_scores >= 4`.
+   - **Layer 3 — Human-Understandable Visual Scorecard & Pairwise Diff:** HTML report showing plain-English traces, 1–5 radar/table scores, and **Old Niriksha vs. New Agentic Engine** side-by-side comparison.

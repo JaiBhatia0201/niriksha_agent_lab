@@ -51,7 +51,7 @@ File analyzed: `real_samples/templates/2-SAR-UG-EG-T1_1 August 2024_revised_Form
 
 ---
 
-## Part 3: Full Pillar 1 Written Design Document
-- Full specification written & builder-reviewed at:
-  `docs/specs/2026-12-21-pillar1-template-ingestion-design.md`
-- **Key Architectural Decision:** Engineered as a **RunPod-8K-Safe Micro-Turn LangGraph Engine** (`Approach A`: Unified SAR + Pre-Qualifier Ingestion producing linked `TemplateRequirementContract` + `EligibilityGateContract`, where every LLM turn stays `<= 5,500` input tokens, `<= 900` output tokens, max `1` cropped image, enforced by `RunPodBudgetGuard` in the sandbox).
+## Part 3: Full Pillar 1 Written Design Document (v2) & Build Plan (v2)
+- **Design Spec (v2):** `docs/specs/2026-12-21-pillar1-template-ingestion-design.md`
+- **Build Plan (v2):** `docs/plans/2026-12-22-pillar1-template-ingestion-plan.md`
+- **Key Architectural Decision:** Engineered as a **Nested Dual-Loop (`Act → Observe → Decide → Repeat`) & Autonomously Tool-Selecting Agentic Engine** on RunPod **`muse-glimmer-1.5-30b` (Vision + 262K Context + 32K Output + 300s Timeout + Concurrency = 3)**, complete with Lecture 18 `ToolTracker` execution traces and a Lecture 17/18 Deterministic + 5-Metric LLM-as-a-Judge Evaluation & Human Scorecard Suite.

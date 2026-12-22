@@ -1,10 +1,10 @@
-# Pillar 1: Unified Agentic Template & Pre-Qualifier Ingestion Implementation Plan
+# Pillar 1 (v2): Loop-Engineered & Tool-Calling Template Ingestion + AI Evals Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Build a self-verifying, framework-agnostic Agentic Template & Pre-Qualifier Ingestion Engine in `niriksha_agent_lab` that extracts complete `TemplateRequirementContract` and `EligibilityGateContract` bundles while strictly obeying RunPod `Qwen3-VL-8B`'s 8K/1,024-token physics envelope.
+**Goal:** Build a Loop-Engineered (`Act → Observe → Decide → Repeat`), autonomously tool-selecting Agentic Template & Pre-Qualifier Ingestion Engine powered by RunPod `muse-glimmer-1.5-30b` (Vision, 262K context, 300s timeout), complete with an execution-trace `ToolTracker` and a Lecture 17/18 Deterministic + LLM-as-a-Judge Evaluation & Human Scorecard Suite.
 
-**Architecture:** Stage 0 deterministically caches `PyMuPDF` geometry, `Docling` borderless/ruled table grids, and `<= 1024px` PNG region crops. A chunked Document Scout maps global marks, time clocks, reference annexures, and section windows; a per-section checkpointed `LangGraph` subgraph runs four micro-turns (`<= 5,500` input / `<= 900` output tokens each) with deterministic Python + targeted visual Critic retry loops (`max_attempts = 3`), followed by a deterministic cross-section variable linker, isolated Sandbox Triple Store, and drop-in Niriksha V2 adapter.
+**Architecture:** Global Document Scout segments `1..N` framework PDFs into `GlobalFrameworkContext` and `SectionWindow`s. Each section enters a nested `LangGraph` Loop-Engineered Harness: an **Inner ReAct Loop** where `muse-glimmer-1.5-30b` analyses the section and chooses from 7 deterministic perception/vision/math/grounding tools (recorded in `SectionExecutionTrace`), and an **Outer Goal-Verification Loop** (deterministic Python invariants + independent Multimodal Critic) that either approves the contract or feeds structured defect observations back to repeat (`max_outer_rounds = 3`). Stage 3 links cross-section variables, persists to an isolated Sandbox Triple Store, exports Niriksha V2 schemas, and grades quality against a 4-class Golden Dataset into a Human Visual Scorecard HTML.
 
 **Tech Stack:** Python 3.11+, `pydantic>=2.7`, `langgraph`, `pymupdf`, `docling`, `simpleeval`, `httpx`, `tenacity`, `Pillow`, `sqlalchemy[asyncio]`, `aiosqlite`, `qdrant-client` (local disk mode), `fastembed` (`BAAI/bge-base-en-v1.5`), `pytest`, `pytest-asyncio`.
 
@@ -12,18 +12,18 @@
 
 ## Global Constraints
 
-- **Workspace Isolation:** All code, caches, SQLite DBs, and local Qdrant files live strictly under `D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab`. Zero writes or network calls to `EkamVistar_Niriksha` DBs or company RunPod (`*.runpod.net`).
-- **RunPod-8K-Safe Envelope (`RunPodBudgetGuard`):** Every LLM call must satisfy `input_tokens <= 5500`, `max_output_tokens <= 900`, `images_count <= 1`, `image_max_edge_px <= 1024`, and `concurrency <= 2` (`asyncio.Semaphore(2)`).
-- **Zero Framework Hardcoding:** No NBA-specific regexes, YAML profiles, or `booklet_cards.json` overrides inside `src/`. NBA appears only in test assertions against `real_samples/templates/2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (2) (1).pdf`.
-- **Deterministic Math & Grounding:** LLMs never evaluate arithmetic (`simpleeval` AST only), never invent eligibility rules without a Python-verified verbatim quote on the page, and never silently mark failed Critic checks as `"VERIFIED"`.
+- **Approved RunPod Model Envelope:** `LLM_MODEL="muse-glimmer-1.5-30b"`, `RUNPOD_CONTEXT_WINDOW=262144`, `RUNPOD_SAFE_PROMPT_CHARS=90000`, `RUNPOD_DEFAULT_MAX_TOKENS=32768`, `RUNPOD_HARD_CAP_MAX_TOKENS=32768`, `RUNPOD_MAX_CONCURRENT_REQUESTS=3` (`asyncio.Semaphore(3)`), `RUNPOD_TIMEOUT_SECONDS=300` (configurable via `.env`).
+- **Database Isolation:** Zero connections to `EkamVistar_Niriksha`'s live PostgreSQL or Qdrant instances; all persistence lives under `D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab\sandbox_data\`.
+- **Zero Framework Hardcoding:** No NBA-specific regexes, YAML profiles, or `booklet_cards.json` overrides inside `src/`.
+- **Loop & Math Guardrails:** Inner ReAct loop capped at `max_tool_steps_per_round = 10`; outer Goal-Verification loop capped at `max_outer_rounds = 3`. All arithmetic runs through `simpleeval` AST (zero LLM mental math), and every `EligibilityGateRule` requires a Python-verified verbatim quote.
 
 ## Review Focus
 
-1. **Accidental company RunPod URL copied into sandbox `.env`:** `RunPodBudgetGuard` must raise `SandboxSafetyError` if `base_url` contains `runpod.net` while `SANDBOX_BLOCK_RUNPOD=True` (pinned in Task 2).
-2. **Division-by-zero in extracted formulas (`AF1 / RF1` when `RF1 == 0`):** `compile_and_eval_formula` must catch `ZeroDivisionError` and return a structured `MathEvalError` instead of crashing the Critic loop (pinned in Task 3).
-3. **Encrypted/empty PDF or degenerate zero-area crop bbox `[x, y, x, y]`:** `PerceptionStore` must raise `TemplatePerceptionError` on encrypted/0-page PDFs and expand degenerate bboxes to at least `16x16` points before rendering PNGs (pinned in Task 4).
-4. **Line-wrapped/hyphenated PDF text breaking verbatim quote checks (`"auto-\nnomous"` vs `"autonomous"`):** Quote verifier must normalize soft hyphens, line-break hyphens, ligatures, and whitespace runs while still rejecting fabricated numbers (pinned in Task 7).
-5. **Stale per-section checkpoints reused after PDF file changes:** Checkpoints must validate `pdf_sha256` and `schema_version` on load, invalidating stale files automatically (pinned in Task 8).
+1. **RunPod vLLM server without `--enable-auto-tool-choice` rejecting native `tools=[...]` (HTTP 400/422):** `RunPodVisionToolGateway` must transparently fall back from native OpenAI `tools` to Structured ReAct JSON Action Envelope (`{"thought", "action", "tool_name", "tool_args"}`) and normalize both into `AgentStepDecision` (pinned in Task 2).
+2. **Division-by-zero in formulas (`AF1 / RF1` when `RF1 == 0`) & line-wrapped PDF quotes (`"auto-\nnomous"`):** `math_sandbox.py` returns a structured `MathEvalError` observation rather than crashing, and `quote_verifier.py` normalizes hyphenated line breaks while rejecting fabricated numbers (pinned in Task 3).
+3. **Encrypted/corrupt PDF or invalid/zero-area crop bbox requested by the agent's `view_pdf_region_image` tool:** `PerceptionStore` raises `TemplatePerceptionError` on corrupt/encrypted PDFs and clamps arbitrary agent crop coordinates safely inside `page.rect` with minimum `16x16` pt area (pinned in Task 4).
+4. **Infinite / repetitive tool-calling loop (agent calling the exact same tool + args repeatedly):** `ToolWorkbench` + `loop_graph.py` detect duplicate `(tool_name, canonical_args)` calls, return a cached result with a nudge to move forward, and enforce `max_tool_steps_per_round = 10` & `max_outer_rounds = 3`, plus invalidate disk checkpoints when `pdf_sha256` changes (pinned in Task 7).
+5. **Flaky or uncalibrated LLM-as-a-Judge accepting a broken deterministic contract:** `evals/runner.py` enforces Lecture 18's strict two-layer rule (`final_pass = deterministic_pass and all_5_judge_scores >= 4`) so a `5/5` prose judge score can never override a failed deterministic column/math/tool-trace check (pinned in Task 10).
 
 ---
 
@@ -36,367 +36,368 @@ niriksha_agent_lab/
 ├── .gitignore
 ├── src/
 │   ├── __init__.py
-│   ├── config.py                         # SandboxSettings (env, paths, RunPod 8K limits)
+│   ├── config.py                         # SandboxSettings (muse-glimmer-1.5-30b 262K/32K/300s/concurrency=3, loop limits)
 │   ├── contracts/
 │   │   ├── __init__.py
 │   │   ├── common.py                     # ProvenanceSpan, TimeClockSpec, ReferenceKnowledgeBlock, GlobalFrameworkContext
-│   │   ├── section.py                    # SemanticEvidenceSpec, TableOrFormBlueprint, VariableAndMathContract, SectionRequirementContract
+│   │   ├── section.py                    # SemanticEvidenceSpec, TableOrFormBlueprint, MetaTableSpec, VariableAndMathContract, SectionRequirementContract
 │   │   ├── eligibility.py                # EligibilityGateRule, EligibilityGateContract, FrameworkBundleContract
-│   │   └── wires.py                      # Compact <=850-token LLM wire schemas + deterministic expanders
+│   │   └── traces.py                     # ToolCallRecord, OuterLoopFeedback, LoopRoundRecord, SectionExecutionTrace
 │   ├── gateway/
 │   │   ├── __init__.py
-│   │   ├── budget_guard.py               # RunPodBudgetGuard, image downscaler, RunPod URL blocker
-│   │   └── llm_client.py                 # LLMClientProtocol, OpenAICompatSandboxGateway (Semaphore(2) + RPM pacer)
+│   │   └── runpod_client.py              # RunPodVisionToolGateway (vision + native tools[] w/ JSON ReAct fallback + Semaphore(3))
 │   ├── tools/
 │   │   ├── __init__.py
-│   │   └── math_sandbox.py               # simpleeval AST compiler, clamps/step-brackets, worked-example runner
+│   │   ├── math_sandbox.py               # simpleeval AST compiler, clamps/brackets, worked-example runner
+│   │   ├── quote_verifier.py             # Line-wrap-safe verbatim quote & numeric anchor verifier
+│   │   └── workbench.py                  # 7 agent tools + ToolTracker recording into SectionExecutionTrace
 │   ├── perception/
 │   │   ├── __init__.py
-│   │   └── pdf_cache.py                  # Stage 0: PyMuPDF + Docling + safe PNG cropper + SHA-256 disk cache
+│   │   └── pdf_cache.py                  # PyMuPDF + Docling table/layout cache & high-DPI PNG region cropper
 │   ├── agents/
 │   │   ├── __init__.py
-│   │   ├── scout.py                      # Agent 1: Chunked TOC/summary/annexure scout + SectionWindow slicer
-│   │   ├── table_loop.py                 # Turns 2A & 2B: Multimodal table/form builder, page stitcher & Table Critic
-│   │   ├── semantic_and_math_loop.py     # Turns 3A, 3B, 3C & 4: Semantic evidence, visual formula compiler, Math Critic & Gates
-│   │   ├── section_graph.py              # LangGraph bounded section subgraph + SHA-validated disk checkpoints
-│   │   └── global_linker.py              # Stage 5: Cross-section variable linker, marks audit, incremental attach & HTML report
+│   │   ├── scout.py                      # Agent 1: Global Document Scout & SectionWindow slicer
+│   │   ├── section_react_agent.py        # Inner Loop (Act): Autonomous tool-selecting ReAct agent
+│   │   ├── critic_harness.py             # Outer Loop (Observe & Decide): Deterministic invariants + Multimodal Critic
+│   │   ├── loop_graph.py                 # LangGraph Nested Loop Harness + SHA-256 disk checkpoints
+│   │   └── global_linker.py              # Cross-section variable linker (RF vs RDF), marks audit & incremental bundle merger
 │   ├── storage/
 │   │   ├── __init__.py
 │   │   └── triple_store.py               # Isolated Vault JSON + async SQLite + QdrantClient(path=...)
 │   ├── adapters/
 │   │   ├── __init__.py
 │   │   └── niriksha_v2_adapter.py        # Deterministic converter to Niriksha TemplateFieldSchema & PreQualifierRuleSetSchema
-│   └── cli.py                            # CLI runner (ingest, attach, report)
+│   ├── evals/
+│   │   ├── __init__.py
+│   │   ├── golden_schema.py              # GoldenEvalCase, DeterministicEvalResult, JudgeRubricScores, CaseEvalReport
+│   │   ├── deterministic_checks.py       # Layer 1 code eval (schema, columns, math, quotes, ToolTracker trace assertions)
+│   │   ├── llm_judge.py                  # Layer 2 LLM-as-a-Judge (5 rubrics 1–5 w/ hallucination_free + pairwise Old-vs-New)
+│   │   ├── runner.py                     # Evaluation orchestrator
+│   │   └── html_scorecard.py             # Human-friendly HTML Scorecard + Loop Replay visualizer
+│   └── cli.py                            # CLI: ingest, attach, eval, scorecard
 └── tests/
     ├── fixtures/
-    │   └── make_companion_pq_pdf.py      # Generates deterministic 2-page Pre-Qualifier companion PDF fixture
-    ├── test_contracts.py
-    ├── test_gateway_budget.py
-    ├── test_math_sandbox.py
-    ├── test_perception_real_nba.py
+    │   ├── make_companion_pq_pdf.py      # Deterministic 2-page Pre-Qualifier companion PDF generator
+    │   └── golden_dataset_nba.json       # 4-class Golden Dataset covering Normal, Edge, Out-of-Scope & Adversarial cases
+    ├── test_contracts_and_traces.py
+    ├── test_runpod_gateway.py
+    ├── test_math_and_quotes.py
+    ├── test_perception_and_workbench.py
     ├── test_scout.py
-    ├── test_table_loop.py
-    ├── test_semantic_and_math_loop.py
-    ├── test_bundle_linker.py
+    ├── test_loop_engineering_graph.py
+    ├── test_global_linker.py
     ├── test_storage_and_adapter.py
-    ├── benchmark_pillar1_gold.py         # Fast 10-page gold benchmark on real 62-page NBA PDF
-    └── benchmark_pillar1_full.py         # Checkpointed full 62-page + companion bundle benchmark
+    └── test_eval_pipeline.py
 ```
 
 ---
 
-### Task 1: Sandbox Packaging, Configuration & Core Pydantic Contracts
+### Task 1: Sandbox Packaging, `muse-glimmer-1.5-30b` Config, Core Contracts & Execution Trace Schemas
 
 **Files:**
 - Create: `pyproject.toml`, `.env.example`, `.gitignore`, `src/__init__.py`, `src/config.py`
-- Create: `src/contracts/__init__.py`, `src/contracts/common.py`, `src/contracts/section.py`, `src/contracts/eligibility.py`, `src/contracts/wires.py`
-- Test: `tests/test_contracts.py`
+- Create: `src/contracts/__init__.py`, `src/contracts/common.py`, `src/contracts/section.py`, `src/contracts/eligibility.py`, `src/contracts/traces.py`
+- Test: `tests/test_contracts_and_traces.py`
 
 **Interfaces:**
-- Consumes: None (foundation layer).
+- Consumes: None.
 - Produces:
-  - `get_settings() -> SandboxSettings` (`src/config.py`)
-  - Full contracts: `GlobalFrameworkContext`, `SectionRequirementContract`, `SemanticEvidenceSpec`, `TableOrFormBlueprint`, `MetaTableSpec`, `CompiledFormulaSpec`, `WorkedExampleTest`, `VariableAndMathContract`, `EligibilityGateRule`, `EligibilityGateContract`, `FrameworkBundleContract`
-  - Compact wires & expanders (`src/contracts/wires.py`):
-    - `expand_compact_table(wire: CompactTableWire, page_span: list[int]) -> TableOrFormBlueprint`
-    - `expand_compact_math(wire: CompactMathWire) -> VariableAndMathContract`
+  - `SandboxSettings` & `get_settings()` (`src/config.py` — defaults to `LLM_MODEL="muse-glimmer-1.5-30b"`, `RUNPOD_CONTEXT_WINDOW=262144`, `RUNPOD_SAFE_PROMPT_CHARS=90000`, `RUNPOD_DEFAULT_MAX_TOKENS=32768`, `RUNPOD_MAX_CONCURRENT_REQUESTS=3`, `RUNPOD_TIMEOUT_SECONDS=300`)
+  - Domain contracts: `GlobalFrameworkContext`, `SectionRequirementContract`, `SemanticEvidenceSpec`, `TableOrFormBlueprint`, `MetaTableSpec`, `CompiledFormulaSpec`, `WorkedExampleTest`, `VariableAndMathContract`, `EligibilityGateRule`, `EligibilityGateContract`, `FrameworkBundleContract`
+  - Trace contracts (`src/contracts/traces.py`): `ToolCallRecord` (`step: int`, `tool_name: str`, `arguments: dict`, `result_summary: str`, `duration_ms: float`, `had_image: bool`), `OuterLoopFeedback` (`round_index: int`, `passed: bool`, `deterministic_errors: list[str]`, `critic_errors: list[str]`, `suggested_next_tools: list[str]`), `SectionExecutionTrace`
 
-- [ ] **Step 1: Create `pyproject.toml`, `.gitignore`, `.env.example`, and write failing contract tests in `tests/test_contracts.py`**
+- [ ] **Step 1: Write `pyproject.toml`, `.env.example`, `.gitignore`, and failing tests in `tests/test_contracts_and_traces.py`**
 
 ```python
-from src.contracts.wires import CompactTableWire, expand_compact_table
+from src.config import SandboxSettings
+from src.contracts.section import TableOrFormBlueprint
+from src.contracts.traces import SectionExecutionTrace, ToolCallRecord
 
 
-def test_expand_compact_merged_header_table_preserves_parent_child_columns():
-    wire = CompactTableWire(
+def test_default_settings_match_approved_muse_glimmer_30b_specs():
+    cfg = SandboxSettings()
+    assert cfg.LLM_MODEL == "muse-glimmer-1.5-30b"
+    assert cfg.RUNPOD_CONTEXT_WINDOW == 262144
+    assert cfg.RUNPOD_SAFE_PROMPT_CHARS == 90000
+    assert cfg.RUNPOD_HARD_CAP_MAX_TOKENS == 32768
+    assert cfg.RUNPOD_MAX_CONCURRENT_REQUESTS == 3
+    assert cfg.RUNPOD_TIMEOUT_SECONDS == 300
+
+
+def test_trace_records_tool_sequence_and_merged_header_expansion():
+    bp = TableOrFormBlueprint.from_header_grid(
         table_id="A9",
-        caption="Table No. A9: No. of faculty members",
+        caption="Table No. A9",
         archetype="repeating_entity_table",
-        header_rows=[
-            ["S.N.", "Department", "CAY", "CAY", "CAYm1", "CAYm1"],
-            ["S.N.", "Department", "Professors", "Assoc Prof", "Professors", "Assoc Prof"],
-        ],
-        col_types=["int", "str", "int", "int", "int", "int"],
+        header_rows=[["S.N.", "Dept", "CAY", "CAY"], ["S.N.", "Dept", "Prof", "Assoc"]],
     )
-    bp = expand_compact_table(wire, page_span=[6])
-    assert [c.label for c in bp.leaf_columns] == [
-        "S.N.",
-        "Department",
-        "CAY - Professors",
-        "CAY - Assoc Prof",
-        "CAYm1 - Professors",
-        "CAYm1 - Assoc Prof",
-    ]
-    assert bp.archetype == "repeating_entity_table"
+    assert [c.label for c in bp.leaf_columns] == ["S.N.", "Dept", "CAY - Prof", "CAY - Assoc"]
+    trace = SectionExecutionTrace(section_code="A.9")
+    trace.record_tool(ToolCallRecord(step=1, tool_name="detect_tables_docling", arguments={"page": 6}, result_summary="1 table", duration_ms=42.0))
+    assert trace.tools_used == ["detect_tables_docling"]
 ```
 
-- [ ] **Step 2: Create `.venv`, install dependencies, and run test to verify failure**
+- [ ] **Step 2: Create `.venv`, install dependencies, and verify test fails**
 
-Run (in `D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab`):
-`python -m venv .venv; .\.venv\Scripts\pip install -e ".[dev]"; .\.venv\Scripts\pytest tests/test_contracts.py -v`
-Expected: FAIL with `ModuleNotFoundError: No module named 'src.contracts'`
+Run: `python -m venv .venv; .\.venv\Scripts\pip install -e ".[dev]"; .\.venv\Scripts\pytest tests/test_contracts_and_traces.py -v`
+Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `src/config.py` and `src/contracts/{common,section,eligibility,wires}.py`**
+- [ ] **Step 3: Implement `src/config.py` and `src/contracts/{common,section,eligibility,traces}.py`**
 
-Define all 5 archetypes (`"repeating_entity_table"`, `"banded_repeating_table"`, `"repeating_with_formula_footer"`, `"fixed_variable_matrix"`, `"structured_form_fields"`), `MetaTableSpec`, `VerificationIssue`, and compact wire expanders that join multi-row parent/child headers cleanly when leaf names repeat across groups.
+Include all 5 universal table/form archetypes, `MetaTableSpec`, `TableOrFormBlueprint.from_header_grid(...)`, and `SectionExecutionTrace` helper properties (`tools_used`, `total_tool_calls`, `self_healed: bool`).
 
-- [ ] **Step 4: Run contract tests to verify pass**
+- [ ] **Step 4: Run test to verify pass**
 
-Run: `.\.venv\Scripts\pytest tests/test_contracts.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_contracts_and_traces.py -v`
 Expected: PASS
 
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add pyproject.toml .env.example .gitignore src/ tests/test_contracts.py
-git commit -m "feat(contracts): add sandbox config, Pillar 1 Pydantic contracts, and compact wire expanders"
+git add pyproject.toml .env.example .gitignore src/ tests/test_contracts_and_traces.py
+git commit -m "feat(contracts): add muse-glimmer-1.5-30b config, Pillar 1 contracts, and execution trace schemas"
 ```
 
 ---
 
-### Task 2: `RunPodBudgetGuard` & Free-Tier `SandboxLLMGateway`
+### Task 2: Multimodal & Dual-Mode Tool-Calling `RunPodVisionToolGateway`
 
 **Files:**
-- Create: `src/gateway/__init__.py`, `src/gateway/budget_guard.py`, `src/gateway/llm_client.py`
-- Test: `tests/test_gateway_budget.py`
+- Create: `src/gateway/__init__.py`, `src/gateway/runpod_client.py`
+- Test: `tests/test_runpod_gateway.py`
 
 **Interfaces:**
 - Consumes: `SandboxSettings` (`src/config.py`)
 - Produces:
-  - `BudgetViolationError`, `SandboxSafetyError`
-  - `prepare_and_guard_request(messages: list[dict], max_output_tokens: int, image_png: bytes | None, settings: SandboxSettings) -> list[dict]`
-  - `class LLMClientProtocol(Protocol)` with `async def generate_structured(self, *, system_prompt: str, user_prompt: str, response_model: type[T], image_png: bytes | None = None, max_output_tokens: int = 750, temperature: float = 0.1) -> T`
-  - `class OpenAICompatSandboxGateway(LLMClientProtocol)`
+  - `AgentStepDecision` (`thought: str`, `action: Literal["call_tool", "final_answer"]`, `tool_name: str | None`, `tool_args: dict[str, Any]`, `final_payload: dict[str, Any] | None`, `usage: dict[str, int]`)
+  - `class AgentLLMProtocol(Protocol)`:
+    - `async def generate_structured(self, *, system_prompt: str, user_prompt: str, response_model: type[T], images_png: list[bytes] | None = None, max_tokens: int = 8192, temperature: float = 0.1) -> T`
+    - `async def next_agent_step(self, *, messages: list[dict[str, Any]], tools_schema: list[dict[str, Any]], max_tokens: int = 8192, temperature: float = 0.1) -> AgentStepDecision`
+  - `class RunPodVisionToolGateway(AgentLLMProtocol)`
 
-- [ ] **Step 1: Write failing tests in `tests/test_gateway_budget.py` (including Review Focus #1)**
+- [ ] **Step 1: Write failing tests in `tests/test_runpod_gateway.py` (including Review Focus #1 native `tools[]` -> JSON ReAct fallback & `90,000`-char prompt guard)**
 
 ```python
-import io
+import httpx
 import pytest
-from PIL import Image
 from src.config import SandboxSettings
-from src.gateway.budget_guard import (
-    BudgetViolationError,
-    SandboxSafetyError,
-    assert_safe_sandbox_url,
-    downscale_png_bytes,
-    prepare_and_guard_request,
-)
+from src.gateway.runpod_client import RunPodVisionToolGateway
 
 
-def test_blocks_company_runpod_url_in_sandbox():
-    cfg = SandboxSettings(SANDBOX_BLOCK_RUNPOD=True)
-    with pytest.raises(SandboxSafetyError):
-        assert_safe_sandbox_url("https://dqs796zaw1oyvi-8080.proxy.runpod.net/v1", cfg)
+@pytest.mark.asyncio
+async def test_falls_back_to_json_react_envelope_when_server_rejects_native_tools():
+    calls = []
 
+    def handler(request: httpx.Request) -> httpx.Response:
+        body = request.read().decode()
+        calls.append(body)
+        if '"tools"' in body:
+            return httpx.Response(400, json={"error": "tool choice not enabled on server"})
+        return httpx.Response(200, json={
+            "choices": [{"message": {"content": '{"thought":"check page 35 fraction","action":"call_tool","tool_name":"view_pdf_region_image","tool_args":{"page_number":35}}'}}],
+            "usage": {"prompt_tokens": 120, "completion_tokens": 35},
+        })
 
-def test_rejects_prompt_or_output_exceeding_runpod_8k_budget():
-    cfg = SandboxSettings()
-    with pytest.raises(BudgetViolationError):
-        prepare_and_guard_request([{"role": "user", "content": "hi"}], max_output_tokens=1024, image_png=None, settings=cfg)
-    huge = "word " * 6000
-    with pytest.raises(BudgetViolationError):
-        prepare_and_guard_request([{"role": "user", "content": huge}], max_output_tokens=600, image_png=None, settings=cfg)
-
-
-def test_downscales_large_crop_to_1024px_max_edge():
-    img = Image.new("RGB", (2400, 1200), color="white")
-    buf = io.BytesIO()
-    img.save(buf, format="PNG")
-    resized = Image.open(io.BytesIO(downscale_png_bytes(buf.getvalue(), max_edge=1024)))
-    assert max(resized.size) == 1024
+    gw = RunPodVisionToolGateway(
+        settings=SandboxSettings(LLM_BASE_URL="https://mock.local/v1", LLM_API_KEY="rk_test"),
+        transport=httpx.MockTransport(handler),
+    )
+    step = await gw.next_agent_step(
+        messages=[{"role": "user", "content": "Extract Section 5.3"}],
+        tools_schema=[{"type": "function", "function": {"name": "view_pdf_region_image", "parameters": {"type": "object"}}}],
+    )
+    assert step.action == "call_tool"
+    assert step.tool_name == "view_pdf_region_image"
+    assert step.tool_args == {"page_number": 35}
+    assert len(calls) == 2
 ```
 
 - [ ] **Step 2: Run test to verify failure**
 
-Run: `.\.venv\Scripts\pytest tests/test_gateway_budget.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_runpod_gateway.py -v`
 Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `src/gateway/budget_guard.py` and `src/gateway/llm_client.py`**
+- [ ] **Step 3: Implement `src/gateway/runpod_client.py`**
 
-Enforce `max_output_tokens <= 900`, conservative token estimation (`ceil(chars / 3.2) + (1100 if image else 0) <= 5500`), single-image-only enforcement, `asyncio.Semaphore(2)`, configurable RPM pacing interval for free-tier keys, and JSON-schema structured parsing into `response_model` with 1 automatic JSON-repair retry if an OpenAI-compatible provider returns markdown fences.
+Enforce `asyncio.Semaphore(settings.RUNPOD_MAX_CONCURRENT_REQUESTS)`, `timeout=settings.RUNPOD_TIMEOUT_SECONDS`, `RUNPOD_SAFE_PROMPT_CHARS=90000` safety check, base64 PNG `image_url` multimodal message assembly, and automatic fallback from native OpenAI `tools` (`tool_calls`) to JSON ReAct Action Envelope (`json_schema` -> `json_object`) cached per gateway instance once probed.
 
 - [ ] **Step 4: Run test to verify pass**
 
-Run: `.\.venv\Scripts\pytest tests/test_gateway_budget.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_runpod_gateway.py -v`
 Expected: PASS
 
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add src/gateway/ tests/test_gateway_budget.py
-git commit -m "feat(gateway): add RunPodBudgetGuard and OpenAI-compatible free-tier SandboxLLMGateway"
+git add src/gateway/ tests/test_runpod_gateway.py
+git commit -m "feat(gateway): add RunPodVisionToolGateway for muse-glimmer-1.5-30b with vision and dual-mode tool calling"
 ```
 
 ---
 
-### Task 3: Deterministic `simpleeval` Math Compiler & Worked-Example Runner
+### Task 3: Deterministic `simpleeval` Math Sandbox & Line-Wrap-Safe Quote Verifier
 
 **Files:**
-- Create: `src/tools/__init__.py`, `src/tools/math_sandbox.py`
-- Test: `tests/test_math_sandbox.py`
+- Create: `src/tools/__init__.py`, `src/tools/math_sandbox.py`, `src/tools/quote_verifier.py`
+- Test: `tests/test_math_and_quotes.py`
 
 **Interfaces:**
-- Consumes: `CompiledFormulaSpec`, `ScoringBracket`, `WorkedExampleTest` (`src/contracts/section.py`)
+- Consumes: `CompiledFormulaSpec`, `WorkedExampleTest` (`src/contracts/section.py`)
 - Produces:
   - `MathEvalError`
-  - `validate_formula_ast(expression: str) -> list[str]` (returns referenced variable names or raises `MathEvalError`)
+  - `validate_formula_ast(expression: str) -> list[str]`
   - `compile_and_eval_formula(expression: str, variables: dict[str, float | int | bool]) -> float | bool`
   - `run_worked_example(formula: CompiledFormulaSpec, example: WorkedExampleTest) -> WorkedExampleTest`
+  - `verify_quote_on_pages(quote: str, page_texts: dict[int, str]) -> tuple[bool, int | None]`
 
-- [ ] **Step 1: Write failing tests in `tests/test_math_sandbox.py` (including NBA Page 35 Cadre fraction, Page 26 floor clamp, and Review Focus #2 zero-division)**
+- [ ] **Step 1: Write failing tests in `tests/test_math_and_quotes.py` (NBA Page 35 Cadre fraction, Page 26 floor override, Review Focus #2 zero-division & line-wrapped quote checks)**
 
 ```python
 import pytest
 from src.contracts.section import CompiledFormulaSpec, WorkedExampleTest
 from src.tools.math_sandbox import MathEvalError, compile_and_eval_formula, run_worked_example
+from src.tools.quote_verifier import verify_quote_on_pages
 
 
-def test_nba_page35_cadre_2d_fraction_with_cap_and_zero_guard():
+def test_page35_cadre_fraction_and_zero_division_safety():
     expr = "0 if (AF1 == 0 and AF2 == 0) else min(25.0, ((AF1 / RF1) + ((AF2 / RF2) * 0.6) + ((AF3 / RF3) * 0.4)) * 12.5)"
     spec = CompiledFormulaSpec(target_symbol="cadre_marks", expression=expr)
-    case2 = WorkedExampleTest(
-        label="Page 35 Case 2",
-        inputs={"AF1": 1, "RF1": 1, "AF2": 4, "RF2": 2, "AF3": 8, "RF3": 9},
-        expected_output=25.0,
+    res = run_worked_example(
+        spec,
+        WorkedExampleTest(label="Case 2", inputs={"AF1": 1, "RF1": 1, "AF2": 4, "RF2": 2, "AF3": 8, "RF3": 9}, expected_output=25.0),
     )
-    res = run_worked_example(spec, case2)
-    assert res.passed is True
-    assert res.computed_output == 25.0
-    assert compile_and_eval_formula(expr, {"AF1": 0, "RF1": 1, "AF2": 0, "RF2": 2, "AF3": 8, "RF3": 9}) == 0
-
-
-def test_page26_placement_floor_override_and_zero_division_guard():
-    expr = "((X + Y + Z) / max(FS, N + N2)) * 100.0"
-    assert round(compile_and_eval_formula(expr, {"X": 80, "Y": 10, "Z": 2, "FS": 110, "N": 120, "N2": 10}), 2) == 70.77
+    assert res.passed is True and res.computed_output == 25.0
     with pytest.raises(MathEvalError, match="division by zero"):
-        compile_and_eval_formula("AF1 / RF1", {"AF1": 2, "RF1": 0})
+        compile_and_eval_formula("AF1 / RF1", {"AF1": 1, "RF1": 0})
+
+
+def test_quote_verifier_normalizes_hyphen_wraps_and_rejects_ungrounded_thresholds():
+    pages = {3: "apply for Tier 1 only when fully academically auto-\nnomous."}
+    assert verify_quote_on_pages("apply for Tier 1 only when fully academically autonomous", pages) == (True, 3)
+    assert verify_quote_on_pages("minimum 20% faculty with Ph.D.", pages) == (False, None)
 ```
 
 - [ ] **Step 2: Run test to verify failure**
 
-Run: `.\.venv\Scripts\pytest tests/test_math_sandbox.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_math_and_quotes.py -v`
 Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `src/tools/math_sandbox.py`**
+- [ ] **Step 3: Implement `src/tools/math_sandbox.py` and `src/tools/quote_verifier.py`**
 
-Wrap `simpleeval.SimpleEval` allowing only arithmetic, comparisons, boolean ops, ternary `IfExp`, and safe whitelist functions (`min`, `max`, `round`, `abs`, `sum`, `avg`), catching `ZeroDivisionError` and disallowed AST nodes cleanly as `MathEvalError`.
+Allow arithmetic, boolean logic, ternary `IfExp`, and `min`/`max`/`round`/`abs`/`sum`/`avg` in `simpleeval`; verify both normalized text substring match and exact presence of every numeric literal from `quote` on the matched page.
 
 - [ ] **Step 4: Run test to verify pass**
 
-Run: `.\.venv\Scripts\pytest tests/test_math_sandbox.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_math_and_quotes.py -v`
 Expected: PASS
 
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add src/tools/ tests/test_math_sandbox.py
-git commit -m "feat(math): add simpleeval formula compiler and worked-example unit test runner"
+git add src/tools/ tests/test_math_and_quotes.py
+git commit -m "feat(tools): add simpleeval math sandbox and verbatim quote grounding verifier"
 ```
 
 ---
 
-### Task 4: Stage 0 Hybrid PDF Perception & SHA-256 Disk Cache (`PyMuPDF` + `Docling`)
+### Task 4: Hybrid PDF Perception Cache & The 7-Tool Agent Workbench (`ToolTracker`)
 
 **Files:**
-- Create: `src/perception/__init__.py`, `src/perception/pdf_cache.py`
-- Test: `tests/test_perception_real_nba.py`
+- Create: `src/perception/__init__.py`, `src/perception/pdf_cache.py`, `src/tools/workbench.py`
+- Test: `tests/test_perception_and_workbench.py`
 
 **Interfaces:**
-- Consumes: `SandboxSettings` (`src/config.py`), `downscale_png_bytes` (`src/gateway/budget_guard.py`)
+- Consumes: `math_sandbox.py`, `quote_verifier.py`, `GlobalFrameworkContext`, `SectionExecutionTrace`
 - Produces:
-  - `TemplatePerceptionError`
-  - `DetectedTableCandidate` (`page: int`, `bbox: list[float]`, `caption: str | None`, `grid_cells: list[list[str]]`, `detector: Literal["docling", "pymupdf", "caption_region"]`)
-  - `PagePerception` (`page_number: int`, `width: float`, `height: float`, `text_lines: list[dict]`, `tables: list[DetectedTableCandidate]`, `math_regions: list[list[float]]`)
-  - `class PerceptionStore`:
-    - `ingest_pdf(pdf_path: str) -> str` (returns `pdf_sha256`, caches per-page JSON under `sandbox_data/cache/{sha256}/`)
-    - `get_page(pdf_sha256: str, page_number: int) -> PagePerception`
-    - `render_crop_png(pdf_sha256: str, page_number: int, bbox: list[float] | None = None, dpi: int = 200) -> bytes`
+  - `TemplatePerceptionError`, `PerceptionStore` (`ingest_pdf`, `get_page`, `render_crop_png`)
+  - `ToolExecutionResult` (`text_observation: str`, `image_png: bytes | None = None`, `submitted_payload: dict | None = None`)
+  - `class AgentToolWorkbench`:
+    - `tools_openai_schema() -> list[dict[str, Any]]` (exposes the 7 tools: `read_page_layout`, `detect_tables_docling`, `view_pdf_region_image`, `test_formula_python`, `verify_verbatim_quote`, `lookup_global_context`, `submit_section_contract`)
+    - `execute(tool_name: str, tool_args: dict[str, Any], trace: SectionExecutionTrace) -> ToolExecutionResult`
 
-- [ ] **Step 1: Write failing tests in `tests/test_perception_real_nba.py` (testing Page 6 & Page 29 unruled tables on the real NBA PDF + Review Focus #3)**
+- [ ] **Step 1: Write failing tests in `tests/test_perception_and_workbench.py` (testing Page 6 & Page 29 unruled tables on real NBA PDF, Review Focus #3 bbox clamping, and Lecture 18 `ToolTracker` trace logging)**
 
 ```python
-import pytest
 from pathlib import Path
-from src.config import get_settings
+import pytest
+from src.contracts.common import GlobalFrameworkContext
+from src.contracts.traces import SectionExecutionTrace
 from src.perception.pdf_cache import PerceptionStore, TemplatePerceptionError
+from src.tools.workbench import AgentToolWorkbench
 
 NBA_PDF = Path(r"D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab\real_samples\templates\2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (2) (1).pdf")
 
 
-def test_detects_borderless_tables_on_nba_page6_and_page29(tmp_path):
+def test_workbench_detects_borderless_nba_tables_clamps_bboxes_and_tracks_traces(tmp_path):
     store = PerceptionStore(cache_dir=tmp_path)
     sha = store.ingest_pdf(str(NBA_PDF), pages=[6, 29, 35])
-    p6 = store.get_page(sha, 6)
-    p29 = store.get_page(sha, 29)
-    assert len(p6.tables) >= 1, "Page 6 Table A9 must be detected even though fitz.find_tables() == 0"
-    assert len(p29.tables) >= 1, "Page 29 Table 5A must be detected even though fitz.find_tables() == 0"
-    crop = store.render_crop_png(sha, 35, bbox=[100, 200, 100, 200])  # degenerate bbox
-    assert crop.startswith(b"\x89PNG")
+    wb = AgentToolWorkbench(pdf_sha256=sha, pdf_filename=NBA_PDF.name, store=store, global_context=GlobalFrameworkContext(framework_code="NBA"))
+    trace = SectionExecutionTrace(section_code="5.3")
 
+    t_res = wb.execute("detect_tables_docling", {"page_number": 6}, trace)
+    assert "A9" in t_res.text_observation or "table" in t_res.text_observation.lower()
 
-def test_rejects_corrupt_pdf(tmp_path):
-    bad = tmp_path / "bad.pdf"
-    bad.write_bytes(b"not a pdf")
-    store = PerceptionStore(cache_dir=tmp_path)
-    with pytest.raises(TemplatePerceptionError):
-        store.ingest_pdf(str(bad))
+    img_res = wb.execute("view_pdf_region_image", {"page_number": 35, "bbox": [100, 100, 100, 100]}, trace)
+    assert img_res.image_png is not None and img_res.image_png.startswith(b"\x89PNG")
+
+    m_res = wb.execute("test_formula_python", {"expression": "(1 + 1.2 + 0.36) * 12.5", "inputs": {}, "expected_output": 32.0}, trace)
+    assert "PASS" in m_res.text_observation
+    assert trace.tools_used == ["detect_tables_docling", "view_pdf_region_image", "test_formula_python"]
 ```
 
 - [ ] **Step 2: Run test to verify failure**
 
-Run: `.\.venv\Scripts\pytest tests/test_perception_real_nba.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_perception_and_workbench.py -v`
 Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `src/perception/pdf_cache.py`**
+- [ ] **Step 3: Implement `src/perception/pdf_cache.py` and `src/tools/workbench.py`**
 
-Support optional `pages: list[int] | None` for fast slice ingestion, combine `PyMuPDF` line/word extraction + `Docling` `DocumentConverter` table detection + a deterministic caption-anchored fallback region (`Table No. ...` to next heading/note) so borderless tables are 100% guaranteed to produce a `DetectedTableCandidate` bbox and PNG crop. Clamp degenerate crop bboxes to minimum `16x16` points within `page.rect`.
+Cache `PyMuPDF` text/captions + `Docling` table cells on disk by `(pdf_sha256, page_number)` (with caption-region fallback so Page 6 `Table A9` and Page 29 `Table 5A` always surface), clamp invalid/degenerate crop boxes to safe `>= 16x16` pt inside `page.rect`, and record every tool invocation, canonical arguments, timing, and observation summary into `SectionExecutionTrace`.
 
 - [ ] **Step 4: Run test to verify pass**
 
-Run: `.\.venv\Scripts\pytest tests/test_perception_real_nba.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_perception_and_workbench.py -v`
 Expected: PASS
 
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add src/perception/ tests/test_perception_real_nba.py
-git commit -m "feat(perception): add Stage 0 PyMuPDF + Docling hybrid table/crop perception cache"
+git add src/perception/ src/tools/workbench.py tests/test_perception_and_workbench.py
+git commit -m "feat(workbench): add PyMuPDF+Docling perception cache and 7-tool AgentToolWorkbench with ToolTracker"
 ```
 
 ---
 
-### Task 5: Micro-Agent 1 — Document Scout & Section Window Segmenter
+### Task 5: Agent 1 — Global Document Scout & Section Window Segmenter
 
 **Files:**
 - Create: `src/agents/__init__.py`, `src/agents/scout.py`
 - Test: `tests/test_scout.py`
 
 **Interfaces:**
-- Consumes: `PerceptionStore` (`src/perception/pdf_cache.py`), `LLMClientProtocol` (`src/gateway/llm_client.py`), `GlobalFrameworkContext` (`src/contracts/common.py`)
+- Consumes: `PerceptionStore`, `AgentLLMProtocol`, `GlobalFrameworkContext`
 - Produces:
-  - `SectionWindow` (`section_code: str`, `parent_code: str | None`, `title: str`, `node_kind: Literal["FILLABLE_SECTION", "PART_HEADER", "UNIT_HEADER", "REFERENCE_ANNEXURE"]`, `marks: float | None`, `start_page: int`, `end_page: int`, `raw_text: str`, `has_worked_examples: bool`, `is_eligibility_candidate: bool`)
-  - `async def run_document_scout(pdf_sha256: str, store: PerceptionStore, llm: LLMClientProtocol) -> tuple[GlobalFrameworkContext, list[SectionWindow]]`
+  - `SectionWindow` (`section_code: str`, `parent_code: str | None`, `title: str`, `node_kind: Literal["FILLABLE_SECTION", "PART_HEADER", "UNIT_HEADER", "REFERENCE_ANNEXURE"]`, `marks: float | None`, `start_page: int`, `end_page: int`, `initial_text: str`, `table_captions_seen: list[str]`, `has_worked_examples: bool`, `is_eligibility_candidate: bool`)
+  - `async def run_document_scout(pdf_sha256: str, store: PerceptionStore, llm: AgentLLMProtocol) -> tuple[GlobalFrameworkContext, list[SectionWindow]]`
 
 - [ ] **Step 1: Write failing tests in `tests/test_scout.py`**
 
 ```python
-import pytest
 from pathlib import Path
 from src.agents.scout import build_deterministic_section_windows
+from src.perception.pdf_cache import PerceptionStore
 
 NBA_PDF = Path(r"D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab\real_samples\templates\2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (2) (1).pdf")
 
 
-def test_segments_nba_toc_summary_criteria_and_annexures_correctly(tmp_path):
-    from src.perception.pdf_cache import PerceptionStore
+def test_scout_maps_1000_marks_sections_worked_examples_and_annexures(tmp_path):
     store = PerceptionStore(cache_dir=tmp_path)
-    sha = store.ingest_pdf(str(NBA_PDF), pages=[2, 3, 8, 11, 14, 18, 19, 55, 58])
-    windows, summary_marks = build_deterministic_section_windows(sha, store)
-    codes = {w.section_code: w for w in windows}
-    assert summary_marks.get("total") == 1000.0
-    assert "1.2.3" in codes
-    assert "2.2" in codes
+    sha = store.ingest_pdf(str(NBA_PDF), pages=[2, 3, 8, 11, 14, 18, 19, 35, 55, 58])
+    windows, marks_summary = build_deterministic_section_windows(sha, store)
+    by_code = {w.section_code: w for w in windows}
+    assert marks_summary["total"] == 1000.0
+    assert "1.2.3" in by_code and "Table No.1.3.3.1" in "".join(by_code["1.2.3"].table_captions_seen)
+    assert "2.2" in by_code
     assert any(w.node_kind == "REFERENCE_ANNEXURE" for w in windows)
 ```
 
@@ -407,7 +408,7 @@ Expected: FAIL with `ModuleNotFoundError`
 
 - [ ] **Step 3: Implement `src/agents/scout.py`**
 
-Combine deterministic heading/TOC/summary extraction with chunked (`<= 4,000` input tokens) `ScoutChunkWire` LLM micro-calls to extract framework-agnostic `time_clocks` (`CAY`, `LYG`, `CFY`), `total_marks_target`, `reference_dictionaries`, and multi-page `SectionWindow` spans, tagging `"Example for Table..."` blocks inside `has_worked_examples` rather than creating separate fillable sections.
+Extract TOC/Summary marks, multi-page section spans, `"Example for Table..."` attachments (kept inside their owning section's window with `has_worked_examples=True` rather than leaked as separate fillable sections), and enrich `GlobalFrameworkContext` (`time_clocks`, `reference_dictionaries`) via `llm.generate_structured`.
 
 - [ ] **Step 4: Run test to verify pass**
 
@@ -418,166 +419,158 @@ Expected: PASS
 
 ```powershell
 git add src/agents/__init__.py src/agents/scout.py tests/test_scout.py
-git commit -m "feat(scout): add Micro-Agent 1 document scout and section window segmenter"
+git commit -m "feat(scout): add Global Document Scout and multi-page SectionWindow segmenter"
 ```
 
 ---
 
-### Task 6: Micro-Turns 2A & 2B — Multimodal Table Builder, Multi-Page Stitcher & Table Critic Loop
+### Task 6: Inner ReAct Agent (`Act`) & Outer Goal-Verification Critic (`Observe & Decide`)
 
 **Files:**
-- Create: `src/agents/table_loop.py`
-- Test: `tests/test_table_loop.py`
+- Create: `src/agents/section_react_agent.py`, `src/agents/critic_harness.py`
+- Test: `tests/test_loop_components.py`
 
 **Interfaces:**
-- Consumes: `SectionWindow` (`src/agents/scout.py`), `PerceptionStore` (`src/perception/pdf_cache.py`), `LLMClientProtocol` (`src/gateway/llm_client.py`), `CompactTableWire`, `TableCriticWire`, `TableOrFormBlueprint`, `WorkedExampleTest`, `VerificationIssue`
+- Consumes: `SectionWindow`, `AgentToolWorkbench`, `AgentLLMProtocol`, `SectionExecutionTrace`, `OuterLoopFeedback`
 - Produces:
-  - `async def run_table_extraction_loop(window: SectionWindow, pdf_sha256: str, store: PerceptionStore, llm: LLMClientProtocol, max_attempts: int = 3) -> tuple[list[TableOrFormBlueprint], list[WorkedExampleTest], list[VerificationIssue], int]`
+  - `async def run_inner_react_round(window: SectionWindow, workbench: AgentToolWorkbench, llm: AgentLLMProtocol, trace: SectionExecutionTrace, prior_feedback: OuterLoopFeedback | None = None, max_tool_steps: int = 10) -> tuple[SectionRequirementContract | None, list[EligibilityGateRule]]`
+  - `async def verify_section_goal(window: SectionWindow, candidate: SectionRequirementContract | None, gates: list[EligibilityGateRule], workbench: AgentToolWorkbench, llm: AgentLLMProtocol, round_index: int, run_llm_critic: bool = True) -> OuterLoopFeedback`
 
-- [ ] **Step 1: Write failing tests in `tests/test_table_loop.py` (testing Critic self-healing on shifted merged columns & multi-page stitch)**
+- [ ] **Step 1: Write failing tests in `tests/test_loop_components.py`**
 
 ```python
 import pytest
-from src.contracts.wires import CompactTableWire, TableCriticWire
-from src.agents.table_loop import verify_table_blueprint_python
+from src.agents.critic_harness import run_deterministic_goal_checks
+from src.agents.scout import SectionWindow
+from src.contracts.section import SectionRequirementContract, SemanticEvidenceSpec
 
 
-def test_python_verifier_catches_header_row_width_mismatch_and_triggers_retry():
-    bad_wire = CompactTableWire(
-        table_id="A9",
-        caption="Table A9",
-        archetype="repeating_entity_table",
-        header_rows=[["S.N.", "Dept", "CAY"], ["S.N.", "Dept", "Prof", "Assoc"]],
-        col_types=["int", "str", "int", "int"],
+def test_deterministic_goal_check_flags_missed_table_caption_and_suggests_docling_tool():
+    win = SectionWindow(
+        section_code="A.9", parent_code="A", title="Faculty Members", node_kind="FILLABLE_SECTION",
+        marks=None, start_page=6, end_page=6, initial_text="Table No. A9: No. of faculty members",
+        table_captions_seen=["Table No. A9"], has_worked_examples=False, is_eligibility_candidate=False,
     )
-    defects = verify_table_blueprint_python(bad_wire)
-    assert any("header_rows[0] has 3 cells, expected 4" in d for d in defects)
+    incomplete = SectionRequirementContract(
+        section_code="A.9", title="Faculty Members", source_pages=[6],
+        evidence_spec=SemanticEvidenceSpec(
+            intent_summary="Faculty count by dept",
+            expected_evidence_artifacts=["Department faculty roster"],
+            mandatory_dimensions=["Professors, Associate, Assistant across CAY..CAYm2"],
+            entity_grain="DEPARTMENT",
+        ),
+        blueprints=[],  # Missed Table A9!
+    )
+    errors, suggested_tools = run_deterministic_goal_checks(win, incomplete, gates=[], page_texts={6: win.initial_text})
+    assert any("Table No. A9" in e for e in errors)
+    assert "detect_tables_docling" in suggested_tools
 ```
 
 - [ ] **Step 2: Run test to verify failure**
 
-Run: `.\.venv\Scripts\pytest tests/test_table_loop.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_loop_components.py -v`
 Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `src/agents/table_loop.py`**
+- [ ] **Step 3: Implement `src/agents/section_react_agent.py` and `src/agents/critic_harness.py`**
 
-For each non-example table candidate in `SectionWindow`:
-1. **Turn 2A:** Pass `1` table PNG crop + Docling compact grid (`<= 4K` tokens) -> `CompactTableWire` (including `MetaTableSpec` dynamic columns/rows/instances and `continues_on_next_page` flag; if `True`, stitch vertically with top table crop of `page + 1`). Extract `"Example for Table..."` tables into `WorkedExampleTest` inputs/outputs instead of fillable blueprints.
-2. **Turn 2B (Table Critic):** Run `verify_table_blueprint_python` (equal row widths in `header_rows`, matching `col_types` count, non-empty leaf headers) + 1-crop `TableCriticWire` visual verification. On defects and `attempt < max_attempts`, feed compact defect list back to Turn 2A; after `max_attempts`, emit `VerificationIssue` and mark `NEEDS_HUMAN_REVIEW`.
+- `section_react_agent.py`: Drives the inner `Act → Tool → Observe` loop where the LLM autonomously picks tools from `AgentToolWorkbench` until calling `submit_section_contract` (or `max_tool_steps`), deduplicating identical `(tool_name, args)` calls so it cannot spin in place.
+- `critic_harness.py`: Runs deterministic goal checks (missing table blueprints when captions exist, dummy `"_evidence"` strings, header span mismatches, `simpleeval` AST/worked-example failures, ungrounded gate quotes) + independent multimodal LLM Critic review, returning `OuterLoopFeedback` with concrete `suggested_next_tools`.
 
 - [ ] **Step 4: Run test to verify pass**
 
-Run: `.\.venv\Scripts\pytest tests/test_table_loop.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_loop_components.py -v`
 Expected: PASS
 
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add src/agents/table_loop.py tests/test_table_loop.py
-git commit -m "feat(tables): add Turn 2A/2B multimodal table builder, page stitcher, and Table Critic loop"
+git add src/agents/section_react_agent.py src/agents/critic_harness.py tests/test_loop_components.py
+git commit -m "feat(loop): add inner autonomous tool-selecting ReAct agent and outer Goal-Verification Critic"
 ```
 
 ---
 
-### Task 7: Micro-Turns 3A, 3B, 3C & 4 — Semantic Evidence, Visual Formula Compiler, Worked-Example Critic & Grounded Gates
+### Task 7: LangGraph Nested Loop-Engineering Harness & SHA-Validated Checkpoints
 
 **Files:**
-- Create: `src/agents/semantic_and_math_loop.py`
-- Test: `tests/test_semantic_and_math_loop.py`
+- Create: `src/agents/loop_graph.py`
+- Test: `tests/test_loop_engineering_graph.py`
 
 **Interfaces:**
-- Consumes: `SectionWindow`, `TableOrFormBlueprint`, `WorkedExampleTest`, `PerceptionStore`, `LLMClientProtocol`, `compile_and_eval_formula`, `run_worked_example` (`src/tools/math_sandbox.py`)
+- Consumes: `run_inner_react_round`, `verify_section_goal`, `SectionWindow`, `PerceptionStore`, `AgentLLMProtocol`
 - Produces:
-  - `verify_quote_on_pages(quote: str, page_texts: dict[int, str]) -> tuple[bool, int | None]`
-  - `async def extract_semantic_evidence(window: SectionWindow, tables: list[TableOrFormBlueprint], llm: LLMClientProtocol) -> SemanticEvidenceSpec`
-  - `async def run_formula_and_variable_loop(window: SectionWindow, tables: list[TableOrFormBlueprint], worked_examples: list[WorkedExampleTest], pdf_sha256: str, store: PerceptionStore, llm: LLMClientProtocol, max_attempts: int = 3) -> tuple[VariableAndMathContract, list[VerificationIssue], int]`
-  - `async def extract_grounded_eligibility_gates(window: SectionWindow, page_texts: dict[int, str], pdf_filename: str, llm: LLMClientProtocol) -> list[EligibilityGateRule]`
+  - `async def run_section_loop_engineered(window: SectionWindow, pdf_sha256: str, pdf_filename: str, global_context: GlobalFrameworkContext, store: PerceptionStore, llm: AgentLLMProtocol, checkpoint_dir: Path | None = None, max_outer_rounds: int = 3) -> tuple[SectionRequirementContract, list[EligibilityGateRule], SectionExecutionTrace]`
 
-- [ ] **Step 1: Write failing tests in `tests/test_semantic_and_math_loop.py` (including Review Focus #4 line-wrap quote grounding & worked-example critic retry)**
-
-```python
-import pytest
-from src.agents.semantic_and_math_loop import verify_quote_on_pages
-
-
-def test_quote_verifier_handles_pdf_line_wrap_hyphenation_but_rejects_invented_numbers():
-    pages = {
-        3: "Institute should apply for Tier 1 only when fully academically auto-\nnomous as per UGC.",
-        32: "zero for average SFR higher than 25:1.",
-    }
-    ok, page = verify_quote_on_pages("Institute should apply for Tier 1 only when fully academically autonomous", pages)
-    assert ok is True and page == 3
-
-    bad_ok, _ = verify_quote_on_pages("At least 20% of faculty must hold a Ph.D. degree", pages)
-    assert bad_ok is False
-```
-
-- [ ] **Step 2: Run test to verify failure**
-
-Run: `.\.venv\Scripts\pytest tests/test_semantic_and_math_loop.py -v`
-Expected: FAIL with `ModuleNotFoundError`
-
-- [ ] **Step 3: Implement `src/agents/semantic_and_math_loop.py`**
-
-Implement:
-- **Turn 3A:** Text-only `CompactEvidenceWire` extracting real `expected_evidence_artifacts`, `mandatory_dimensions`, `entity_grain`, `required_time_window`, and `scope_and_exclusion_rules` on every fillable section (including table-free sections like `2.2`).
-- **Turn 3B & 3C:** Crops tight equation/footnote image (`<= 1024px`) -> `CompactMathWire` -> validates AST in `simpleeval` and executes `worked_examples`. If `AF1 + AF2*0.6...` misses `/ RF1` and fails `Case 2` (`expected 25.0`), Critic feeds exact `computed vs expected` diff back to Turn 3B (`max_attempts = 3`).
-- **Turn 4:** Extracts `CompactGateListWire` on eligibility candidate windows, verifies every `pass_expression` in `simpleeval`, and filters strictly through `verify_quote_on_pages` (normalizing `-\n`, whitespace, and PDF ligatures while dropping ungrounded rules).
-
-- [ ] **Step 4: Run test to verify pass**
-
-Run: `.\.venv\Scripts\pytest tests/test_semantic_and_math_loop.py -v`
-Expected: PASS
-
-- [ ] **Step 5: Commit**
-
-```powershell
-git add src/agents/semantic_and_math_loop.py tests/test_semantic_and_math_loop.py
-git commit -m "feat(semantic-math): add semantic evidence, visual formula compiler, worked-example critic, and grounded gates"
-```
-
----
-
-### Task 8: Checkpointed Section LangGraph & Stage 5 Global Variable Linker + Incremental Bundle Merger
-
-**Files:**
-- Create: `src/agents/section_graph.py`, `src/agents/global_linker.py`
-- Test: `tests/test_bundle_linker.py`
-
-**Interfaces:**
-- Consumes: Tasks 4–7 interfaces
-- Produces:
-  - `async def extract_section_with_checkpoint(window: SectionWindow, pdf_sha256: str, pdf_filename: str, checkpoint_dir: Path, store: PerceptionStore, llm: LLMClientProtocol) -> tuple[SectionRequirementContract, list[EligibilityGateRule]]`
-  - `link_and_audit_bundle(framework_code: str, context: GlobalFrameworkContext, sections: list[SectionRequirementContract], gates: list[EligibilityGateRule], report_dir: Path | None = None) -> FrameworkBundleContract`
-  - `merge_companion_into_bundle(existing: FrameworkBundleContract, new_sections: list[SectionRequirementContract], new_gates: list[EligibilityGateRule]) -> FrameworkBundleContract`
-
-- [ ] **Step 1: Write failing tests in `tests/test_bundle_linker.py` (testing `RF` vs `RDF` variable linking, marks `1000` check, cross-PDF gate conflict -> `NEEDS_HUMAN_REVIEW`, and Review Focus #5 stale checkpoint invalidation)**
+- [ ] **Step 1: Write failing tests in `tests/test_loop_engineering_graph.py` (proving `Act → Observe → Decide → Repeat` self-heals a Round-1 defect using tools on Round 2, plus Review Focus #4 circuit breaker & stale-SHA checkpoint invalidation)**
 
 ```python
 from pathlib import Path
-from src.agents.section_graph import load_valid_checkpoint, save_checkpoint
-from src.agents.global_linker import resolve_cross_section_variables, merge_gate_rules
-from src.contracts.eligibility import EligibilityGateRule
-from src.contracts.common import ProvenanceSpan
+import pytest
+from src.agents.loop_graph import load_valid_checkpoint, run_section_loop_engineered, save_checkpoint
 
 
-def test_invalidates_checkpoint_when_pdf_sha_changes(tmp_path: Path):
+def test_checkpoint_invalidated_on_pdf_sha_change(tmp_path: Path):
     cp = tmp_path / "sec_5_3.json"
-    save_checkpoint(cp, pdf_sha256="sha_old", schema_version="1.0", payload={"ok": True})
-    assert load_valid_checkpoint(cp, pdf_sha256="sha_old", schema_version="1.0") == {"ok": True}
-    assert load_valid_checkpoint(cp, pdf_sha256="sha_new", schema_version="1.0") is None
+    save_checkpoint(cp, pdf_sha256="sha_v1", schema_version="2.0", payload={"verified": True})
+    assert load_valid_checkpoint(cp, pdf_sha256="sha_v1", schema_version="2.0") == {"verified": True}
+    assert load_valid_checkpoint(cp, pdf_sha256="sha_v2", schema_version="2.0") is None
+```
+
+*(Also include an async mock-LLM graph test where Round 1 submits `AF1 + AF2*0.6...` without `/ RF1`, `Observe` fails Case 2 worked example and suggests `view_pdf_region_image` + `test_formula_python`, Round 2 calls both tools, fixes the formula, and exits `VERIFIED` with `trace.self_healed == True`.)*
+
+- [ ] **Step 2: Run test to verify failure**
+
+Run: `.\.venv\Scripts\pytest tests/test_loop_engineering_graph.py -v`
+Expected: FAIL with `ModuleNotFoundError`
+
+- [ ] **Step 3: Implement `src/agents/loop_graph.py`**
+
+Compile the cyclic `LangGraph` `StateGraph` (`act_react_node -> observe_verify_node -> decide_edge`: `"verified" -> END`, `"repeat" -> act_react_node`, `"circuit_break" -> mark NEEDS_HUMAN_REVIEW -> END`) with SHA-256 checkpoint persistence.
+
+- [ ] **Step 4: Run test to verify pass**
+
+Run: `.\.venv\Scripts\pytest tests/test_loop_engineering_graph.py -v`
+Expected: PASS
+
+- [ ] **Step 5: Commit**
+
+```powershell
+git add src/agents/loop_graph.py tests/test_loop_engineering_graph.py
+git commit -m "feat(langgraph): wire nested Act-Observe-Decide-Repeat StateGraph with SHA checkpoints"
+```
+
+---
+
+### Task 8: Cross-Section Variable Graph Linker & Incremental Multi-PDF Bundle Merger
+
+**Files:**
+- Create: `src/agents/global_linker.py`
+- Test: `tests/test_global_linker.py`
+
+**Interfaces:**
+- Consumes: `GlobalFrameworkContext`, `SectionRequirementContract`, `EligibilityGateRule`, `SectionExecutionTrace`
+- Produces:
+  - `link_and_audit_bundle(context: GlobalFrameworkContext, sections: list[SectionRequirementContract], gates: list[EligibilityGateRule], traces: dict[str, SectionExecutionTrace]) -> FrameworkBundleContract`
+  - `merge_companion_into_bundle(existing: FrameworkBundleContract, companion_sections: list[SectionRequirementContract], companion_gates: list[EligibilityGateRule], companion_traces: dict[str, SectionExecutionTrace]) -> FrameworkBundleContract`
+
+- [ ] **Step 1: Write failing tests in `tests/test_global_linker.py` (`RF = S/20` vs `RDF = DS/20` resolution, `1000`-mark sum check, and conflicting multi-PDF gate -> `NEEDS_HUMAN_REVIEW`)**
+
+```python
+from src.agents.global_linker import merge_gate_rules
+from src.contracts.common import ProvenanceSpan
+from src.contracts.eligibility import EligibilityGateRule
 
 
-def test_conflicting_gates_across_pdfs_flag_needs_human_review():
+def test_conflicting_companion_pdf_thresholds_flag_needs_human_review():
     g1 = EligibilityGateRule(
-        rule_code="PQ_SFR", title="SFR Gate", category="FACULTY", mandatory=True,
+        rule_code="PQ_SFR", title="SFR", category="FACULTY", mandatory=True,
         linked_variables=["avg_sfr"], pass_expression="avg_sfr <= 25.0",
         provenance=ProvenanceSpan(pdf_filename="sar.pdf", page_number=32, verbatim_quote="SFR <= 25:1"),
     )
     g2 = EligibilityGateRule(
-        rule_code="PQ_SFR", title="SFR Gate", category="FACULTY", mandatory=True,
+        rule_code="PQ_SFR", title="SFR", category="FACULTY", mandatory=True,
         linked_variables=["avg_sfr"], pass_expression="avg_sfr <= 20.0",
-        provenance=ProvenanceSpan(pdf_filename="manual.pdf", page_number=4, verbatim_quote="SFR <= 20:1"),
+        provenance=ProvenanceSpan(pdf_filename="pq_manual.pdf", page_number=2, verbatim_quote="SFR <= 20:1"),
     )
     merged, issues = merge_gate_rules([g1], [g2])
     assert any(i.code == "CONFLICTING_GATE_RULE" for i in issues)
@@ -586,39 +579,37 @@ def test_conflicting_gates_across_pdfs_flag_needs_human_review():
 
 - [ ] **Step 2: Run test to verify failure**
 
-Run: `.\.venv\Scripts\pytest tests/test_bundle_linker.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_global_linker.py -v`
 Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `src/agents/section_graph.py` and `src/agents/global_linker.py`**
+- [ ] **Step 3: Implement `src/agents/global_linker.py`**
 
-Build the `StateGraph` per section with SHA-keyed JSON checkpoint save/load, deterministic cross-section symbol linker (matching explicit `as per section X` hints first, then unique exported symbol names, preserving `5.1.S -> RF` vs `5.1.DS -> RDF`), marks sum reconciliation against `GlobalFrameworkContext.total_marks_target`, conflict-safe companion bundle merger, and standalone HTML Visual Audit Report writer.
+Link `imports_variables` to `exports_variables` across sections and eligibility gates (prioritizing explicit section references like `as per section 5.1`, preserving `5.1.S -> RF` vs `5.1.DS -> RDF`), validate criterion marks against `total_marks_target`, and merge incremental companion PDFs safely.
 
 - [ ] **Step 4: Run test to verify pass**
 
-Run: `.\.venv\Scripts\pytest tests/test_bundle_linker.py -v`
+Run: `.\.venv\Scripts\pytest tests/test_global_linker.py -v`
 Expected: PASS
 
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add src/agents/section_graph.py src/agents/global_linker.py tests/test_bundle_linker.py
-git commit -m "feat(graph): add checkpointed section StateGraph, Stage 5 variable linker, and HTML audit report"
+git add src/agents/global_linker.py tests/test_global_linker.py
+git commit -m "feat(linker): add cross-section variable graph linker and conflict-safe multi-PDF bundle merger"
 ```
 
 ---
 
-### Task 9: Isolated Sandbox Triple Store, Niriksha V2 Adapter & CLI
+### Task 9: Isolated Sandbox Triple Store & Drop-In Niriksha V2 Adapter
 
 **Files:**
-- Create: `src/storage/__init__.py`, `src/storage/triple_store.py`, `src/adapters/__init__.py`, `src/adapters/niriksha_v2_adapter.py`, `src/cli.py`
+- Create: `src/storage/__init__.py`, `src/storage/triple_store.py`, `src/adapters/__init__.py`, `src/adapters/niriksha_v2_adapter.py`
 - Test: `tests/test_storage_and_adapter.py`
 
 **Interfaces:**
-- Consumes: `FrameworkBundleContract` (`src/contracts/eligibility.py`)
+- Consumes: `FrameworkBundleContract`
 - Produces:
-  - `class SandboxTripleStore`:
-    - `async def save_bundle(self, bundle: FrameworkBundleContract) -> dict[str, Any]` (persists Vault JSON + SQLite relational rows + local Qdrant vectors in `template_field_vectors` & `pre_qualifier_template_vectors`)
-    - `async def load_bundle(self, framework_code: str) -> FrameworkBundleContract`
+  - `SandboxTripleStore` (`save_bundle`, `load_bundle`)
   - `to_niriksha_template_fields(bundle: FrameworkBundleContract) -> list[dict[str, Any]]`
   - `to_niriksha_pre_qualifier_pack(bundle: FrameworkBundleContract) -> dict[str, Any]`
 
@@ -626,24 +617,20 @@ git commit -m "feat(graph): add checkpointed section StateGraph, Stage 5 variabl
 
 ```python
 import pytest
-from src.adapters.niriksha_v2_adapter import to_niriksha_template_fields, to_niriksha_pre_qualifier_pack
+from src.adapters.niriksha_v2_adapter import to_niriksha_template_fields
 from src.storage.triple_store import SandboxTripleStore
 
 
 @pytest.mark.asyncio
-async def test_triple_store_roundtrip_and_niriksha_v2_adapter_eliminates_dummy_doc_types(tmp_path, sample_bundle_fixture):
+async def test_triple_store_roundtrip_and_adapter_emits_real_semantic_requirements(tmp_path, sample_bundle_fixture):
     store = SandboxTripleStore(base_dir=tmp_path)
     receipt = await store.save_bundle(sample_bundle_fixture)
     assert receipt["qdrant_template_points"] == len(sample_bundle_fixture.sections)
 
     loaded = await store.load_bundle(sample_bundle_fixture.context.framework_code)
-    niriksha_fields = to_niriksha_template_fields(loaded)
-    sec_2_2 = next(f for f in niriksha_fields if f["section_code"] == "2.2")
+    fields = to_niriksha_template_fields(loaded)
+    sec_2_2 = next(f for f in fields if f["section_code"] == "2.2")
     assert "sec_2_2_evidence" not in sec_2_2["source_requirements"]["expected_doc_types"]
-    assert len(sec_2_2["source_requirements"]["mandatory_dimensions"]) >= 3
-
-    pq_pack = to_niriksha_pre_qualifier_pack(loaded)
-    assert pq_pack["framework"] == loaded.context.framework_code
 ```
 
 - [ ] **Step 2: Run test to verify failure**
@@ -651,9 +638,9 @@ async def test_triple_store_roundtrip_and_niriksha_v2_adapter_eliminates_dummy_d
 Run: `.\.venv\Scripts\pytest tests/test_storage_and_adapter.py -v`
 Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `src/storage/triple_store.py`, `src/adapters/niriksha_v2_adapter.py`, and `src/cli.py`**
+- [ ] **Step 3: Implement `src/storage/triple_store.py` and `src/adapters/niriksha_v2_adapter.py`**
 
-Use `sqlite+aiosqlite` + `QdrantClient(path=str(base_dir / "qdrant_local"))` + `fastembed.TextEmbedding("BAAI/bge-base-en-v1.5")` (768-dim, matching Niriksha's `.env.example`), emit Niriksha-compatible `TemplateFieldSchema` and `PreQualifierRuleSetSchema` dicts, and expose `python -m src.cli ingest` / `attach` / `report`.
+Persist Canonical JSON in `sandbox_data/vault/`, relational rows in async SQLite (`sandbox_data/sandbox.db`), and 768-dim `BAAI/bge-base-en-v1.5` embeddings in local-disk `QdrantClient(path=...)` (`template_field_vectors` + `pre_qualifier_template_vectors`).
 
 - [ ] **Step 4: Run test to verify pass**
 
@@ -663,64 +650,102 @@ Expected: PASS
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add src/storage/ src/adapters/ src/cli.py tests/test_storage_and_adapter.py
-git commit -m "feat(storage-adapter): add isolated SandboxTripleStore, Niriksha V2 adapter, and CLI"
+git add src/storage/ src/adapters/ tests/test_storage_and_adapter.py
+git commit -m "feat(storage-adapter): add isolated SandboxTripleStore and Niriksha V2 schema adapter"
 ```
 
 ---
 
-### Task 10: Companion Pre-Qualifier PDF Fixture & Gold-Slice / Full NBA Benchmarks
+### Task 10: Lecture 17 & 18 AI Evaluation Pipeline (Golden Dataset, Trace Checks, 5-Rubric LLM Judge & Human HTML Scorecard)
 
 **Files:**
-- Create: `tests/fixtures/make_companion_pq_pdf.py`, `tests/benchmark_pillar1_gold.py`, `tests/benchmark_pillar1_full.py`
+- Create: `src/evals/__init__.py`, `src/evals/golden_schema.py`, `src/evals/deterministic_checks.py`, `src/evals/llm_judge.py`, `src/evals/runner.py`, `src/evals/html_scorecard.py`
+- Create: `tests/fixtures/golden_dataset_nba.json`, `tests/fixtures/make_companion_pq_pdf.py`
+- Test: `tests/test_eval_pipeline.py`
 
 **Interfaces:**
-- Consumes: Full Pillar 1 pipeline (`src/cli.py`, `src/agents/*`, `src/storage/triple_store.py`, `src/gateway/llm_client.py`)
-- Produces: End-to-end automated DoD verification report (`sandbox_data/reports/gold_benchmark_summary.json` + HTML visual report).
+- Consumes: `FrameworkBundleContract`, `SectionExecutionTrace`, `AgentLLMProtocol`
+- Produces:
+  - `GoldenEvalCase` (`case_id`, `category: Literal["normal", "edge", "out_of_scope", "adversarial"]`, `section_code`, `expected_behavior`, `expected_leaf_columns: int | None`, `expected_tools_any_of: list[str]`, `forbidden_as_fillable: bool`, `must_pass_worked_example: bool`)
+  - `JudgeRubricScores` (`relevance: int`, `correctness: int`, `faithfulness: int`, `helpfulness: int`, `hallucination_free: int`, `reasoning: str` — all `1..5`)
+  - `async def evaluate_bundle_against_golden(bundle: FrameworkBundleContract, golden_path: Path, judge_llm: AgentLLMProtocol, min_rubric_score: int = 4, baseline_old_niriksha: dict | None = None) -> SuiteEvalReport`
+  - `render_human_eval_scorecard_html(report: SuiteEvalReport, bundle: FrameworkBundleContract, out_path: Path) -> Path`
 
-- [ ] **Step 1: Create deterministic 2-page Pre-Qualifier companion PDF generator and `tests/benchmark_pillar1_gold.py` asserting all 8 Spec DoD Criteria**
+- [ ] **Step 1: Write failing tests in `tests/test_eval_pipeline.py` (including Review Focus #5: `5/5` LLM Judge score MUST NOT pass if deterministic code/trace check fails)**
 
 ```python
-import os
 import pytest
-from tests.fixtures.make_companion_pq_pdf import build_nba_companion_pq_pdf
+from src.evals.golden_schema import DeterministicEvalResult, JudgeRubricScores
+from src.evals.runner import compute_final_case_pass
 
 
-@pytest.mark.skipif(not os.getenv("SANDBOX_LLM_API_KEY"), reason="Requires free-tier SANDBOX_LLM_API_KEY in .env")
-@pytest.mark.asyncio
-async def test_gold_slice_end_to_end_meets_all_8_dod_criteria(tmp_path):
-    pq_pdf = build_nba_companion_pq_pdf(tmp_path / "companion_pq.pdf")
-    # Runs Gold Slice pages [2, 3, 6, 8, 11, 12, 14, 18, 26, 29, 31, 32, 35, 40, 52, 55] + companion_pq.pdf
-    from src.cli import run_gold_benchmark
-    summary = await run_gold_benchmark(output_dir=tmp_path)
-    assert summary["budget_violations"] == 0
-    assert summary["page6_a9_leaf_columns"] == 14
-    assert summary["page29_5a_leaf_columns"] == 15
-    assert summary["page35_cadre_case1_and_case2_passed"] is True
-    assert summary["page26_fs_floor_captured"] is True
-    assert summary["rf_vs_rdf_distinguished"] is True
-    assert summary["table_1_3_3_1_mapped_under_1_2_3"] is True
-    assert summary["sec_2_2_mandatory_dimensions_count"] >= 5
-    assert summary["companion_gates_linked_to_variables"] is True
+def test_failed_deterministic_or_tool_trace_check_blocks_pass_even_with_perfect_judge_scores():
+    det_fail = DeterministicEvalResult(
+        schema_pass=True, columns_pass=True, math_pass=True, quote_pass=True,
+        tool_trace_pass=False, failure_reasons=["Expected view_pdf_region_image in trace for 2D fraction Section 5.3"],
+    )
+    perfect_judge = JudgeRubricScores(
+        relevance=5, correctness=5, faithfulness=5, helpfulness=5, hallucination_free=5, reasoning="Looks great",
+    )
+    assert compute_final_case_pass(det_fail, perfect_judge, min_score=4) is False
 ```
 
-- [ ] **Step 2: Run fixture & dry-run check**
+- [ ] **Step 2: Run test to verify failure**
 
-Run: `.\.venv\Scripts\pytest tests/benchmark_pillar1_gold.py -v`
-Expected: Validated collection (runs full live benchmark when `SANDBOX_LLM_API_KEY` is set in `.env`, skips cleanly otherwise).
+Run: `.\.venv\Scripts\pytest tests/test_eval_pipeline.py -v`
+Expected: FAIL with `ModuleNotFoundError`
 
-- [ ] **Step 3: Implement `tests/fixtures/make_companion_pq_pdf.py`, `tests/benchmark_pillar1_gold.py`, and `tests/benchmark_pillar1_full.py`**
+- [ ] **Step 3: Author `tests/fixtures/golden_dataset_nba.json` (all 4 Lecture-17 classes across the toughest NBA pages), `make_companion_pq_pdf.py`, and `src/evals/{golden_schema,deterministic_checks,llm_judge,runner,html_scorecard}.py`**
 
-Build the 2-page `PyMuPDF`-drawn Pre-Qualifier fixture (`SFR <= 25:1`, `Ph.D. >= 20%`, `>= 2 Graduated Batches`, `>= 5 Years Approval`, `Regular HOD with Ph.D.`) and wire both the fast 16-page Gold-Slice runner and the checkpointed full 62-page runner with zero-budget-violation assertions.
+Include explicit `1–5` rubrics for `relevance`, `correctness`, `faithfulness`, `helpfulness`, and `hallucination_free`, pairwise Old-Niriksha vs. New-Agent comparison support, and a self-contained Human Evaluation & Loop-Replay HTML Dashboard showing plain-English verdicts, tool calls, and `Attempt 1 -> Critic -> Attempt 2` self-healing timelines.
 
-- [ ] **Step 4: Run entire test suite**
+- [ ] **Step 4: Run test to verify pass**
 
-Run: `.\.venv\Scripts\pytest -v`
-Expected: All unit & perception tests PASS (and live Gold Benchmark passes once free API key is added to `.env`).
+Run: `.\.venv\Scripts\pytest tests/test_eval_pipeline.py -v`
+Expected: PASS
 
 - [ ] **Step 5: Commit**
 
 ```powershell
-git add tests/ src/cli.py
-git commit -m "test(benchmark): add companion Pre-Qualifier PDF fixture and Pillar 1 Gold/Full benchmarks"
+git add src/evals/ tests/fixtures/ tests/test_eval_pipeline.py
+git commit -m "feat(evals): add Lecture 17/18 Golden Dataset, deterministic+trace checks, 5-rubric LLM judge, and Human HTML Scorecard"
+```
+
+---
+
+### Task 11: Unified CLI & Live RunPod End-to-End Gold/Full Verification Runner
+
+**Files:**
+- Create: `src/cli.py`, `tests/benchmark_pillar1_live.py`
+
+**Interfaces:**
+- Consumes: Tasks 1–10
+- Produces: CLI commands `python -m src.cli ingest`, `python -m src.cli attach`, `python -m src.cli eval` outputting `sandbox_data/reports/eval_scorecard.html`.
+
+- [ ] **Step 1: Write `tests/benchmark_pillar1_live.py` gated on `LLM_API_KEY` in `.env`**
+
+```python
+import os
+import pytest
+
+
+@pytest.mark.skipif(not os.getenv("LLM_API_KEY"), reason="Requires RunPod LLM_API_KEY in .env")
+@pytest.mark.asyncio
+async def test_live_runpod_muse_glimmer_gold_eval_suite(tmp_path):
+    from src.cli import run_gold_ingest_and_eval
+    report = await run_gold_ingest_and_eval(output_dir=tmp_path)
+    assert report.pass_rate >= 0.90
+    assert (tmp_path / "eval_scorecard.html").exists()
+```
+
+- [ ] **Step 2: Implement `src/cli.py` and run full offline test suite**
+
+Run: `.\.venv\Scripts\pytest -v`
+Expected: All offline unit, perception, loop-engineering, storage, adapter, and eval tests PASS (and live RunPod benchmark runs once `LLM_API_KEY` is placed in `.env`).
+
+- [ ] **Step 3: Commit**
+
+```powershell
+git add src/cli.py tests/benchmark_pillar1_live.py
+git commit -m "feat(cli): add unified ingest, companion attach, and AI Eval Scorecard CLI runner"
 ```

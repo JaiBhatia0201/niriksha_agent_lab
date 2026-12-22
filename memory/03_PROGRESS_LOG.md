@@ -1,17 +1,16 @@
 # 03 — Sandbox Progress Log
 
 ## Completed
-- [x] Audited `EkamVistar_Niriksha` architecture (`mesh.py`, `template_extractor.py`, `langgraph_source.py`, `audit_generator.py`, `frameworks/*`, `pre_qualifier_*`, `llm_gateway.py`).
-- [x] Audited all 62 pages of real NBA SAR PDF (`2-SAR-UG-EG-T1_1 August 2024...pdf`) and documented the 10 real-world template landmines.
+- [x] Audited `EkamVistar_Niriksha` codebase and all 62 pages of real NBA SAR PDF (`2-SAR-UG-EG-T1_1 August 2024...pdf`).
 - [x] Created isolated sandbox `D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab` + Stage 1 micro-demo (`experiments/01_micro_builder_critic_demo.py`).
-- [x] Chose **Approach A** (Unified Pillar 1 Ingestion Engine emitting linked `TemplateRequirementContract` + `EligibilityGateContract`).
-- [x] Locked critical production constraint: **Production Niriksha = RunPod `Qwen3-VL-8B` ONLY (`8,192` context, `<= 1,024` output cap, `Semaphore(2)`)**.
-- [x] Human Partner approved Pillar 1 Design Doc (`docs/specs/2026-12-21-pillar1-template-ingestion-design.md`).
-- [x] Created complete 10-task TDD Implementation Plan (`docs/plans/2026-12-22-pillar1-template-ingestion-plan.md`).
+- [x] Locked **Approach A** (Unified SAR + Pre-Qualifier Ingestion Engine).
+- [x] Confirmed full **RunPod `muse-glimmer-1.5-30b`** capabilities: **Multimodal Vision + 262,144 Context + 90,000 Safe Prompt Chars + 32,768 Max Output + Concurrency = 3 + Configurable 300s Timeout** (approved for use in this sandbox!).
+- [x] Upgraded **Pillar 1 Design Spec (v2)** (`docs/specs/2026-12-21-pillar1-template-ingestion-design.md`) and **11-Task Implementation Plan (v2)** (`docs/plans/2026-12-22-pillar1-template-ingestion-plan.md`) to implement:
+  1. **Nested Dual-Loop Engineering (`Act → Observe → Decide → Repeat`):** Inner autonomous tool-selecting ReAct loop (`7-Tool Workbench` + `ToolTracker`) + Outer Goal-Verification Critic Harness.
+  2. **Lecture 17 & 18 AI Evaluation & Human Scorecard Suite (`src/evals/`):** 4-Class Golden Dataset + Deterministic Code/Trace Checks + 5-Metric `1–5` LLM-as-a-Judge (`hallucination_free`) + Interactive HTML Loop-Replay & Old-vs-New Scorecard.
 
 ## In Progress
-- [ ] **Human Partner Review of Pillar 1 Build Plan & Choice of Execution Method** (`Subagent-driven` vs. `Native`).
+- [ ] **Human Partner Confirmation on Updated Loop-Engineering & Eval Plan v2** before beginning Task 1 implementation (or supporting user's hands-on coding task-by-task).
 
 ## Up Next
-- [ ] Configure free-tier API key in `niriksha_agent_lab/.env` and execute Tasks 1–10 step-by-step once user gives the go-ahead.
-- [ ] Plug in colleague's NAAC template PDF once received tomorrow to verify multi-framework zero-hardcoding.
+- [ ] Execute Tasks 1–11 (either hands-on / Native step-by-step or Subagent-driven) and run our first live `muse-glimmer-1.5-30b` Eval Scorecard on the 62-page NBA PDF (+ NAAC PDF when received).
