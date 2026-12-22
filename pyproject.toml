@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "niriksha-agent-lab"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "pydantic-settings>=2.2",
+    "langgraph",
+    "pymupdf",
+    "docling",
+    "simpleeval",
+    "httpx",
+    "tenacity",
+    "sqlalchemy[asyncio]",
+    "aiosqlite",
+    "qdrant-client",
+    "fastembed",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
