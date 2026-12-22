@@ -50,6 +50,32 @@ def test_checkpoint_invalidated_on_pdf_sha_change(tmp_path: Path):
     assert load_valid_checkpoint(cp, pdf_sha256="sha_v2", schema_version="2.1") is None
 
 
+def test_coerce_submission_skips_non_numeric_text_worked_examples():
+    from src.agents.section_react_agent import _coerce_submission
+
+    win = SectionWindow(section_code="A.8", title="Programs", start_page=4, end_page=5)
+    contract, _ = _coerce_submission(
+        win,
+        {
+            "section_contract": {
+                "semantic_evidence": {"intent_summary": "List of programs"},
+                "math": {
+                    "worked_example_tests": [
+                        {
+                            "label": "Example Table A8.1",
+                            "inputs": {"department": "Computer Science and Engineering", "program": "BE (CSE)"},
+                            "expected_output": "BE (CSE)",
+                        }
+                    ]
+                },
+            }
+        },
+        "nba.pdf",
+        1,
+    )
+    assert contract.math.worked_example_tests == []
+
+
 class _SelfHealingMockLLM:
     """Simulates Round 1 missing /RF1 on Page 35, Observe catching Case 2 failure, and Round 2 using tools to self-heal."""
 

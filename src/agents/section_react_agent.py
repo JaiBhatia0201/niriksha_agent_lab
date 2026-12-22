@@ -186,12 +186,31 @@ def _coerce_submission(
             )
     examples: list[WorkedExampleTest] = []
     for ex in math_raw.get("worked_example_tests") or []:
-        if isinstance(ex, dict) and isinstance(ex.get("inputs"), dict) and ex.get("expected_output") is not None:
+        if not isinstance(ex, dict) or not isinstance(ex.get("inputs"), dict):
+            continue
+        expected = ex.get("expected_output")
+        if isinstance(expected, str):
+            try:
+                expected = float(expected.strip().rstrip("%"))
+            except ValueError:
+                continue
+        if not isinstance(expected, (int, float, bool)):
+            continue
+        clean_inputs: dict[str, float | int | bool] = {}
+        for k, v in ex["inputs"].items():
+            if isinstance(v, (int, float, bool)):
+                clean_inputs[str(k)] = v
+            elif isinstance(v, str):
+                try:
+                    clean_inputs[str(k)] = float(v.strip().rstrip("%"))
+                except ValueError:
+                    continue
+        if clean_inputs:
             examples.append(
                 WorkedExampleTest(
                     label=str(ex.get("label") or "Worked Example"),
-                    inputs=ex["inputs"],
-                    expected_output=ex["expected_output"],
+                    inputs=clean_inputs,
+                    expected_output=expected,
                 )
             )
 
@@ -303,9 +322,17 @@ async def run_inner_react_round(
         res = workbench.execute(t_name, t_args, trace, round_index=round_index)
 
         if t_name == "submit_section_contract" and res.submitted_payload is not None:
-            contract, gates = _coerce_submission(window, res.submitted_payload, workbench.pdf_filename, round_index)
-            trace.ensure_round(round_index).latency_ms = round((time.perf_counter() - t0) * 1000.0, 2)
-            return contract, gates
+            try:
+                contract, gates = _coerce_submission(window, res.submitted_payload, workbench.pdf_filename, round_index)
+                trace.ensure_round(round_index).latency_ms = round((time.perf_counter() - t0) * 1000.0, 2)
+                return contract, gates
+            except Exception as exc:
+                messages.append({"role": "assistant", "content": "Calling submit_section_contract(...)"})
+                messages.append({
+                    "role": "user",
+                    "content": f"[Submission Validation Error]: {exc}\nFix the invalid field types and call `submit_section_contract` again.",
+                })
+                continue
 
         # Append compact assistant step + multimodal/text tool observation back into message list.
         messages.append({

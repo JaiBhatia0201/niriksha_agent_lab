@@ -56,7 +56,8 @@
     <div class="controls">
       <input id="file-input" type="file" accept=".pdf" />
       <label style="font-size:12px;color:var(--muted)"><input id="use-sample" type="checkbox" checked /> Real NBA PDF</label>
-      <input id="page-range" type="text" value="6,14,35" placeholder="e.g. 6,14,35 or blank=Full" style="width:125px" />
+      <input id="page-range" type="text" value="" placeholder="Blank = Full PDF (or 6,14,35)" style="width:185px" />
+      <button id="quick-slice-btn" class="sec" title="Fill pages 6,14,35 for quick 3-page test">3-Pg Test</button>
       <select id="mode-select">
         <option value="preview">Stage 0 Preview (0 LLM calls)</option>
         <option value="agentic">Full Agentic Loop (30B Vision)</option>
@@ -291,7 +292,13 @@
     };
 
     $("file-input").onchange = () => {
-      if ($("file-input").files[0]) $("use-sample").checked = false;
+      if ($("file-input").files[0]) {
+        $("use-sample").checked = false;
+        $("page-range").value = "";
+      }
+    };
+    $("quick-slice-btn").onclick = () => {
+      $("page-range").value = "6,14,35";
     };
 
     $("eval-btn").onclick = async () => {

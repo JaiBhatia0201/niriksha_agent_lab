@@ -129,7 +129,14 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
     cfg = settings or get_settings()
     base_dir = Path(data_dir) if data_dir is not None else cfg.SANDBOX_DATA_DIR
     store = PerceptionStore(cache_dir=base_dir / "cache")
-    triple_store = SandboxTripleStore(base_dir=base_dir, embed_fn=deterministic_hash_embedding)
+    triple_store = SandboxTripleStore(
+        base_dir=base_dir,
+        embed_fn=deterministic_hash_embedding,
+        database_url=None if data_dir is not None else cfg.DATABASE_URL,
+        qdrant_url=None if data_dir is not None else cfg.QDRANT_URL,
+        template_collection=cfg.QDRANT_TEMPLATE_COLLECTION,
+        prequal_collection=cfg.QDRANT_PREQUAL_COLLECTION,
+    )
     pdf_sha_by_fw: dict[str, str] = {}
     sha_index_path = base_dir / "fw_sha_index.json"
     if sha_index_path.exists():
@@ -173,7 +180,7 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
     async def ingest_pdf_endpoint(
         file: UploadFile | None = File(None),
         use_sample_nba: bool = Form(False),
-        page_range: str = Form("6,14,35"),
+        page_range: str = Form(""),  # Blank = process full document semantically
         mode: str = Form("preview"),  # "preview" (0 LLM calls) | "agentic" (full Dual-Loop)
     ) -> dict[str, Any]:
         tmp_path: Path | None = None
@@ -229,8 +236,28 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
                             max_tool_steps=cfg.MAX_TOOL_STEPS_PER_ROUND,
                         )
 
-                results = await asyncio.gather(*(_run_one(w) for w in fillable))
-                for sec, g_list, tr in results:
+                results = await asyncio.gather(*(_run_one(w) for w in fillable), return_exceptions=True)
+                for win, item in zip(fillable, results):
+                    if isinstance(item, Exception):
+                        sections.append(
+                            SectionRequirementContract(
+                                section_code=win.section_code,
+                                parent_code=win.parent_code,
+                                title=win.title,
+                                marks=win.marks,
+                                source_pages=list(range(win.start_page, win.end_page + 1)),
+                                verification_status="NEEDS_HUMAN_REVIEW",
+                                unresolved_issues=[
+                                    VerificationIssue(code="SECTION_RUNTIME_ERROR", message=str(item), severity="error")
+                                ],
+                            )
+                        )
+                        traces[win.section_code] = SectionExecutionTrace(
+                            section_code=win.section_code,
+                            final_status="NEEDS_HUMAN_REVIEW",
+                        )
+                        continue
+                    sec, g_list, tr = item
                     sections.append(sec)
                     gates.extend(g_list)
                     traces[sec.section_code] = tr

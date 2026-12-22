@@ -200,8 +200,8 @@ def build_deterministic_section_windows(
             elif m_dotted:
                 raw_code = re.sub(r"\s+", "", m_dotted.group(1))
                 clean_title, s_marks = _split_marks(m_dotted.group(2))
-                # Ignore worked-example numbered rows or prose lines without real title words.
-                if len(clean_title) < 3 or clean_title[0].islower():
+                # Ignore worked-example numbered rows, prose lines, or already-extracted duplicate section codes.
+                if len(clean_title) < 3 or clean_title[0].islower() or raw_code in known_codes:
                     if active is not None:
                         active.end_page = max(active.end_page, pno)
                         buf_lines.append(txt)
@@ -223,14 +223,14 @@ def build_deterministic_section_windows(
             elif m_pitem and active and (active.node_kind == "PART_HEADER" or active.section_code.startswith("A.")):
                 item_no = m_pitem.group(1)
                 clean_title = m_pitem.group(2).strip().rstrip(":")
-                # Avoid splitting numbered sub-notes ("1. Shall have...") inside a Part A note block.
-                if clean_title.lower().startswith(("shall ", "we need ", "faculty members ")):
+                p_letter = (current_part or "PART_A").replace("PART_", "")
+                code = f"{p_letter}.{item_no}"
+                # Avoid splitting numbered sub-notes ("1. Shall have...") or repeating an already-seen Part A item.
+                if code in known_codes or clean_title.lower().startswith(("shall ", "we need ", "faculty members ")):
                     active.end_page = max(active.end_page, pno)
                     buf_lines.append(txt)
                     continue
                 flush_active()
-                p_letter = (current_part or "PART_A").replace("PART_", "")
-                code = f"{p_letter}.{item_no}"
                 known_codes.add(code)
                 active = SectionWindow(
                     section_code=code,

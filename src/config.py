@@ -24,6 +24,10 @@ class SandboxSettings(BaseSettings):
     MAX_TOOL_STEPS_PER_ROUND: int = 10
 
     SANDBOX_DATA_DIR: Path = REPO_ROOT / "sandbox_data"
+    DATABASE_URL: str = ""  # Optional Postgres URL (e.g. postgresql+asyncpg://postgres:postgres@localhost:5433/agent_lab_db); blank -> local SQLite
+    QDRANT_URL: str = ""    # Optional Docker Qdrant URL (e.g. http://localhost:6333); blank -> local-disk Qdrant
+    QDRANT_TEMPLATE_COLLECTION: str = "agent_lab_template_vectors"
+    QDRANT_PREQUAL_COLLECTION: str = "agent_lab_prequal_vectors"
     STUDIO_HOST: str = "127.0.0.1"
     STUDIO_PORT: int = 8090
 

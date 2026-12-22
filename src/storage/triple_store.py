@@ -87,6 +87,10 @@ class SandboxTripleStore:
         self,
         base_dir: Path | str = Path("sandbox_data"),
         embed_fn: Callable[[list[str]], list[list[float]]] | None = None,
+        database_url: str | None = None,
+        qdrant_url: str | None = None,
+        template_collection: str = TEMPLATE_VECTOR_COLLECTION,
+        prequal_collection: str = PREQUAL_VECTOR_COLLECTION,
     ) -> None:
         self.base_dir = Path(base_dir)
         self.vault_dir = self.base_dir / "vault"
@@ -96,15 +100,22 @@ class SandboxTripleStore:
         self.qdrant_dir.mkdir(parents=True, exist_ok=True)
 
         self.embed_fn = embed_fn or default_fastembed_fn
-        self._engine = create_async_engine(f"sqlite+aiosqlite:///{self.sqlite_path}", future=True)
+        self.database_url = (database_url or "").strip() or f"sqlite+aiosqlite:///{self.sqlite_path}"
+        self.qdrant_url = (qdrant_url or "").strip() or None
+        self.template_collection = template_collection
+        self.prequal_collection = prequal_collection
+
+        self._engine = create_async_engine(self.database_url, future=True)
         self._session_factory = async_sessionmaker(self._engine, expire_on_commit=False, class_=AsyncSession)
         self._qdrant: QdrantClient | None = None
 
     def _get_qdrant(self) -> QdrantClient:
         if self._qdrant is None:
-            self._qdrant = QdrantClient(path=str(self.qdrant_dir))
+            self._qdrant = (
+                QdrantClient(url=self.qdrant_url) if self.qdrant_url else QdrantClient(path=str(self.qdrant_dir))
+            )
             existing = {c.name for c in self._qdrant.get_collections().collections}
-            for col in (TEMPLATE_VECTOR_COLLECTION, PREQUAL_VECTOR_COLLECTION):
+            for col in (self.template_collection, self.prequal_collection):
                 if col not in existing:
                     self._qdrant.create_collection(
                         collection_name=col,
@@ -154,7 +165,15 @@ class SandboxTripleStore:
                 existing.vault_json_path = str(vault_path)
                 existing.updated_at = now
 
+            seen_codes: set[str] = set()
+            unique_sections = []
             for sec in bundle.sections:
+                if sec.section_code in seen_codes:
+                    continue
+                seen_codes.add(sec.section_code)
+                unique_sections.append(sec)
+
+            for sec in unique_sections:
                 row_id = str(uuid.uuid5(uuid.NAMESPACE_DNS, f"{fw_code}:{sec.section_code}"))
                 session.add(
                     SandboxSectionRow(
@@ -170,18 +189,18 @@ class SandboxTripleStore:
                 )
             await session.commit()
 
-        # Store #3: Local-Disk Qdrant Semantic Collections
+        # Store #3: Qdrant Semantic Collections (Docker Qdrant or Local-Disk Qdrant)
         qdrant = self._get_qdrant()
         t_points: list[PointStruct] = []
-        if bundle.sections:
+        if unique_sections:
             sec_texts = [
                 f"Section {s.section_code}: {s.title}\nIntent: {s.semantic_evidence.intent_summary}\n"
                 f"Artifacts: {', '.join(s.semantic_evidence.expected_evidence_artifacts)}\n"
                 f"Checklist: {'; '.join(s.semantic_evidence.mandatory_dimensions)}"
-                for s in bundle.sections
+                for s in unique_sections
             ]
             sec_vecs = self.embed_fn(sec_texts)
-            for s, vec in zip(bundle.sections, sec_vecs):
+            for s, vec in zip(unique_sections, sec_vecs):
                 pid = str(uuid.uuid5(uuid.NAMESPACE_DNS, f"{fw_code}:sec:{s.section_code}"))
                 t_points.append(
                     PointStruct(
@@ -197,7 +216,7 @@ class SandboxTripleStore:
                         },
                     )
                 )
-            qdrant.upsert(collection_name=TEMPLATE_VECTOR_COLLECTION, points=t_points)
+            qdrant.upsert(collection_name=self.template_collection, points=t_points)
 
         pq_points: list[PointStruct] = []
         if bundle.eligibility.rules:
@@ -220,7 +239,7 @@ class SandboxTripleStore:
                         },
                     )
                 )
-            qdrant.upsert(collection_name=PREQUAL_VECTOR_COLLECTION, points=pq_points)
+            qdrant.upsert(collection_name=self.prequal_collection, points=pq_points)
 
         return {
             "framework_code": fw_code,
