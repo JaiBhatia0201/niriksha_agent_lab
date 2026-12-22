@@ -2,15 +2,21 @@
 
 ## Completed
 - [x] Audited `EkamVistar_Niriksha` codebase and all 62 pages of real NBA SAR PDF (`2-SAR-UG-EG-T1_1 August 2024...pdf`).
-- [x] Created isolated sandbox `D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab` + Stage 1 micro-demo (`experiments/01_micro_builder_critic_demo.py`).
-- [x] Locked **Approach A** (Unified SAR + Pre-Qualifier Ingestion Engine).
-- [x] Confirmed full **RunPod `muse-glimmer-1.5-30b`** capabilities: **Multimodal Vision + 262,144 Context + 90,000 Safe Prompt Chars + 32,768 Max Output + Concurrency = 3 + Configurable 300s Timeout** (approved for use in this sandbox!).
-- [x] Upgraded **Pillar 1 Design Spec (v2)** (`docs/specs/2026-12-21-pillar1-template-ingestion-design.md`) and **11-Task Implementation Plan (v2)** (`docs/plans/2026-12-22-pillar1-template-ingestion-plan.md`) to implement:
-  1. **Nested Dual-Loop Engineering (`Act → Observe → Decide → Repeat`):** Inner autonomous tool-selecting ReAct loop (`7-Tool Workbench` + `ToolTracker`) + Outer Goal-Verification Critic Harness.
-  2. **Lecture 17 & 18 AI Evaluation & Human Scorecard Suite (`src/evals/`):** 4-Class Golden Dataset + Deterministic Code/Trace Checks + 5-Metric `1–5` LLM-as-a-Judge (`hallucination_free`) + Interactive HTML Loop-Replay & Old-vs-New Scorecard.
+- [x] Created isolated sandbox `D:\Jai\Projects\EKAMVISTAR\niriksha_agent_lab` + `AGENTS.md` + Stage 1 micro-demo.
+- [x] Approved & finalized Pillar 1 Design Spec (v2.1) and Build Plan (v2.1) for RunPod **`muse-glimmer-1.5-30b`** (Vision, 262K ctx, 32K out, 300s timeout, concurrency = 3).
+- [x] Implemented complete, atomic Pillar 1 codebase in `src/`:
+  - `src/config.py` & `src/contracts/{common,section,eligibility,traces,wires}.py`
+  - `src/gateway/runpod_client.py` (`RunPodVisionToolGateway` with vision + native `tools[]` -> JSON ReAct fallback)
+  - `src/tools/{math_sandbox,quote_verifier,workbench}.py` (`simpleeval`, line-wrap quote verifier, 7-Tool Workbench + `ToolTracker`)
+  - `src/perception/pdf_cache.py` (`PyMuPDF` + caption-anchored borderless table regions + lazy `Docling` + PNG cropper)
+  - `src/agents/{scout,section_react_agent,critic_harness,loop_graph,global_linker}.py` (Scout, Inner ReAct Agent, Deterministic+Multimodal Critic, LangGraph Dual-Loop with SHA-256 checkpoints, Variable Graph Linker)
+  - `src/storage/triple_store.py` & `src/adapters/niriksha_v2_adapter.py` (Vault + async SQLite + Local Qdrant + Niriksha V2 schema adapter)
+  - `src/evals/{golden_schema,deterministic_checks,llm_judge,runner}.py` + `tests/fixtures/{golden_dataset_nba.json,make_companion_pq_pdf.py}`
+  - `src/api.py`, `src/ui/gateway_studio.html`, `src/pipeline.py`, `src/cli.py` (Split-pane Document Gateway Studio UI on `http://127.0.0.1:8090`)
 
 ## In Progress
-- [ ] **Human Partner Confirmation on Updated Loop-Engineering & Eval Plan v2** before beginning Task 1 implementation (or supporting user's hands-on coding task-by-task).
+- [ ] Running full `pytest` verification suite & handing over the live **Document Gateway Studio UI** (`http://127.0.0.1:8090`) so Human Partner can test Stage 0 Preview (`0` LLM calls) and Full `muse-glimmer-1.5-30b` Agentic Loop (`Pages 6, 14, 35` -> Full PDF).
 
 ## Up Next
-- [ ] Execute Tasks 1–11 (either hands-on / Native step-by-step or Subagent-driven) and run our first live `muse-glimmer-1.5-30b` Eval Scorecard on the 62-page NBA PDF (+ NAAC PDF when received).
+- [ ] Copy RunPod `LLM_BASE_URL` + `LLM_API_KEY` into `niriksha_agent_lab/.env` and test `Pages 6, 14, 35` live on `muse-glimmer-1.5-30b` inside the Studio UI!
+- [ ] Test colleague's NAAC PDF when received to confirm multi-framework zero-hardcoding.

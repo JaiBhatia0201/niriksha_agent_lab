@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "niriksha-agent-lab"
-version = "0.1.0"
+version = "0.2.0"
 requires-python = ">=3.11"
 dependencies = [
     "pydantic>=2.7",
@@ -15,10 +15,14 @@ dependencies = [
     "simpleeval",
     "httpx",
     "tenacity",
+    "Pillow",
     "sqlalchemy[asyncio]",
     "aiosqlite",
     "qdrant-client",
     "fastembed",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
 ]
 
 [project.optional-dependencies]

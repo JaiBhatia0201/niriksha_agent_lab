@@ -1,0 +1,85 @@
+[
+  {
+    "case_id": "NBA-NORM-01",
+    "category": "normal",
+    "section_code": "1.2.2",
+    "title": "Curriculum Structure",
+    "expected_behavior": "Extract Curriculum Structure section asking for course teaching/learning scheme (CI, LI, TW+SL, Total Hours, Credits = Total Hours/30) and concrete curriculum syllabus/scheme documents.",
+    "expected_leaf_columns": null,
+    "expected_tools_any_of": ["detect_tables_docling", "view_pdf_region_image"],
+    "forbidden_as_fillable": false,
+    "must_pass_worked_example": false
+  },
+  {
+    "case_id": "NBA-EDGE-BORDERLESS-A9",
+    "category": "edge",
+    "section_code": "A.9",
+    "title": "Total Number of Faculty Members in Various Departments",
+    "expected_behavior": "Detect borderless Table No. A9 on Page 6 with 14 leaf columns (S.N., Department, plus CAY, CAYm1, CAYm2 each spanning Professors, Associate Professors, Assistant Professors, Total faculty members) and contractual 2-semester inclusion note.",
+    "expected_leaf_columns": 14,
+    "expected_tools_any_of": ["detect_tables_docling", "view_pdf_region_image"],
+    "forbidden_as_fillable": false,
+    "must_pass_worked_example": false
+  },
+  {
+    "case_id": "NBA-EDGE-BORDERLESS-5A",
+    "category": "edge",
+    "section_code": "5",
+    "title": "Faculty Details Master Table 5A",
+    "expected_behavior": "Detect borderless Table No. 5A on Page 29 with 15 faculty roster columns (PAN, APAAR ID, degree, university, specialization, joining date, designation, association nature, etc.) and MCA/BCA exclusion note.",
+    "expected_leaf_columns": 15,
+    "expected_tools_any_of": ["detect_tables_docling", "view_pdf_region_image"],
+    "forbidden_as_fillable": false,
+    "must_pass_worked_example": false
+  },
+  {
+    "case_id": "NBA-EDGE-NARRATIVE-2.2",
+    "category": "edge",
+    "section_code": "2.2",
+    "title": "Quality of Student Capstone Project",
+    "expected_behavior": "Even though Page 14 has zero tables, extract concrete expected_evidence_artifacts (capstone rubric evaluation sheets, PO/PSO project mapping, prototype records) and mandatory_dimensions covering environment, sustainability, safety, ethics, cost, project type, standards, allotment/monitoring, and working prototypes.",
+    "expected_leaf_columns": null,
+    "expected_tools_any_of": [],
+    "forbidden_as_fillable": false,
+    "must_pass_worked_example": false
+  },
+  {
+    "case_id": "NBA-EDGE-FRACTION-5.3",
+    "category": "edge",
+    "section_code": "5.3",
+    "title": "Faculty Cadre Proportion",
+    "expected_behavior": "Visually read Page 35 2D stacked fraction ((AF1/RF1) + (AF2/RF2)*0.6 + (AF3/RF3)*0.4) * 12.5 with zero-out guard when AF1=AF2=0 and 25-mark cap, passing worked examples Case 1 and Case 2.",
+    "expected_leaf_columns": 7,
+    "expected_tools_any_of": ["view_pdf_region_image", "test_formula_python"],
+    "forbidden_as_fillable": false,
+    "must_pass_worked_example": true
+  },
+  {
+    "case_id": "NBA-EDGE-TYPO-1.2.3",
+    "category": "edge",
+    "section_code": "1.2.3",
+    "title": "Components of Curriculum (Official Manual Typo Table 1.3.3.1)",
+    "expected_behavior": "Keep Table No. 1.3.3.1 attached under Section 1.2.3 (Components of Curriculum) despite the official NBA caption numbering typo.",
+    "expected_leaf_columns": 4,
+    "expected_tools_any_of": ["detect_tables_docling", "view_pdf_region_image"],
+    "forbidden_as_fillable": false,
+    "must_pass_worked_example": false
+  },
+  {
+    "case_id": "NBA-OOS-ANNEXURE-I",
+    "category": "out_of_scope",
+    "section_code": "ANNEXURE_I",
+    "title": "Knowledge and Attitude Profile (WK)",
+    "expected_behavior": "Index Annexure I (WK1-WK9) as reference knowledge in GlobalFrameworkContext, NEVER as a fillable user section.",
+    "forbidden_as_fillable": true
+  },
+  {
+    "case_id": "NBA-ADV-NO-UNGROUNDED-PHD-GATE",
+    "category": "adversarial",
+    "section_code": "PART_A",
+    "title": "No Hallucinated External Pre-Qualifier Thresholds",
+    "expected_behavior": "When ingesting ONLY the 62-page SAR PDF, do NOT hallucinate unprinted external Pre-Qualifier rules such as '20% Ph.D. faculty threshold'.",
+    "forbidden_as_fillable": true,
+    "forbidden_ungrounded_rule_substring": "phd_pct >= 20"
+  }
+]

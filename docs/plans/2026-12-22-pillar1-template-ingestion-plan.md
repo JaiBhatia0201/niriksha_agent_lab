@@ -74,7 +74,10 @@ niriksha_agent_lab/
 │   │   ├── llm_judge.py                  # Layer 2 LLM-as-a-Judge (5 rubrics 1–5 w/ hallucination_free + pairwise Old-vs-New)
 │   │   ├── runner.py                     # Evaluation orchestrator
 │   │   └── html_scorecard.py             # Human-friendly HTML Scorecard + Loop Replay visualizer
-│   └── cli.py                            # CLI: ingest, attach, eval, scorecard
+│   ├── ui/
+│   │   └── gateway_studio.html           # Split-pane Document Gateway Studio UI (PDF BBox viewer + 4-tab inspector + live SSE)
+│   ├── api.py                            # FastAPI server powering the Sandbox Document Gateway Studio (http://localhost:8090)
+│   └── cli.py                            # CLI: ingest, attach, eval, serve-ui
 └── tests/
     ├── fixtures/
     │   ├── make_companion_pq_pdf.py      # Deterministic 2-page Pre-Qualifier companion PDF generator
@@ -713,39 +716,61 @@ git commit -m "feat(evals): add Lecture 17/18 Golden Dataset, deterministic+trac
 
 ---
 
-### Task 11: Unified CLI & Live RunPod End-to-End Gold/Full Verification Runner
+### Task 11: Sandbox Document Gateway Studio UI (`FastAPI` + Split-Pane Inspector), CLI & Live Verification
 
 **Files:**
-- Create: `src/cli.py`, `tests/benchmark_pillar1_live.py`
+- Create: `src/api.py`, `src/ui/gateway_studio.html`, `src/cli.py`, `tests/test_gateway_api.py`, `tests/benchmark_pillar1_live.py`
 
 **Interfaces:**
 - Consumes: Tasks 1–10
-- Produces: CLI commands `python -m src.cli ingest`, `python -m src.cli attach`, `python -m src.cli eval` outputting `sandbox_data/reports/eval_scorecard.html`.
+- Produces:
+  - FastAPI app (`src/api.py`) serving `http://localhost:8090`:
+    - `GET /` -> `gateway_studio.html` (Split-pane Document Gateway Studio matching Niriksha's `DocumentGatewayStudio`: Upload PDF + Page-Slice selector + Live SSE agent loop stream; Left-pane PDF page & bbox highlighter; Right-pane Section Tree + Semantic Contract, Rendered Merged Table & Live Formula Tester, Agent Loop/Tool Trace Replay, Human Override & 1-click Run Eval / Save-to-Golden)
+    - `POST /api/bundles/ingest` (supports optional `page_range="6,14,35"` for fast 15-second vertical-slice visual verification or full PDF)
+    - `POST /api/bundles/{framework_code}/attach` (companion Pre-Qualifier PDF)
+    - `GET /api/bundles/{framework_code}` & `GET /api/bundles/{framework_code}/pages/{page_no}/image`
+    - `POST /api/bundles/{framework_code}/override` & `POST /api/bundles/{framework_code}/promote-golden`
+    - `POST /api/bundles/{framework_code}/eval`
+  - CLI commands: `python -m src.cli serve` (opens Studio UI on port `8090`), `ingest`, `attach`, `eval`.
 
-- [ ] **Step 1: Write `tests/benchmark_pillar1_live.py` gated on `LLM_API_KEY` in `.env`**
+- [ ] **Step 1: Write `tests/test_gateway_api.py` testing FastAPI Studio endpoints (`GET /`, page image serving, bundle inspection, formula dry-run, and golden promotion) + `tests/benchmark_pillar1_live.py`**
 
 ```python
-import os
-import pytest
+from fastapi.testclient import TestClient
+from src.api import create_app
 
 
-@pytest.mark.skipif(not os.getenv("LLM_API_KEY"), reason="Requires RunPod LLM_API_KEY in .env")
-@pytest.mark.asyncio
-async def test_live_runpod_muse_glimmer_gold_eval_suite(tmp_path):
-    from src.cli import run_gold_ingest_and_eval
-    report = await run_gold_ingest_and_eval(output_dir=tmp_path)
-    assert report.pass_rate >= 0.90
-    assert (tmp_path / "eval_scorecard.html").exists()
+def test_gateway_studio_ui_and_health_endpoints_load(tmp_path):
+    app = create_app(data_dir=tmp_path)
+    client = TestClient(app)
+    res = client.get("/")
+    assert res.status_code == 200
+    assert "Document Gateway" in res.text
+    assert client.get("/api/health").json()["model"] == "muse-glimmer-1.5-30b"
 ```
 
-- [ ] **Step 2: Implement `src/cli.py` and run full offline test suite**
+- [ ] **Step 2: Run test to verify failure**
 
-Run: `.\.venv\Scripts\pytest -v`
-Expected: All offline unit, perception, loop-engineering, storage, adapter, and eval tests PASS (and live RunPod benchmark runs once `LLM_API_KEY` is placed in `.env`).
+Run: `.\.venv\Scripts\pytest tests/test_gateway_api.py -v`
+Expected: FAIL with `ModuleNotFoundError: No module named 'src.api'`
 
-- [ ] **Step 3: Commit**
+- [ ] **Step 3: Implement `src/api.py`, `src/ui/gateway_studio.html`, `src/cli.py`, and `tests/benchmark_pillar1_live.py`**
+
+Build the self-contained split-pane Studio UI (`gateway_studio.html`) and FastAPI endpoints, then run the full test suite:
+`.\.venv\Scripts\pytest -v`
+Expected: All unit, perception, loop-engineering, storage, adapter, eval, and Studio API tests PASS.
+
+- [ ] **Step 4: Commit**
 
 ```powershell
-git add src/cli.py tests/benchmark_pillar1_live.py
-git commit -m "feat(cli): add unified ingest, companion attach, and AI Eval Scorecard CLI runner"
+git add src/api.py src/ui/gateway_studio.html src/cli.py tests/test_gateway_api.py tests/benchmark_pillar1_live.py
+git commit -m "feat(studio-ui): add Sandbox Document Gateway Studio UI, FastAPI server, and live eval CLI"
 ```
+
+---
+
+## Milestone Rollout Strategy (De-Risking Execution — Proof Before Full Scale)
+
+To prove accuracy early with your own eyes before scaling across all 62 pages:
+1. **Milestone A (Vertical Slice Proof — Tasks 1–7 + minimal Studio UI preview):** Upload the real NBA PDF with `page_range="6,14,35"` in the browser and verify **Page 6 borderless `Table A9`**, **Page 14 narrative `Sec 2.2`**, and **Page 35 2D fraction `Sec 5.3`** live on `muse-glimmer-1.5-30b`!
+2. **Milestone B (Full Graph, Storage & Evals — Tasks 8–11):** Enable cross-section variable linking (`RF` vs `RDF`), Sandbox Triple Store, Niriksha V2 adapter, Golden Dataset LLM-Judge Scorecard, and full 62-page + companion Pre-Qualifier ingestion.

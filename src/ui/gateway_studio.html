@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niriksha Agent Lab — Document Gateway Studio</title>
+  <style>
+    :root{--bg:#0b1120;--panel:#131c31;--panel2:#0f172a;--border:#26324d;--text:#f1f5f9;--muted:#94a3b8;--primary:#3b82f6;--ok:#10b981;--warn:#f59e0b;--err:#ef4444;}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--text);font-size:13px;height:100vh;display:flex;flex-direction:column}
+    header{background:var(--panel);border-bottom:1px solid var(--border);padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+    h1{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+    .pill{font-size:11px;padding:3px 9px;border-radius:999px;border:1px solid var(--border);background:var(--panel2);color:var(--muted)}
+    .pill.ok{color:#6ee7b7;border-color:#065f46;background:#052e22}
+    .pill.warn{color:#fcd34d;border-color:#92400e;background:#3a2006}
+    .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+    input[type=text],select,textarea{background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:6px 8px;font-size:12px}
+    button{background:var(--primary);color:#fff;border:none;border-radius:6px;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer}
+    button.sec{background:var(--panel2);border:1px solid var(--border);color:var(--text)}
+    button:disabled{opacity:.5;cursor:not-allowed}
+    main{flex:1;display:grid;grid-template-columns:1.05fr 1fr;overflow:hidden;min-height:0}
+    .pane{display:flex;flex-direction:column;overflow:hidden;border-right:1px solid var(--border)}
+    .pane-bar{padding:8px 12px;background:var(--panel);border-bottom:1px solid var(--border);display:flex;gap:8px;align-items:center;justify-content:space-between}
+    .viewer-scroll{flex:1;overflow:auto;padding:12px;background:#060b16;display:flex;justify-content:center;align-items:flex-start}
+    .page-stage{position:relative;display:inline-block;max-width:100%}
+    .page-stage img{max-width:100%;height:auto;display:block;border:1px solid var(--border);border-radius:4px;background:#fff}
+    .page-stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+    .right-split{flex:1;display:grid;grid-template-columns:210px 1fr;overflow:hidden;min-height:0}
+    .tree{overflow-y:auto;border-right:1px solid var(--border);background:var(--panel2);padding:8px}
+    .tree-item{padding:7px 8px;border-radius:6px;margin-bottom:4px;cursor:pointer;border:1px solid transparent}
+    .tree-item:hover{background:#1a2540}
+    .tree-item.active{background:#1d2e54;border-color:var(--primary)}
+    .badge{font-size:10px;padding:1px 6px;border-radius:4px;margin-left:4px}
+    .b-ok{background:#052e22;color:#6ee7b7}.b-warn{background:#3a2006;color:#fcd34d}
+    .inspector{display:flex;flex-direction:column;overflow:hidden}
+    .tabs{display:flex;gap:4px;padding:8px 12px;border-bottom:1px solid var(--border);background:var(--panel)}
+    .tab{background:transparent;border:1px solid transparent;color:var(--muted);padding:5px 10px}
+    .tab.active{background:var(--panel2);border-color:var(--border);color:var(--text)}
+    .tab-body{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:12px}
+    .card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:12px}
+    .card h3{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+    ul{padding-left:18px;display:flex;flex-direction:column;gap:4px}
+    table{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px}
+    th,td{border:1px solid var(--border);padding:5px 7px;text-align:left}
+    th{background:#0b1220;color:#cbd5e1}
+    pre{background:#060b16;border:1px solid var(--border);border-radius:6px;padding:10px;font-size:11px;overflow:auto;max-height:340px;white-space:pre-wrap}
+    .status{font-size:12px;color:#93c5fd}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Niriksha Agent Lab — Document Gateway Studio <span id="model-pill" class="pill">Checking...</span></h1>
+      <div id="status-msg" class="status">Ready. Upload a PDF or test the real 62-page NBA sample on Pages 6, 14, 35.</div>
+    </div>
+    <div class="controls">
+      <input id="file-input" type="file" accept=".pdf" />
+      <label style="font-size:12px;color:var(--muted)"><input id="use-sample" type="checkbox" checked /> Real NBA PDF</label>
+      <input id="page-range" type="text" value="6,14,35" placeholder="e.g. 6,14,35 or blank=Full" style="width:125px" />
+      <select id="mode-select">
+        <option value="preview">Stage 0 Preview (0 LLM calls)</option>
+        <option value="agentic">Full Agentic Loop (30B Vision)</option>
+      </select>
+      <button id="run-btn">Run Ingestion</button>
+      <button id="eval-btn" class="sec">Run Eval Scorecard</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="pane">
+      <div class="pane-bar">
+        <div style="display:flex;gap:6px;align-items:center">
+          <button id="prev-page" class="sec">&larr; Prev</button>
+          <span id="page-label">Page 1 / 1</span>
+          <button id="next-page" class="sec">Next &rarr;</button>
+        </div>
+        <label style="font-size:12px;color:var(--muted)"><input id="show-boxes" type="checkbox" checked /> Highlight Detected Table BBoxes</label>
+      </div>
+      <div class="viewer-scroll">
+        <div class="page-stage">
+          <img id="page-img" alt="Upload or run ingestion to view PDF page" />
+          <svg id="bbox-svg"></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="pane" style="border-right:none">
+      <div class="pane-bar">
+        <span id="bundle-meta">No bundle loaded</span>
+        <select id="bundle-picker" style="min-width:190px"><option value="">Saved Bundles...</option></select>
+      </div>
+      <div class="right-split">
+        <div class="tree" id="section-tree"></div>
+        <div class="inspector">
+          <div class="tabs">
+            <button class="tab active" data-tab="semantic">Semantic Contract</button>
+            <button class="tab" data-tab="tables">Tables &amp; Formula Lab</button>
+            <button class="tab" data-tab="trace">Loop &amp; Tool Trace</button>
+            <button class="tab" data-tab="override">Override &amp; Export</button>
+          </div>
+          <div class="tab-body" id="tab-body">
+            <div class="card">Click <b>Run Ingestion</b> to inspect Stage 0 borderless table regions, semantic evidence checklists, visual formulas, and live loop traces.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let state = { bundle: null, fw: "", page: 1, totalPages: 1, selectedCode: null, tab: "semantic", boxes: null };
+
+    const $ = (id) => document.getElementById(id);
+
+    async function init() {
+      const h = await fetch("/api/health").then(r => r.json());
+      const pill = $("model-pill");
+      pill.textContent = `${h.model} · ${h.llm_configured ? "RunPod Ready" : "Preview Only (add .env)"}`;
+      pill.className = "pill " + (h.llm_configured ? "ok" : "warn");
+      await refreshBundles();
+    }
+
+    async function refreshBundles() {
+      const { bundles } = await fetch("/api/bundles").then(r => r.json());
+      const sel = $("bundle-picker");
+      sel.innerHTML = `<option value="">Saved Bundles (${bundles.length})...</option>` +
+        bundles.map(b => `<option value="${b.framework_code}">${b.framework_code} (${b.sections_count} secs)</option>`).join("");
+    }
+
+    async function loadBundle(fw) {
+      if (!fw) return;
+      const data = await fetch(`/api/bundles/${encodeURIComponent(fw)}`).then(r => r.json());
+      state.bundle = data.bundle;
+      state.fw = fw;
+      state.totalPages = data.total_pages || 1;
+      const firstSec = state.bundle.sections[0];
+      state.selectedCode = firstSec ? firstSec.section_code : null;
+      state.page = firstSec && firstSec.source_pages[0] ? firstSec.source_pages[0] : 1;
+      $("bundle-meta").textContent = `${fw} · ${state.bundle.sections.length} sections · ${state.bundle.eligibility.rules.length} gates`;
+      renderTree();
+      renderTab();
+      await loadPage(state.page);
+    }
+
+    async function loadPage(pno) {
+      if (!state.fw) return;
+      state.page = Math.max(1, Math.min(state.totalPages, pno));
+      $("page-label").textContent = `Page ${state.page} / ${state.totalPages}`;
+      $("page-img").src = `/api/bundles/${encodeURIComponent(state.fw)}/pages/${state.page}/image`;
+      state.boxes = await fetch(`/api/bundles/${encodeURIComponent(state.fw)}/pages/${state.page}/boxes`).then(r => r.json());
+      renderBoxes();
+    }
+
+    function renderBoxes() {
+      const svg = $("bbox-svg");
+      if (!$("show-boxes").checked || !state.boxes) { svg.innerHTML = ""; return; }
+      svg.setAttribute("viewBox", `0 0 ${state.boxes.width} ${state.boxes.height}`);
+      svg.innerHTML = state.boxes.tables.map(t => {
+        const [x0, y0, x1, y1] = t.bbox;
+        const col = t.is_example ? "#f59e0b" : "#3b82f6";
+        return `<rect x="${x0}" y="${y0}" width="${Math.max(10, x1-x0)}" height="${Math.max(10, y1-y0)}" fill="${col}18" stroke="${col}" stroke-width="2" stroke-dasharray="${t.detector==='caption_region'?'6,4':'none'}" />`;
+      }).join("");
+    }
+
+    function renderTree() {
+      if (!state.bundle) return;
+      $("section-tree").innerHTML = state.bundle.sections.map(s => {
+        const active = s.section_code === state.selectedCode ? "active" : "";
+        const ok = s.verification_status === "VERIFIED";
+        return `<div class="tree-item ${active}" data-code="${s.section_code}">
+          <div><b>${s.section_code}</b><span class="badge ${ok?'b-ok':'b-warn'}">${ok?'OK':'REV'}</span></div>
+          <div style="color:var(--muted);font-size:11px">${s.title}</div>
+        </div>`;
+      }).join("");
+      $("section-tree").querySelectorAll(".tree-item").forEach(el => {
+        el.onclick = () => {
+          state.selectedCode = el.dataset.code;
+          const sec = state.bundle.sections.find(x => x.section_code === state.selectedCode);
+          if (sec && sec.source_pages[0]) loadPage(sec.source_pages[0]);
+          renderTree();
+          renderTab();
+        };
+      });
+    }
+
+    function renderTab() {
+      const body = $("tab-body");
+      document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === state.tab));
+      if (!state.bundle) return;
+      const sec = state.bundle.sections.find(s => s.section_code === state.selectedCode);
+      if (!sec) { body.innerHTML = "<div class='card'>Select a section on the left.</div>"; return; }
+
+      if (state.tab === "semantic") {
+        const ev = sec.semantic_evidence;
+        body.innerHTML = `
+          <div class="card"><h3>Intent Summary (Pages: ${sec.source_pages.join(", ")})</h3><p>${ev.intent_summary || "(empty)"}</p></div>
+          <div class="card"><h3>Expected Real Source Files (Single Pool)</h3><ul>${(ev.expected_evidence_artifacts||[]).map(x=>`<li>${x}</li>`).join("") || "<li>None</li>"}</ul></div>
+          <div class="card"><h3>Mandatory Rubric Dimensions</h3><ul>${(ev.mandatory_dimensions||[]).map(x=>`<li>${x}</li>`).join("") || "<li>None</li>"}</ul></div>
+          <div class="card"><h3>Entity Grain &amp; Exclusions</h3><p><b>Grain:</b> ${ev.entity_grain || "—"} | <b>Window:</b> ${ev.required_time_window || "—"}</p><ul>${(ev.scope_and_exclusion_rules||[]).map(x=>`<li>${x}</li>`).join("")}</ul></div>
+        `;
+      } else if (state.tab === "tables") {
+        const tblHtml = sec.tables.map(t => {
+          const rows = t.header_rows.map(r => `<tr>${r.map(c=>`<th>${c}</th>`).join("")}</tr>`).join("");
+          const leaves = t.leaf_columns.map(c => `<span class="pill">${c.label} (${c.data_type})</span>`).join(" ");
+          return `<div class="card"><h3>${t.caption || t.table_id} (${t.archetype})</h3><table>${rows}</table><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:4px">${leaves}</div></div>`;
+        }).join("") || `<div class="card">No tables attached to this section.</div>`;
+        const forms = sec.math.formulas.map((f, i) => `
+          <div class="card"><h3>Formula: ${f.target_symbol}</h3>
+            <pre>${f.expression}</pre>
+            <div style="display:flex;gap:6px;margin-top:8px">
+              <input id="fx-in-${i}" type="text" value='{"AF1":1,"RF1":1,"AF2":4,"RF2":2,"AF3":8,"RF3":9}' style="flex:1" />
+              <button class="sec" onclick="runFormula('${f.expression.replace(/'/g,"\\'")}', 'fx-in-${i}', 'fx-out-${i}')">Test Math</button>
+            </div>
+            <div id="fx-out-${i}" style="margin-top:6px;color:#6ee7b7"></div>
+          </div>`).join("");
+        const ex = sec.math.worked_example_tests.map(w => `<li>${w.passed ? "PASS" : "FAIL"} — <b>${w.label}</b>: expected=${w.expected_output}, computed=${w.computed_output}</li>`).join("");
+        body.innerHTML = tblHtml + forms + (ex ? `<div class="card"><h3>Worked-Example Unit Tests</h3><ul>${ex}</ul></div>` : "");
+      } else if (state.tab === "trace") {
+        const tr = state.bundle.traces[sec.section_code];
+        if (!tr) { body.innerHTML = "<div class='card'>No trace recorded.</div>"; return; }
+        body.innerHTML = `<div class="card"><h3>Trace Summary</h3><p>Status: <b>${tr.final_status}</b> | LLM Calls: <b>${tr.llm_calls_made}</b> | Tools: <b>${tr.total_tool_calls}</b> | Self-Healed: <b>${tr.self_healed}</b> | Mode: <b>${tr.tool_calling_mode}</b></p></div>` +
+          tr.rounds.map(r => `<div class="card"><h3>Round ${r.round_index} (${r.latency_ms} ms)</h3>
+            <ul>${r.tool_calls.map(c => `<li><b>${c.tool_name}</b> ${JSON.stringify(c.arguments)} &rarr; <i>${c.result_summary}</i></li>`).join("") || "<li>No tool calls</li>"}</ul>
+            ${r.feedback ? `<p style="margin-top:8px;color:${r.feedback.passed?'#6ee7b7':'#fcd34d'}"><b>Verifier:</b> ${r.feedback.passed ? "PASS" : [...r.feedback.deterministic_errors, ...r.feedback.critic_errors].join(" | ")}</p>` : ""}
+          </div>`).join("");
+      } else {
+        body.innerHTML = `
+          <div class="card"><h3>Human Override (Edit Section)</h3>
+            <label>Title</label><input id="ov-title" type="text" value="${sec.title.replace(/"/g,'&quot;')}" style="width:100%;margin:4px 0 8px" />
+            <label>Intent Summary</label><textarea id="ov-intent" rows="3" style="width:100%;margin:4px 0 8px">${sec.semantic_evidence.intent_summary}</textarea>
+            <div style="display:flex;gap:8px">
+              <button id="save-ov">Save Override</button>
+              <button id="save-gold" class="sec">Promote to Golden Eval</button>
+              <button id="view-export" class="sec">View Niriksha V2 Export</button>
+            </div>
+            <div id="ov-msg" style="margin-top:8px;color:#6ee7b7"></div>
+          </div>
+          <div class="card"><h3>Raw Export Preview</h3><pre id="export-pre">Click "View Niriksha V2 Export" above.</pre></div>
+        `;
+        $("save-ov").onclick = async () => {
+          const res = await fetch(`/api/bundles/${encodeURIComponent(state.fw)}/override`, {
+            method: "POST", headers: {"Content-Type":"application/json"},
+            body: JSON.stringify({ section_code: sec.section_code, title: $("ov-title").value, intent_summary: $("ov-intent").value })
+          }).then(r => r.json());
+          $("ov-msg").textContent = res.ok ? "Saved override & marked VERIFIED!" : JSON.stringify(res);
+          await loadBundle(state.fw);
+        };
+        $("save-gold").onclick = async () => {
+          const res = await fetch(`/api/bundles/${encodeURIComponent(state.fw)}/promote-golden`, {
+            method: "POST", headers: {"Content-Type":"application/json"},
+            body: JSON.stringify({ section_code: sec.section_code, expected_behavior: $("ov-intent").value || sec.title })
+          }).then(r => r.json());
+          $("ov-msg").textContent = `Saved to Golden Dataset (${res.total_golden_cases} total cases)!`;
+        };
+        $("view-export").onclick = async () => {
+          const data = await fetch(`/api/bundles/${encodeURIComponent(state.fw)}/niriksha-export`).then(r => r.json());
+          $("export-pre").textContent = JSON.stringify(data, null, 2);
+        };
+      }
+    }
+
+    async function runFormula(expr, inId, outId) {
+      try {
+        const inputs = JSON.parse($(inId).value);
+        const res = await fetch("/api/formula/test", {
+          method: "POST", headers: {"Content-Type":"application/json"},
+          body: JSON.stringify({ expression: expr, inputs })
+        }).then(r => r.json());
+        $(outId).textContent = res.ok ? `Computed Result = ${res.result}` : `Error: ${res.error}`;
+      } catch (e) { $(outId).textContent = `Invalid JSON inputs: ${e}`; }
+    }
+
+    $("run-btn").onclick = async () => {
+      const btn = $("run-btn"); btn.disabled = true;
+      $("status-msg").textContent = "Running ingestion...";
+      const fd = new FormData();
+      const f = $("file-input").files[0];
+      if (f && !$("use-sample").checked) fd.append("file", f);
+      else fd.append("use_sample_nba", "true");
+      fd.append("page_range", $("page-range").value);
+      fd.append("mode", $("mode-select").value);
+      try {
+        const res = await fetch("/api/bundles/ingest", { method: "POST", body: fd });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Failed");
+        $("status-msg").textContent = `Done (${data.mode})! Extracted ${data.bundle.sections.length} section(s).`;
+        await refreshBundles();
+        await loadBundle(data.bundle.context.framework_code);
+      } catch (e) {
+        $("status-msg").textContent = `Error: ${e.message}`;
+      } finally { btn.disabled = false; }
+    };
+
+    $("file-input").onchange = () => {
+      if ($("file-input").files[0]) $("use-sample").checked = false;
+    };
+
+    $("eval-btn").onclick = async () => {
+      if (!state.fw) { $("status-msg").textContent = "Run or select a bundle first."; return; }
+      $("status-msg").textContent = "Running Golden Dataset evaluation...";
+      const useJudge = $("mode-select").value === "agentic";
+      const data = await fetch(`/api/bundles/${encodeURIComponent(state.fw)}/eval?use_llm_judge=${useJudge}`, { method: "POST" }).then(r => r.json());
+      $("status-msg").innerHTML = `Eval: <b>${data.report.passed_cases}/${data.report.total_cases}</b> passed (${(data.report.pass_rate*100).toFixed(1)}%). <a href="${data.scorecard_url}" target="_blank" style="color:#6ee7b7;text-decoration:underline">Open Human Scorecard &rarr;</a>`;
+    };
+
+    $("bundle-picker").onchange = (e) => loadBundle(e.target.value);
+    $("prev-page").onclick = () => loadPage(state.page - 1);
+    $("next-page").onclick = () => loadPage(state.page + 1);
+    $("show-boxes").onchange = renderBoxes;
+    document.querySelectorAll(".tab").forEach(b => b.onclick = () => { state.tab = b.dataset.tab; renderTab(); });
+
+    init();
+  </script>
+</body>
+</html>

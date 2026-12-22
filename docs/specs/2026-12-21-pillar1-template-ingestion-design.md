@@ -110,3 +110,33 @@ To measure quality objectively and make agent behavior effortless for humans (yo
    - **Final Verdict Formula:** `final_pass = deterministic_pass and all(score >= 4 for score in judge_scores)`.
 4. **Human-Understandable Visual Scorecard & Loop Replay (`html_scorecard.html`):**
    - Plain-English section summaries, `1–5` metric bars with Judge explanations, **step-by-step visual replay of the `Act → Observe → Decide → Repeat` tool & self-healing trace**, and **Pairwise Old-Niriksha vs. New-Agent comparison**.
+
+
+---
+
+## 5. Exact LLM Call Map (Zero Hidden Calls)
+
+To keep latency predictable, debuggable, and cost-efficient on RunPod `muse-glimmer-1.5-30b`:
+
+| Pipeline Step | Uses LLM? | Exact Call Trigger & Count | Why |
+| :--- | :--- | :--- | :--- |
+| **Stage 0: Perception (`PyMuPDF` + `Docling`)** | **NO (`0` calls)** | Pure local Python | Extracts text coordinates, table grids, and crops PNGs deterministically. |
+| **Stage 1: Global Document Scout** | **YES (`1–2` calls / PDF)** | Once on TOC/Summary + Annexure headers | Extracts `time_clocks` (`CAY/LYG/CFY`), `total_marks_target`, and reference glossary rules; Python slices section boundaries. |
+| **Stage 2A: Inner Section ReAct Agent (`ACT`)** | **YES (`1` call simple; `2–4` calls complex)** | Section text is pre-attached on Turn 1. Simple narrative sections submit in `1` call; complex table/math sections call `view_pdf_region_image` / `detect_tables_docling` / `test_formula_python` before submitting. | Avoids wasted round-trips on simple text sections while giving full visual + Python math verification on hard sections. |
+| **Stage 2B: Outer Goal Verification (`OBSERVE`)** | **Gate A: `0` calls**<br>**Gate B: `0–1` call** | Gate A runs deterministic Python checks first (schema, header widths, `simpleeval` worked-example math, quote match, render-back column x-alignment). Gate B (Multimodal Critic LLM call) runs **only** on sections with complex tables, formulas, or warnings. | Saves ~50% of LLM calls by never running an LLM Critic on trivial 5-mark narrative prompts that pass all Python checks. |
+| **Stage 2C: Outer Retry (`REPEAT`)** | **Conditional (`+1–2` calls)** | Only when Gate A or Gate B catches a concrete defect (`max_outer_rounds = 3`). | ~85% of sections pass Round 1; retries fire only where self-healing is genuinely needed. |
+| **Stage 3: Variable Graph Linker, Triple Store & Niriksha Adapter** | **NO (`0` calls)** | Pure Python + local `fastembed` (`BAAI/bge-base-en-v1.5`) | Links `exports -> imports` (`RF` vs `RDF`), checks marks sum `== 1000`, and persists cleanly. |
+| **Stage 4: AI Eval Judge (`llm_judge.py`)** | **Optional (`1` call / Golden case)** | Only when running `Eval Suite` (never during normal upload) | Grades 5 semantic rubrics (`1–5`) against the Golden Dataset. |
+
+---
+
+## 6. Sandbox Document Gateway Studio UI (`http://localhost:8090`)
+
+Modeled after Niriksha's `DocumentGatewayStudio.tsx` & `DraftReviewInspector.tsx`, served directly by a lightweight FastAPI app (`src/api.py` + `src/ui/gateway_studio.html` — zero Node.js/Firebase setup):
+1. **Upload & Scope Bar:** Upload Template PDF (+ optional Companion Pre-Qualifier PDF) and choose **"Quick Page Slice (e.g., Pages 6, 14, 35)"** for 15-second testing OR **"Full Document"**, with live SSE progress of active agent loops & LLM calls.
+2. **Left Pane — Interactive PDF Page & Bounding-Box Viewer:** Crisp page image viewer (`< Prev | Page X / N | Next >`) that jumps to the selected section's page and highlights table/heading/formula bounding boxes.
+3. **Right Pane — Section Tree & 4-Tab Inspector:**
+   - **Tab 1 — Semantic Contract:** Plain-English intent, concrete single-pool files needed, mandatory rubric dimensions, time window, and exclusions.
+   - **Tab 2 — Table Blueprint & Live Formula Tester:** True HTML merged-cell (`colspan`/`rowspan`) preview, dynamic meta-table badges (`PSO1..k`, `CFYm1..3`), variable imports/exports, and interactive inputs to test the extracted `simpleeval` formula live + Worked-Example unit test badge.
+   - **Tab 3 — Agent Loop & Tool Trace (`Act → Observe → Decide → Repeat`):** Transparent step-by-step log of every LLM call, tool chosen, image crop inspected, Critic feedback, and latency.
+   - **Tab 4 — Human Override & "Save to Golden Eval":** Edit any field/column/formula if needed and promote verified sections into `golden_dataset.json` with 1 click, or trigger the 5-Rubric LLM Judge Scorecard.

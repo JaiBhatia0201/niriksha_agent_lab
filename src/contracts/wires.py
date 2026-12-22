@@ -1,4 +1,3 @@
-from pygments.lexer import default
 from pydantic import BaseModel, Field
 from src.contracts.section import (
     CompiledFormulaSpec,

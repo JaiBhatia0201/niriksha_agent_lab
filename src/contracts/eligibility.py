@@ -6,6 +6,7 @@ from src.contracts.common import (
     VerificationIssue,
 )
 from src.contracts.section import SectionRequirementContract
+from src.contracts.traces import SectionExecutionTrace
 
 
 class EligibilityGateRule(BaseModel):
@@ -27,6 +28,8 @@ class EligibilityGateContract(BaseModel):
 
 class FrameworkBundleContract(BaseModel):
     context: GlobalFrameworkContext
+    source_files: list[str] = Field(default_factory=list)
     sections: list[SectionRequirementContract] = Field(default_factory=list)
     eligibility: EligibilityGateContract = Field(default_factory=EligibilityGateContract)
+    traces: dict[str, SectionExecutionTrace] = Field(default_factory=dict)
     issues: list[VerificationIssue] = Field(default_factory=list)

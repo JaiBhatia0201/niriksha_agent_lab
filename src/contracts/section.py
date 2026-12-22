@@ -38,9 +38,54 @@ class TableOrFormBlueprint(BaseModel):
     caption: str = ""
     archetype: TableArchetype
     page_span: list[int] = Field(default_factory=list)
+    bbox: list[float] | None = None
     header_rows: list[list[str]] = Field(default_factory=list)
     leaf_columns: list[LeafColumnSpec] = Field(default_factory=list)
+    fixed_rows: list[str] = Field(default_factory=list)
+    footer_rows: list[str] = Field(default_factory=list)
     meta_table: MetaTableSpec | None = None
+
+    @classmethod
+    def from_header_grid(
+        cls,
+        *,
+        table_id: str,
+        caption: str = "",
+        archetype: TableArchetype = "repeating_entity_table",
+        header_rows: list[list[str]],
+        col_types: list[str] | None = None,
+        page_span: list[int] | None = None,
+        bbox: list[float] | None = None,
+        fixed_rows: list[str] | None = None,
+        footer_rows: list[str] | None = None,
+        meta_table: MetaTableSpec | None = None,
+    ) -> "TableOrFormBlueprint":
+        """Expand a multi-row merged header grid into typed flattened leaf columns."""
+        col_count = max((len(row) for row in header_rows), default=0)
+        leaf_columns: list[LeafColumnSpec] = []
+        types = col_types or []
+        for idx in range(col_count):
+            parts: list[str] = []
+            for row in header_rows:
+                cell = row[idx].strip() if idx < len(row) else ""
+                if cell and (not parts or parts[-1].lower() != cell.lower()):
+                    parts.append(cell)
+            col_type = types[idx] if idx < len(types) else "str"
+            leaf_columns.append(
+                LeafColumnSpec(index=idx, label=" - ".join(parts) or f"col_{idx}", data_type=col_type)
+            )
+        return cls(
+            table_id=table_id,
+            caption=caption,
+            archetype=archetype,
+            page_span=list(page_span or []),
+            bbox=list(bbox) if bbox else None,
+            header_rows=header_rows,
+            leaf_columns=leaf_columns,
+            fixed_rows=list(fixed_rows or []),
+            footer_rows=list(footer_rows or []),
+            meta_table=meta_table,
+        )
 
 
 class ScoringBracket(BaseModel):
