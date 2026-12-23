@@ -1,0 +1,112 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "2.8",
+      "parent_code": "2",
+      "title": "Steps Taken for Enhancing Industry Institute Partnerships",
+      "scope": "INSTITUTION",
+      "marks": 15.0,
+      "source_pages": [
+        14
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of steps taken to enhance Industry-Institute Partnerships, including partial delivery of courses, industry-supported labs, and industry-offered short-term programs/training.",
+        "expected_evidence_artifacts": [
+          "Industry-Institute Partnership activity records / MoUs with industry partners",
+          "Course delivery records showing partial delivery by industry experts",
+          "Industry-supported lab establishment / support documentation",
+          "Industry-offered short-term programs/training schedules and participation records"
+        ],
+        "mandatory_dimensions": [
+          "Partial delivery of courses by industry",
+          "Industry supported labs",
+          "Industry offered short-term programs/training"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "2.8",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of steps taken to enhance Industry-Institute Partnerships, including partial delivery of courses, industry-supported labs, and industry-offered short-term programs/training.",
+                    "expected_evidence_artifacts": [
+                      "Industry-Institute Partnership activity records / MoUs with industry partners",
+                      "Course delivery records showing partial delivery by industry experts",
+                      "Industry-supported lab establishment / support documentation",
+                      "Industry-offered short-term programs/training schedules and participation records"
+                    ],
+                    "mandatory_dimensions": [
+                      "Partial delivery of courses by industry",
+                      "Industry supported labs",
+                      "Industry offered short-term programs/training"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 4643.48,
+          "prompt_tokens": 2716,
+          "completion_tokens": 313
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2716,
+      "total_completion_tokens": 313,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

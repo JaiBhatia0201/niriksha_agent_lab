@@ -1,0 +1,224 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.3.2",
+      "parent_code": "1.3",
+      "title": "Mapping between the Courses and POs/PSOs",
+      "scope": "PROGRAM",
+      "marks": 15.0,
+      "source_pages": [
+        11
+      ],
+      "printed_caption_note": "Caption printed as Table No.1.3.1 under section 1.3.2",
+      "semantic_evidence": {
+        "intent_summary": "Map each Program Outcome (PO) and Program Specific Outcome (PSO) to the courses relevant to / contributing to it, showing course-PO/PSO connection.",
+        "expected_evidence_artifacts": [
+          "Course-PO/PSO mapping matrix / mapping table for the program",
+          "Program curriculum / course list with course codes and names",
+          "PO and PSO statements for the program"
+        ],
+        "mandatory_dimensions": [
+          "PO Number for each PO (PO1, PO2, ... PON)",
+          "List of Courses relevant to each PO",
+          "Additional rows for PSOs (PSO1, PSO2, ...)"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Only courses relevant to the POs/PSOs should be listed for each outcome",
+          "Add more rows for PSOs beyond the PO rows"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "1.3.1",
+          "caption": "Table No.1.3.1: Connection of courses with POs/PSOs.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            11
+          ],
+          "bbox": [
+            109.7,
+            631.2,
+            335.4,
+            693.5
+          ],
+          "header_rows": [
+            [
+              "PO Number",
+              "List of Courses"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "PO Number",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "List of Courses",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [
+            "PO1:",
+            "PO2:",
+            "PON:"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "POs and PSOs of the program",
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.3.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 11
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 11:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.3, 121.5, 539.9, 365.0], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Curriculum\", \"Curriculum Content\", \"Total number of\", \"Total number of\"], [\"Com",
+              "duration_ms": 3.45,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 11,
+                "bbox": [
+                  100.0,
+                  600.0,
+                  350.0,
+                  710.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 11 (bbox=[100.0, 600.0, 350.0, 710.0], 21671 bytes). Inspect visually.",
+              "duration_ms": 75.67,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": "Caption printed as Table No.1.3.1 under section 1.3.2",
+                  "semantic_evidence": {
+                    "intent_summary": "Map each Program Outcome (PO) and Program Specific Outcome (PSO) to the courses relevant to / contributing to it, showing course-PO/PSO connection.",
+                    "expected_evidence_artifacts": [
+                      "Course-PO/PSO mapping matrix / mapping table for the program",
+                      "Program curriculum / course list with course codes and names",
+                      "PO and PSO statements for the program"
+                    ],
+                    "mandatory_dimensions": [
+                      "PO Number for each PO (PO1, PO2, ... PON)",
+                      "List of Courses relevant to each PO",
+                      "Additional rows for PSOs (PSO1, PSO2, ...)"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Only courses relevant to the POs/PSOs should be listed for each outcome",
+                      "Add more rows for PSOs beyond the PO rows"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.3.1",
+                      "caption": "Table No.1.3.1: Connection of courses with POs/PSOs.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        11
+                      ],
+                      "bbox": [
+                        109.7,
+                        631.2,
+                        335.4,
+                        693.5
+                      ],
+                      "header_rows": [
+                        [
+                          "PO Number",
+                          "List of Courses"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [
+                        "PO1:",
+                        "PO2:",
+                        "PON:"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "POs and PSOs of the program",
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 15313.1,
+          "prompt_tokens": 11441,
+          "completion_tokens": 851
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 11441,
+      "total_completion_tokens": 851,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

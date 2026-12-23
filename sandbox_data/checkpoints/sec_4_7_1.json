@@ -1,0 +1,356 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4.7.1",
+      "parent_code": "4.7",
+      "title": "Professional Societies/ Bodies, Chapters, Clubs, and Professional Engineering",
+      "scope": "DEPARTMENT",
+      "marks": 5.0,
+      "source_pages": [
+        26,
+        27
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "List active professional societies/bodies, chapters and clubs at departmental/cluster level over the past 3 years, and list events/programs organized by them over the past 3 years.",
+        "expected_evidence_artifacts": [
+          "List of active professional societies/bodies/chapters/clubs with membership/affiliation records",
+          "Event/program reports for events organized by societies/chapters/clubs showing society name, event name, National/International level and date",
+          "Evidence of activity in each of CAYm1, CAYm2 and CAYm3 (e.g. event notices, proceedings, photographs, attendance records)"
+        ],
+        "mandatory_dimensions": [
+          "Active professional societies/bodies/chapters/clubs at departmental/cluster level",
+          "Events/programs organized by those societies/bodies/chapters/clubs",
+          "National/International level of each event",
+          "Date of each event",
+          "Coverage for CAYm1, CAYm2 and CAYm3"
+        ],
+        "entity_grain": "PROJECT",
+        "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years)",
+        "scope_and_exclusion_rules": [
+          "Only societies/bodies/chapters/clubs at departmental/cluster level",
+          "Only events organized by those societies/bodies/chapters/clubs, not student participation at other institutes (that is 4.7.2)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4.7.1.1",
+          "caption": "Table No. 4.7.1.1: List of active professional societies/bodies/chapters/clubs.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            27
+          ],
+          "bbox": [
+            24.0,
+            64.0,
+            588.0,
+            146.3
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Professional Societies/Bodies, Chapters, Clubs"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Professional Societies/Bodies, Chapters, Clubs",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        },
+        {
+          "table_id": "4.7.1.2",
+          "caption": "Table No. 4.7.1.2: List of events/programs organized.",
+          "archetype": "banded_repeating_table",
+          "page_span": [
+            27
+          ],
+          "bbox": [
+            24.0,
+            144.3,
+            588.0,
+            402.1
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Professional Societies/Bodies/Chapters/Clubs",
+              "Name of the Event",
+              "National/International level",
+              "Date of Event"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Professional Societies/Bodies/Chapters/Clubs",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Name of the Event",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "National/International level",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Date of Event",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+            "repeat_table_instances_for": "each academic year band (CAYm1, CAYm2, CAYm3)"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4.7.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 26
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 26:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 99.7, 553.5, 274.3], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Academic Performance\", \"CAYm1\", \"CAYm2\", \"CAYm3\"], [\"X= (Mean of 3rd year grade ",
+              "duration_ms": 4.41,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 26
+              },
+              "result_summary": "Page 26 (612x792pt) | Captions: Table No.4.5.1: Academic Performance of the Third Year Students of the Program; Table No. 4.6.1: Placement, higher studies, and entrepreneurship details. | Math signal: True\n \n \n26 \n \nNATIONAL BOARD OF ACCRED",
+              "duration_ms": 3.73,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 27
+              },
+              "result_summary": "Page 27 (612x792pt) | Captions: Table No. 4.7.1.1: List of active professional societies/bodies/chapters/clubs.; Table No. 4.7.1.2: List of events/programs organized.; Table No. 4.7.2.1: List of students participated in professional events.",
+              "duration_ms": 1.05,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 27
+              },
+              "result_summary": "Detected 3 table candidate(s) on page 27:\n[{\"detector\": \"caption_region\", \"bbox\": [24.0, 64.0, 588.0, 146.3], \"caption\": \"Table No. 4.7.1.1: List of active professional societies/bodies/chapters/clubs.\", \"is_example\": false, \"rows_preview\":",
+              "duration_ms": 3.68,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 27,
+                "bbox": [
+                  24.0,
+                  144.3,
+                  588.0,
+                  402.1
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 27 (bbox=[24.0, 144.3, 588.0, 402.1], 103277 bytes). Inspect visually.",
+              "duration_ms": 413.41,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "List active professional societies/bodies, chapters and clubs at departmental/cluster level over the past 3 years, and list events/programs organized by them over the past 3 years.",
+                    "expected_evidence_artifacts": [
+                      "List of active professional societies/bodies/chapters/clubs with membership/affiliation records",
+                      "Event/program reports for events organized by societies/chapters/clubs showing society name, event name, National/International level and date",
+                      "Evidence of activity in each of CAYm1, CAYm2 and CAYm3 (e.g. event notices, proceedings, photographs, attendance records)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Active professional societies/bodies/chapters/clubs at departmental/cluster level",
+                      "Events/programs organized by those societies/bodies/chapters/clubs",
+                      "National/International level of each event",
+                      "Date of each event",
+                      "Coverage for CAYm1, CAYm2 and CAYm3"
+                    ],
+                    "entity_grain": "PROJECT",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years)",
+                    "scope_and_exclusion_rules": [
+                      "Only societies/bodies/chapters/clubs at departmental/cluster level",
+                      "Only events organized by those societies/bodies/chapters/clubs, not student participation at other institutes (that is 4.7.2)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4.7.1.1",
+                      "caption": "Table No. 4.7.1.1: List of active professional societies/bodies/chapters/clubs.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        27
+                      ],
+                      "bbox": [
+                        24.0,
+                        64.0,
+                        588.0,
+                        146.3
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Professional Societies/Bodies, Chapters, Clubs"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    },
+                    {
+                      "table_id": "4.7.1.2",
+                      "caption": "Table No. 4.7.1.2: List of events/programs organized.",
+                      "archetype": "banded_repeating_table",
+                      "page_span": [
+                        27
+                      ],
+                      "bbox": [
+                        24.0,
+                        144.3,
+                        588.0,
+                        402.1
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Professional Societies/Bodies/Chapters/Clubs",
+                          "Name of the Event",
+                          "National/International level",
+                          "Date of Event"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [
+                        "CAYm1",
+                        "CAYm2",
+                        "CAYm3"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+                        "repeat_table_instances_for": "each academic year band (CAYm1, CAYm2, CAYm3)"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 45014.91,
+          "prompt_tokens": 28169,
+          "completion_tokens": 1797
+        }
+      ],
+      "llm_calls_made": 7,
+      "total_prompt_tokens": 28169,
+      "total_completion_tokens": 1797,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

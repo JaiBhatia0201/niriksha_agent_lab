@@ -1,0 +1,923 @@
+{
+  "page_number": 12,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n12 \n \nNATIONAL BOARD OF ACCREDITATION \n1.4. \nCourse Outcomes and Course Articulation Matrix (30) \n \n1.4.1. Course Outcome (Semester Wise) (15) \n \n(Provide Course outcomes (COs) for two core courses per semester from 1-8 \nsemesters as a sample. The maximum number of outcomes for a course is expected \nto be around 6. COs should reflect on the measurable outcomes towards attaining POs \nand PSOs). \nTable No. 1.4.1.1: Course outcomes. \nSemester No: \n \nCourse Title: \n \nCourse Code: \n \nCourse Outcome No. \nCourse Outcome Statement \n \n \n \n \n \n \n \n \n \n1.4.2. Course Articulation Matrix (15) \n \n(Provide course articulation matrices for two core courses per semester from 1-8 \nsemesters which have been provided in the section 1.4.1. Select courses to \ndemonstrate the mapping/correlation with POs and PSOs.) \n \nTable No.1.4.2: Course articulation matrix. \n \nCourse Name:                                                     Course Code: \nCourse \nOutcomes \n(COs)  \ncode \n& \nStatement \nProgram Outcomes (POs) \nProgram \nSpecific \nOutcomes \n(PSOs)  \nPO-\n1 \nPO\n-2  \nPO\n-3  \nPO-\n4  \nPO-\n5 \nPO\n-6  \nPO\n-7 \nPO\n-8 \nPO\n-9 \nPO-\n10 \nPO-\n11 \nPSO-\n1 \nPSO-\n2 \nCO-1  \n \n \n \n \n \n \n \n \n \n \n \n \n \nCO-2  \n \n \n \n \n \n \n \n \n \n \n \n \n \nCO-3  \n \n \n \n \n \n \n \n \n \n \n \n \n \nCO-4  \n \n \n \n \n \n \n \n \n \n \n \n \n \nCO-5  \n \n \n \n \n \n \n \n \n \n \n \n \n \nAdd more columns for PSOs if any \n \nNote: \n \n❖ Enter correlation levels 1, 2 or 3 as defined below: \n❖ 1: Slight (Low)     \n❖ 2: Moderate (Medium)     \n❖ 3: Substantial (High),  \n❖ If there is no correlation, put “-” \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "1.4.",
+      "bbox": [
+        72.0,
+        70.0,
+        96.9,
+        82.1
+      ]
+    },
+    {
+      "text": "Course Outcomes and Course Articulation Matrix (30)",
+      "bbox": [
+        108.0,
+        70.0,
+        413.2,
+        82.1
+      ]
+    },
+    {
+      "text": "1.4.1. Course Outcome (Semester Wise) (15)",
+      "bbox": [
+        72.0,
+        89.6,
+        330.0,
+        101.7
+      ]
+    },
+    {
+      "text": "(Provide Course outcomes (COs) for two core courses per semester from 1-8",
+      "bbox": [
+        108.0,
+        109.1,
+        543.6,
+        121.1
+      ]
+    },
+    {
+      "text": "semesters as a sample. The maximum number of outcomes for a course is expected",
+      "bbox": [
+        108.0,
+        121.2,
+        543.4,
+        133.2
+      ]
+    },
+    {
+      "text": "to be around 6. COs should reflect on the measurable outcomes towards attaining POs",
+      "bbox": [
+        108.0,
+        133.3,
+        543.5,
+        145.4
+      ]
+    },
+    {
+      "text": "and PSOs).",
+      "bbox": [
+        108.0,
+        145.4,
+        167.7,
+        157.5
+      ]
+    },
+    {
+      "text": "Table No. 1.4.1.1: Course outcomes.",
+      "bbox": [
+        209.0,
+        157.7,
+        406.6,
+        169.7
+      ]
+    },
+    {
+      "text": "Semester No:",
+      "bbox": [
+        91.1,
+        170.3,
+        170.3,
+        182.3
+      ]
+    },
+    {
+      "text": "Course Title:",
+      "bbox": [
+        91.1,
+        187.8,
+        165.5,
+        199.8
+      ]
+    },
+    {
+      "text": "Course Code:",
+      "bbox": [
+        367.3,
+        187.8,
+        444.6,
+        199.8
+      ]
+    },
+    {
+      "text": "Course Outcome No.",
+      "bbox": [
+        91.1,
+        205.4,
+        209.3,
+        217.5
+      ]
+    },
+    {
+      "text": "Course Outcome Statement",
+      "bbox": [
+        225.5,
+        205.4,
+        383.2,
+        217.5
+      ]
+    },
+    {
+      "text": "1.4.2. Course Articulation Matrix (15)",
+      "bbox": [
+        72.0,
+        308.0,
+        286.7,
+        320.1
+      ]
+    },
+    {
+      "text": "(Provide course articulation matrices for two core courses per semester from 1-8",
+      "bbox": [
+        108.0,
+        327.5,
+        543.6,
+        339.6
+      ]
+    },
+    {
+      "text": "semesters which have been provided in the section 1.4.1. Select courses to",
+      "bbox": [
+        108.0,
+        339.6,
+        543.6,
+        351.7
+      ]
+    },
+    {
+      "text": "demonstrate the mapping/correlation with POs and PSOs.)",
+      "bbox": [
+        108.0,
+        351.7,
+        405.3,
+        363.8
+      ]
+    },
+    {
+      "text": "Table No.1.4.2: Course articulation matrix.",
+      "bbox": [
+        194.3,
+        370.0,
+        421.2,
+        382.0
+      ]
+    },
+    {
+      "text": "Course Name:                                                     Course Code:",
+      "bbox": [
+        72.0,
+        395.9,
+        409.2,
+        408.0
+      ]
+    },
+    {
+      "text": "Course",
+      "bbox": [
+        81.0,
+        408.6,
+        123.2,
+        420.7
+      ]
+    },
+    {
+      "text": "Program Outcomes (POs)",
+      "bbox": [
+        237.5,
+        408.6,
+        385.0,
+        420.7
+      ]
+    },
+    {
+      "text": "Program",
+      "bbox": [
+        488.6,
+        408.6,
+        540.4,
+        420.7
+      ]
+    },
+    {
+      "text": "Outcomes",
+      "bbox": [
+        72.4,
+        420.7,
+        131.8,
+        432.8
+      ]
+    },
+    {
+      "text": "Specific",
+      "bbox": [
+        488.6,
+        420.7,
+        535.6,
+        432.8
+      ]
+    },
+    {
+      "text": "(COs)",
+      "bbox": [
+        84.1,
+        432.9,
+        123.5,
+        444.9
+      ]
+    },
+    {
+      "text": "Outcomes",
+      "bbox": [
+        488.6,
+        432.9,
+        548.1,
+        444.9
+      ]
+    },
+    {
+      "text": "code",
+      "bbox": [
+        87.1,
+        445.1,
+        116.9,
+        457.2
+      ]
+    },
+    {
+      "text": "(PSOs)",
+      "bbox": [
+        505.9,
+        445.1,
+        552.5,
+        457.2
+      ]
+    },
+    {
+      "text": "&",
+      "bbox": [
+        96.0,
+        457.2,
+        108.1,
+        469.3
+      ]
+    },
+    {
+      "text": "PO-",
+      "bbox": [
+        143.1,
+        457.7,
+        163.7,
+        469.8
+      ]
+    },
+    {
+      "text": "PO",
+      "bbox": [
+        177.9,
+        457.7,
+        193.7,
+        469.8
+      ]
+    },
+    {
+      "text": "PO",
+      "bbox": [
+        208.0,
+        457.7,
+        223.8,
+        469.8
+      ]
+    },
+    {
+      "text": "PO-",
+      "bbox": [
+        237.1,
+        457.7,
+        257.7,
+        469.8
+      ]
+    },
+    {
+      "text": "PO-",
+      "bbox": [
+        270.2,
+        457.7,
+        290.8,
+        469.8
+      ]
+    },
+    {
+      "text": "PO",
+      "bbox": [
+        304.4,
+        457.7,
+        320.2,
+        469.8
+      ]
+    },
+    {
+      "text": "PO",
+      "bbox": [
+        333.4,
+        457.7,
+        349.2,
+        469.8
+      ]
+    },
+    {
+      "text": "PO",
+      "bbox": [
+        361.8,
+        457.7,
+        377.5,
+        469.8
+      ]
+    },
+    {
+      "text": "PO",
+      "bbox": [
+        390.2,
+        457.7,
+        406.0,
+        469.8
+      ]
+    },
+    {
+      "text": "PO-",
+      "bbox": [
+        419.6,
+        457.7,
+        440.2,
+        469.8
+      ]
+    },
+    {
+      "text": "PO-",
+      "bbox": [
+        455.0,
+        457.7,
+        475.6,
+        469.8
+      ]
+    },
+    {
+      "text": "PSO-",
+      "bbox": [
+        490.5,
+        457.7,
+        518.2,
+        469.8
+      ]
+    },
+    {
+      "text": "PSO-",
+      "bbox": [
+        533.2,
+        457.7,
+        560.9,
+        469.8
+      ]
+    },
+    {
+      "text": "Statement",
+      "bbox": [
+        71.2,
+        469.3,
+        133.1,
+        481.4
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        149.9,
+        469.8,
+        160.4,
+        481.9
+      ]
+    },
+    {
+      "text": "-2",
+      "bbox": [
+        179.8,
+        469.8,
+        198.6,
+        481.9
+      ]
+    },
+    {
+      "text": "-3",
+      "bbox": [
+        210.1,
+        469.8,
+        228.8,
+        481.9
+      ]
+    },
+    {
+      "text": "4",
+      "bbox": [
+        243.8,
+        469.8,
+        257.7,
+        481.9
+      ]
+    },
+    {
+      "text": "5",
+      "bbox": [
+        276.9,
+        469.8,
+        287.4,
+        481.9
+      ]
+    },
+    {
+      "text": "-6",
+      "bbox": [
+        306.4,
+        469.8,
+        325.2,
+        481.9
+      ]
+    },
+    {
+      "text": "-7",
+      "bbox": [
+        335.4,
+        469.8,
+        350.6,
+        481.9
+      ]
+    },
+    {
+      "text": "-8",
+      "bbox": [
+        363.7,
+        469.8,
+        379.0,
+        481.9
+      ]
+    },
+    {
+      "text": "-9",
+      "bbox": [
+        392.1,
+        469.8,
+        407.4,
+        481.9
+      ]
+    },
+    {
+      "text": "10",
+      "bbox": [
+        422.9,
+        469.8,
+        440.4,
+        481.9
+      ]
+    },
+    {
+      "text": "11",
+      "bbox": [
+        458.3,
+        469.8,
+        475.8,
+        481.9
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        500.9,
+        469.8,
+        511.3,
+        481.9
+      ]
+    },
+    {
+      "text": "2",
+      "bbox": [
+        543.5,
+        469.8,
+        554.0,
+        481.9
+      ]
+    },
+    {
+      "text": "CO-1",
+      "bbox": [
+        70.3,
+        488.3,
+        109.8,
+        500.4
+      ]
+    },
+    {
+      "text": "CO-2",
+      "bbox": [
+        70.3,
+        507.3,
+        109.8,
+        519.4
+      ]
+    },
+    {
+      "text": "CO-3",
+      "bbox": [
+        70.3,
+        525.3,
+        109.8,
+        537.4
+      ]
+    },
+    {
+      "text": "CO-4",
+      "bbox": [
+        70.3,
+        543.3,
+        109.8,
+        555.4
+      ]
+    },
+    {
+      "text": "CO-5",
+      "bbox": [
+        70.3,
+        561.3,
+        109.8,
+        573.4
+      ]
+    },
+    {
+      "text": "Add more columns for PSOs if any",
+      "bbox": [
+        72.0,
+        579.3,
+        246.6,
+        591.4
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        90.0,
+        597.5,
+        123.4,
+        609.6
+      ]
+    },
+    {
+      "text": "❖ Enter correlation levels 1, 2 or 3 as defined below:",
+      "bbox": [
+        108.0,
+        621.8,
+        383.4,
+        633.9
+      ]
+    },
+    {
+      "text": "❖ 1: Slight (Low)",
+      "bbox": [
+        108.0,
+        633.9,
+        218.1,
+        646.0
+      ]
+    },
+    {
+      "text": "❖ 2: Moderate (Medium)",
+      "bbox": [
+        108.0,
+        646.1,
+        255.4,
+        658.2
+      ]
+    },
+    {
+      "text": "❖ 3: Substantial (High),",
+      "bbox": [
+        108.0,
+        658.3,
+        241.5,
+        670.4
+      ]
+    },
+    {
+      "text": "❖ If there is no correlation, put “-”",
+      "bbox": [
+        108.0,
+        670.4,
+        291.5,
+        682.5
+      ]
+    },
+    {
+      "text": "12",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No. 1.4.1.1: Course outcomes.",
+    "Table No.1.4.2: Course articulation matrix."
+  ],
+  "tables": [
+    {
+      "page": 12,
+      "bbox": [
+        64.9,
+        408.4,
+        568.3,
+        579.0
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Course Outcomes (COs) code & Statement",
+          "Program Outcomes (POs)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Program",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Specific",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Outcomes",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "(PSOs)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "PO- 1",
+          "PO -2",
+          "PO -3",
+          "PO- 4",
+          "PO- 5",
+          "PO -6",
+          "PO -7",
+          "PO -8",
+          "PO -9",
+          "PO- 10",
+          "PO- 11",
+          "PSO- 1",
+          "PSO-",
+          "PSO- 2",
+          "PSO-",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "1",
+          "",
+          "2",
+          ""
+        ],
+        [
+          "CO-1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CO-2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CO-3",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CO-4",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CO-5",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 12,
+      "bbox": [
+        91.1,
+        172.9,
+        444.6,
+        215.6
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Semester No:",
+          "",
+          ""
+        ],
+        [
+          "Course Title:",
+          "",
+          "Course Code:"
+        ],
+        [
+          "Course Outcome No.",
+          "Course Outcome Statement",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 12,
+      "bbox": [
+        24.0,
+        151.7,
+        588.0,
+        304.0
+      ],
+      "caption": "Table No. 1.4.1.1: Course outcomes.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 12,
+      "bbox": [
+        24.0,
+        364.0,
+        588.0,
+        593.5
+      ],
+      "caption": "Table No.1.4.2: Course articulation matrix.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

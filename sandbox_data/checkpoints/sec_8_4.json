@@ -1,0 +1,257 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "8.4",
+      "parent_code": "8",
+      "title": "Improvement in Academic Performance",
+      "scope": "PROGRAM",
+      "marks": 10.0,
+      "source_pages": [
+        48
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Show improvement in academic performance of 1st, 2nd and 3rd year students during the assessment period using Academic Performance Index (API) values over three years.",
+        "expected_evidence_artifacts": [
+          "API values for First-Year Students from section 4.3 for CAYm1, CAYm2 and CAYm3",
+          "API values for Second-Year Students from section 4.4 for CAYm1, CAYm2 and CAYm3",
+          "API values for Third-Year Students from section 4.5 for CAYm1, CAYm2 and CAYm3",
+          "Year-wise academic performance records supporting the API calculations for each cohort"
+        ],
+        "mandatory_dimensions": [
+          "Academic Performance Index (API) of the First-Year Students in the Program",
+          "Academic Performance Index of the Second-Year Students in the Program",
+          "Academic Performance Index of the Third Year Students in the Program"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Report API separately by year of study (first, second, third year) and separately by assessment year CAYm1, CAYm2, CAYm3",
+          "Use API definitions from sections 4.3, 4.4 and 4.5 respectively; do not substitute other performance measures"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "8.4.1",
+          "caption": "Table No.8.4.1: Improvement in academic performance",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            48
+          ],
+          "bbox": [
+            103.6,
+            604.7,
+            539.9,
+            706.8
+          ],
+          "header_rows": [
+            [
+              "Item",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "CAYm2",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "CAYm3",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "Academic Performance Index (API) of the First-Year Students in the Program (Refer to section 4.3)",
+            "Academic Performance Index of the Second-Year Students in the Program (Refer to section 4.4)",
+            "Academic Performance Index of the Third Year Students in the Program (Refer to section 4.5)"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [
+          {
+            "symbol": "API_FirstYear",
+            "provider_section_code": "4.3",
+            "hint": "API of First-Year Students"
+          },
+          {
+            "symbol": "API_SecondYear",
+            "provider_section_code": "4.4",
+            "hint": "API of Second-Year Students"
+          },
+          {
+            "symbol": "API_ThirdYear",
+            "provider_section_code": "4.5",
+            "hint": "API of Third-Year Students"
+          }
+        ],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "8.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 48
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 48:\n[{\"detector\": \"pymupdf\", \"bbox\": [103.6, 431.4, 539.9, 529.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Item\", \"CAYm1\", \"CAYm2\", \"CAYm3\"], [\"No. of faculty members with Ph.D. degree\"",
+              "duration_ms": 2.89,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Show improvement in academic performance of 1st, 2nd and 3rd year students during the assessment period using Academic Performance Index (API) values over three years.",
+                    "expected_evidence_artifacts": [
+                      "API values for First-Year Students from section 4.3 for CAYm1, CAYm2 and CAYm3",
+                      "API values for Second-Year Students from section 4.4 for CAYm1, CAYm2 and CAYm3",
+                      "API values for Third-Year Students from section 4.5 for CAYm1, CAYm2 and CAYm3",
+                      "Year-wise academic performance records supporting the API calculations for each cohort"
+                    ],
+                    "mandatory_dimensions": [
+                      "Academic Performance Index (API) of the First-Year Students in the Program",
+                      "Academic Performance Index of the Second-Year Students in the Program",
+                      "Academic Performance Index of the Third Year Students in the Program"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Report API separately by year of study (first, second, third year) and separately by assessment year CAYm1, CAYm2, CAYm3",
+                      "Use API definitions from sections 4.3, 4.4 and 4.5 respectively; do not substitute other performance measures"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "8.4.1",
+                      "caption": "Table No.8.4.1: Improvement in academic performance",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        48
+                      ],
+                      "bbox": [
+                        103.6,
+                        604.7,
+                        539.9,
+                        706.8
+                      ],
+                      "header_rows": [
+                        [
+                          "Item",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "Academic Performance Index (API) of the First-Year Students in the Program (Refer to section 4.3)",
+                        "Academic Performance Index of the Second-Year Students in the Program (Refer to section 4.4)",
+                        "Academic Performance Index of the Third Year Students in the Program (Refer to section 4.5)"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [
+                      {
+                        "symbol": "API_FirstYear",
+                        "provider_section_code": "4.3",
+                        "hint": "API of First-Year Students"
+                      },
+                      {
+                        "symbol": "API_SecondYear",
+                        "provider_section_code": "4.4",
+                        "hint": "API of Second-Year Students"
+                      },
+                      {
+                        "symbol": "API_ThirdYear",
+                        "provider_section_code": "4.5",
+                        "hint": "API of Third-Year Students"
+                      }
+                    ],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 23743.28,
+          "prompt_tokens": 8363,
+          "completion_tokens": 1177
+        }
+      ],
+      "llm_calls_made": 3,
+      "total_prompt_tokens": 8363,
+      "total_completion_tokens": 1177,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

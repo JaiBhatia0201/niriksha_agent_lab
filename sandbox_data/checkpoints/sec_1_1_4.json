@@ -1,0 +1,122 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.1.4",
+      "parent_code": "1.1",
+      "title": "Dissemination of Vision, Mission and PEOs",
+      "scope": "PROGRAM",
+      "marks": 5.0,
+      "source_pages": [
+        9
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Describe where Vision, Mission and PEOs are published and detail the process ensuring awareness among internal and external stakeholders with effective process implementation.",
+        "expected_evidence_artifacts": [
+          "Institution/program website pages showing Vision, Mission and PEOs",
+          "Curricula / programme documents containing Vision, Mission and PEOs",
+          "Posters / displayed Vision, Mission and PEO material",
+          "Records of dissemination to internal stakeholders (Management, Governing Board Members, faculty, support staff, students)",
+          "Records of dissemination to external stakeholders (employers, industry, alumni, funding agencies)"
+        ],
+        "mandatory_dimensions": [
+          "Where Vision, Mission and PEOs are published (websites, curricula, posters etc.)",
+          "Process ensuring awareness among internal stakeholders",
+          "Process ensuring awareness among external stakeholders",
+          "Effective process implementation"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Internal stakeholders include Management, Governing Board Members, faculty, support staff, students etc.",
+          "External stakeholders include employers, industry, alumni, funding agencies, etc."
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.1.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Describe where Vision, Mission and PEOs are published and detail the process ensuring awareness among internal and external stakeholders with effective process implementation.",
+                    "expected_evidence_artifacts": [
+                      "Institution/program website pages showing Vision, Mission and PEOs",
+                      "Curricula / programme documents containing Vision, Mission and PEOs",
+                      "Posters / displayed Vision, Mission and PEO material",
+                      "Records of dissemination to internal stakeholders (Management, Governing Board Members, faculty, support staff, students)",
+                      "Records of dissemination to external stakeholders (employers, industry, alumni, funding agencies)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Where Vision, Mission and PEOs are published (websites, curricula, posters etc.)",
+                      "Process ensuring awareness among internal stakeholders",
+                      "Process ensuring awareness among external stakeholders",
+                      "Effective process implementation"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Internal stakeholders include Management, Governing Board Members, faculty, support staff, students etc.",
+                      "External stakeholders include employers, industry, alumni, funding agencies, etc."
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 5501.84,
+          "prompt_tokens": 2772,
+          "completion_tokens": 386
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2772,
+      "total_completion_tokens": 386,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

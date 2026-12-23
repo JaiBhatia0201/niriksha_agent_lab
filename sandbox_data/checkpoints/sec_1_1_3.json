@@ -1,0 +1,122 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.1.3",
+      "parent_code": "1.1",
+      "title": "Process of Defining Vision, Mission and PEOs",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        9
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Articulate the process involved in defining the Vision and Mission of the department and the Program Educational Objectives (PEOs) of the program, showing how stakeholders, inputs and deliberations led to the final statements.",
+        "expected_evidence_artifacts": [
+          "Department Vision and Mission statement document with approval/adoption record",
+          "PEO definition process record / minutes of department meetings involving faculty and stakeholders",
+          "Stakeholder feedback / survey inputs used in defining Vision, Mission and PEOs",
+          "Mapping or rationale linking Vision/Mission to PEOs"
+        ],
+        "mandatory_dimensions": [
+          "Process steps for defining department Vision",
+          "Process steps for defining department Mission",
+          "Process steps for defining program PEOs",
+          "Stakeholder involvement in the definition process",
+          "Inputs, deliberations and finalisation/approval of Vision, Mission and PEOs"
+        ],
+        "entity_grain": "DEPARTMENT",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Focus on the process of defining Vision, Mission and PEOs, not on outcomes, attainment or periodic review of PEOs",
+          "Vision and Mission are at department level; PEOs are at program level"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.1.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Articulate the process involved in defining the Vision and Mission of the department and the Program Educational Objectives (PEOs) of the program, showing how stakeholders, inputs and deliberations led to the final statements.",
+                    "expected_evidence_artifacts": [
+                      "Department Vision and Mission statement document with approval/adoption record",
+                      "PEO definition process record / minutes of department meetings involving faculty and stakeholders",
+                      "Stakeholder feedback / survey inputs used in defining Vision, Mission and PEOs",
+                      "Mapping or rationale linking Vision/Mission to PEOs"
+                    ],
+                    "mandatory_dimensions": [
+                      "Process steps for defining department Vision",
+                      "Process steps for defining department Mission",
+                      "Process steps for defining program PEOs",
+                      "Stakeholder involvement in the definition process",
+                      "Inputs, deliberations and finalisation/approval of Vision, Mission and PEOs"
+                    ],
+                    "entity_grain": "DEPARTMENT",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Focus on the process of defining Vision, Mission and PEOs, not on outcomes, attainment or periodic review of PEOs",
+                      "Vision and Mission are at department level; PEOs are at program level"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 9076.61,
+          "prompt_tokens": 2721,
+          "completion_tokens": 523
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2721,
+      "total_completion_tokens": 523,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

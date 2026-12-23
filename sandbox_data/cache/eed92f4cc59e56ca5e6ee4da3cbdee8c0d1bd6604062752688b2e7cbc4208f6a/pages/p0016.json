@@ -1,0 +1,805 @@
+{
+  "page_number": 16,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n16 \n \nNATIONAL BOARD OF ACCREDITATION \nTarget may be stated in terms of percentage of students getting more than class \naverage marks or set by the program in each of the associated COs in the assessment \ninstruments (midterm tests, assignments, mini projects, reports and presentations \netc. as mapped with the COs.)) \n \n3.8. \nAttainment of Program Outcomes and Program Specific Outcomes (25) \n \n(The attainment of POs and PSOs by direct assessment based on student performance \nand indirect assessment based on surveys are to be presented through program level \nCourse-PO&PSO matrices as indicated.) \n \nPO and PSO Attainment: \n \nTable No.3.8.1: PO and PSO attainment value using direct assessment tools. \nCourse  \nPO1 \nPO2 \nPO3 \nPO4 \nPO5 \nPO6 \nPO7 \nPO8 \nPO9 \nPO10 PO11 \nC101 \nC102 \n… \nC409 \nDirect \nAttainment \nAdd more columns as needed for PSOs if any. \n \nNote:  \n❖ C101, C102 are indicative courses in the first year. Similarly, C409 is final year \ncourse. First numeric digit indicates year of study and remaining two digits \nindicate course nos. in the respective year of study. \n❖ Direct attainment of a PO/PSO is determined by taking average across all courses \naddressing that PO/PSO. \n \nTable No. 3.8.2: PO and PSO attainment value using indirect assessment tools. \nName of the \nSurvey \nPO1 PO2 \nPO3 \nPO4 \nPO5 \nPO6 \nPO7 \nPO8 \nPO9 \nPO10 PO11 \nSurvey 1 \nSurvey 2 \nSurvey 3 \n….. \nIndirect \nAttainment \nAdd more columns as needed for PSOs if any. \n \nNote:  \n❖ Mention the type of survey conducted and the location of its source. \n❖ Indirect attainment level of a PO/PSO is determined based on the student exit \nsurveys, employer surveys, etc.  \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Target may be stated in terms of percentage of students getting more than class",
+      "bbox": [
+        108.0,
+        70.0,
+        543.1,
+        82.1
+      ]
+    },
+    {
+      "text": "average marks or set by the program in each of the associated COs in the assessment",
+      "bbox": [
+        108.0,
+        82.3,
+        543.2,
+        94.4
+      ]
+    },
+    {
+      "text": "instruments (midterm tests, assignments, mini projects, reports and presentations",
+      "bbox": [
+        108.0,
+        94.4,
+        543.3,
+        106.5
+      ]
+    },
+    {
+      "text": "etc. as mapped with the COs.))",
+      "bbox": [
+        108.0,
+        106.5,
+        269.7,
+        118.6
+      ]
+    },
+    {
+      "text": "3.8.",
+      "bbox": [
+        72.0,
+        130.9,
+        96.9,
+        143.0
+      ]
+    },
+    {
+      "text": "Attainment of Program Outcomes and Program Specific Outcomes (25)",
+      "bbox": [
+        108.0,
+        130.9,
+        511.3,
+        143.0
+      ]
+    },
+    {
+      "text": "(The attainment of POs and PSOs by direct assessment based on student performance",
+      "bbox": [
+        108.0,
+        155.1,
+        543.1,
+        167.2
+      ]
+    },
+    {
+      "text": "and indirect assessment based on surveys are to be presented through program level",
+      "bbox": [
+        108.0,
+        167.4,
+        543.6,
+        179.4
+      ]
+    },
+    {
+      "text": "Course-PO&PSO matrices as indicated.)",
+      "bbox": [
+        108.0,
+        179.5,
+        311.3,
+        191.6
+      ]
+    },
+    {
+      "text": "PO and PSO Attainment:",
+      "bbox": [
+        108.0,
+        203.9,
+        246.6,
+        215.9
+      ]
+    },
+    {
+      "text": "Table No.3.8.1: PO and PSO attainment value using direct assessment tools.",
+      "bbox": [
+        110.8,
+        228.1,
+        503.8,
+        240.9
+      ]
+    },
+    {
+      "text": "Course",
+      "bbox": [
+        72.5,
+        240.8,
+        118.1,
+        252.9
+      ]
+    },
+    {
+      "text": "PO1",
+      "bbox": [
+        144.6,
+        240.8,
+        170.9,
+        252.9
+      ]
+    },
+    {
+      "text": "PO2",
+      "bbox": [
+        179.7,
+        240.8,
+        206.0,
+        252.9
+      ]
+    },
+    {
+      "text": "PO3",
+      "bbox": [
+        214.4,
+        240.8,
+        240.7,
+        252.9
+      ]
+    },
+    {
+      "text": "PO4",
+      "bbox": [
+        249.1,
+        240.8,
+        275.4,
+        252.9
+      ]
+    },
+    {
+      "text": "PO5",
+      "bbox": [
+        283.7,
+        240.8,
+        310.1,
+        252.9
+      ]
+    },
+    {
+      "text": "PO6",
+      "bbox": [
+        318.4,
+        240.8,
+        344.8,
+        252.9
+      ]
+    },
+    {
+      "text": "PO7",
+      "bbox": [
+        353.2,
+        240.8,
+        379.6,
+        252.9
+      ]
+    },
+    {
+      "text": "PO8",
+      "bbox": [
+        387.9,
+        240.8,
+        414.3,
+        252.9
+      ]
+    },
+    {
+      "text": "PO9",
+      "bbox": [
+        422.6,
+        240.8,
+        448.9,
+        252.9
+      ]
+    },
+    {
+      "text": "PO10 PO11",
+      "bbox": [
+        457.4,
+        240.8,
+        532.1,
+        252.9
+      ]
+    },
+    {
+      "text": "C101",
+      "bbox": [
+        72.5,
+        261.8,
+        104.5,
+        273.9
+      ]
+    },
+    {
+      "text": "C102",
+      "bbox": [
+        72.5,
+        283.0,
+        104.5,
+        295.0
+      ]
+    },
+    {
+      "text": "…",
+      "bbox": [
+        72.5,
+        304.0,
+        86.4,
+        316.0
+      ]
+    },
+    {
+      "text": "C409",
+      "bbox": [
+        72.5,
+        325.1,
+        104.5,
+        337.2
+      ]
+    },
+    {
+      "text": "Direct",
+      "bbox": [
+        72.5,
+        346.2,
+        109.6,
+        358.3
+      ]
+    },
+    {
+      "text": "Attainment",
+      "bbox": [
+        72.5,
+        358.4,
+        138.4,
+        370.5
+      ]
+    },
+    {
+      "text": "Add more columns as needed for PSOs if any.",
+      "bbox": [
+        72.0,
+        371.0,
+        305.6,
+        383.1
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        90.0,
+        395.4,
+        127.4,
+        407.5
+      ]
+    },
+    {
+      "text": "❖ C101, C102 are indicative courses in the first year. Similarly, C409 is final year",
+      "bbox": [
+        112.6,
+        407.5,
+        543.0,
+        419.6
+      ]
+    },
+    {
+      "text": "course. First numeric digit indicates year of study and remaining two digits",
+      "bbox": [
+        130.6,
+        419.7,
+        543.1,
+        431.7
+      ]
+    },
+    {
+      "text": "indicate course nos. in the respective year of study.",
+      "bbox": [
+        130.6,
+        431.8,
+        395.4,
+        443.9
+      ]
+    },
+    {
+      "text": "❖ Direct attainment of a PO/PSO is determined by taking average across all courses",
+      "bbox": [
+        112.6,
+        444.0,
+        543.4,
+        456.1
+      ]
+    },
+    {
+      "text": "addressing that PO/PSO.",
+      "bbox": [
+        130.6,
+        456.1,
+        258.6,
+        468.2
+      ]
+    },
+    {
+      "text": "Table No. 3.8.2: PO and PSO attainment value using indirect assessment tools.",
+      "bbox": [
+        104.8,
+        480.5,
+        509.7,
+        493.3
+      ]
+    },
+    {
+      "text": "Name of the",
+      "bbox": [
+        76.5,
+        493.1,
+        152.0,
+        505.2
+      ]
+    },
+    {
+      "text": "PO1 PO2",
+      "bbox": [
+        155.5,
+        493.1,
+        206.0,
+        505.2
+      ]
+    },
+    {
+      "text": "PO3",
+      "bbox": [
+        214.4,
+        493.1,
+        240.7,
+        505.2
+      ]
+    },
+    {
+      "text": "PO4",
+      "bbox": [
+        249.1,
+        493.1,
+        275.4,
+        505.2
+      ]
+    },
+    {
+      "text": "PO5",
+      "bbox": [
+        283.7,
+        493.1,
+        310.1,
+        505.2
+      ]
+    },
+    {
+      "text": "PO6",
+      "bbox": [
+        318.4,
+        493.1,
+        344.8,
+        505.2
+      ]
+    },
+    {
+      "text": "PO7",
+      "bbox": [
+        353.2,
+        493.1,
+        379.6,
+        505.2
+      ]
+    },
+    {
+      "text": "PO8",
+      "bbox": [
+        387.9,
+        493.1,
+        414.3,
+        505.2
+      ]
+    },
+    {
+      "text": "PO9",
+      "bbox": [
+        422.6,
+        493.1,
+        448.9,
+        505.2
+      ]
+    },
+    {
+      "text": "PO10 PO11",
+      "bbox": [
+        457.4,
+        493.1,
+        532.1,
+        505.2
+      ]
+    },
+    {
+      "text": "Survey",
+      "bbox": [
+        76.5,
+        505.2,
+        118.7,
+        517.3
+      ]
+    },
+    {
+      "text": "Survey 1",
+      "bbox": [
+        76.5,
+        517.9,
+        129.2,
+        530.0
+      ]
+    },
+    {
+      "text": "Survey 2",
+      "bbox": [
+        76.5,
+        536.8,
+        129.2,
+        548.9
+      ]
+    },
+    {
+      "text": "Survey 3",
+      "bbox": [
+        76.5,
+        554.8,
+        129.2,
+        566.9
+      ]
+    },
+    {
+      "text": "…..",
+      "bbox": [
+        76.5,
+        571.9,
+        97.6,
+        584.0
+      ]
+    },
+    {
+      "text": "Indirect",
+      "bbox": [
+        76.5,
+        590.3,
+        124.8,
+        602.4
+      ]
+    },
+    {
+      "text": "Attainment",
+      "bbox": [
+        76.5,
+        602.6,
+        142.9,
+        614.6
+      ]
+    },
+    {
+      "text": "Add more columns as needed for PSOs if any.",
+      "bbox": [
+        108.0,
+        615.2,
+        341.6,
+        627.2
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        90.0,
+        634.6,
+        127.4,
+        646.7
+      ]
+    },
+    {
+      "text": "❖ Mention the type of survey conducted and the location of its source.",
+      "bbox": [
+        112.6,
+        646.7,
+        477.7,
+        658.8
+      ]
+    },
+    {
+      "text": "❖ Indirect attainment level of a PO/PSO is determined based on the student exit",
+      "bbox": [
+        112.6,
+        659.0,
+        543.1,
+        671.1
+      ]
+    },
+    {
+      "text": "surveys, employer surveys, etc.",
+      "bbox": [
+        130.6,
+        671.1,
+        298.8,
+        683.2
+      ]
+    },
+    {
+      "text": "16",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No.3.8.1: PO and PSO attainment value using direct assessment tools.",
+    "Table No. 3.8.2: PO and PSO attainment value using indirect assessment tools."
+  ],
+  "tables": [
+    {
+      "page": 16,
+      "bbox": [
+        72.3,
+        240.6,
+        539.9,
+        370.7
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Course",
+          "PO1",
+          "PO2",
+          "PO3",
+          "PO4",
+          "PO5",
+          "PO6",
+          "PO7",
+          "PO8",
+          "PO9",
+          "PO10",
+          "PO11"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C101",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C102",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "…",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C409",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Direct Attainment",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 16,
+      "bbox": [
+        72.3,
+        492.9,
+        539.9,
+        614.9
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Name of the",
+          "PO1",
+          "PO2",
+          "PO3",
+          "PO4",
+          "PO5",
+          "PO6",
+          "PO7",
+          "PO8",
+          "PO9",
+          "PO10",
+          "PO11"
+        ],
+        [
+          "Survey",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Survey 1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Survey 2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Survey 3",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "…..",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Indirect Attainment",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 16,
+      "bbox": [
+        24.0,
+        222.1,
+        588.0,
+        391.4
+      ],
+      "caption": "Table No.3.8.1: PO and PSO attainment value using direct assessment tools.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 16,
+      "bbox": [
+        24.0,
+        474.5,
+        588.0,
+        630.6
+      ],
+      "caption": "Table No. 3.8.2: PO and PSO attainment value using indirect assessment tools.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

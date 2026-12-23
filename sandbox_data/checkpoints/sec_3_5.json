@@ -1,0 +1,110 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "3.5",
+      "parent_code": "3",
+      "title": "Evaluation of Projects",
+      "scope": "PROGRAM",
+      "marks": 20.0,
+      "source_pages": [
+        15
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Evaluate projects by providing details of rubrics used to assess learnings in projects linking POs/PSOs targeted for attainment, with evidence of student assessments through rubrics kept in course files.",
+        "expected_evidence_artifacts": [
+          "Course files containing project assessment rubrics",
+          "Rubric documents linking project learning outcomes to POs/PSOs targeted for attainment",
+          "Evidence of student assessments through rubrics"
+        ],
+        "mandatory_dimensions": [
+          "Rubrics used to assess learnings in projects",
+          "Linking of rubrics to POs/PSOs targeted for attainment",
+          "Evidence of student assessments through rubrics kept in course files"
+        ],
+        "entity_grain": "PROJECT",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "3.5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 20.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Evaluate projects by providing details of rubrics used to assess learnings in projects linking POs/PSOs targeted for attainment, with evidence of student assessments through rubrics kept in course files.",
+                    "expected_evidence_artifacts": [
+                      "Course files containing project assessment rubrics",
+                      "Rubric documents linking project learning outcomes to POs/PSOs targeted for attainment",
+                      "Evidence of student assessments through rubrics"
+                    ],
+                    "mandatory_dimensions": [
+                      "Rubrics used to assess learnings in projects",
+                      "Linking of rubrics to POs/PSOs targeted for attainment",
+                      "Evidence of student assessments through rubrics kept in course files"
+                    ],
+                    "entity_grain": "PROJECT",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 5811.01,
+          "prompt_tokens": 2723,
+          "completion_tokens": 318
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2723,
+      "total_completion_tokens": 318,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

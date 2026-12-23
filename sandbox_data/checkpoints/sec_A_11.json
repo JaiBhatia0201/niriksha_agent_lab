@@ -1,0 +1,121 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "A.11",
+      "parent_code": "PART_A",
+      "title": "Vision of the Institution",
+      "scope": "INSTITUTION",
+      "marks": null,
+      "source_pages": [
+        7
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "State the institution's vision as a single institutional statement in the SSR, distinct from mission (section 12).",
+        "expected_evidence_artifacts": [
+          "Institutional vision statement as approved/adopted by the governing body / institution leadership",
+          "Institutional profile / prospectus / website / accreditation self-study document containing the vision statement"
+        ],
+        "mandatory_dimensions": [
+          "Vision statement of the institution"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Vision only - do not substitute mission statement (section 12) or department/program visions",
+          "Single institution-level statement, not per-department statements"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "A.11",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 7
+              },
+              "result_summary": "Page 7 (612x792pt) | Captions: none | Math signal: False\n \n \n7 \n \nNATIONAL BOARD OF ACCREDITATION \n10. \nTotal Number of Engineering Students in Various Departments: \n \nTable No. A.10: No. of engineering students in various departments.  \nS.",
+              "duration_ms": 0.92,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "State the institution's vision as a single institutional statement in the SSR, distinct from mission (section 12).",
+                    "expected_evidence_artifacts": [
+                      "Institutional vision statement as approved/adopted by the governing body / institution leadership",
+                      "Institutional profile / prospectus / website / accreditation self-study document containing the vision statement"
+                    ],
+                    "mandatory_dimensions": [
+                      "Vision statement of the institution"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Vision only - do not substitute mission statement (section 12) or department/program visions",
+                      "Single institution-level statement, not per-department statements"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 13420.53,
+          "prompt_tokens": 5613,
+          "completion_tokens": 491
+        }
+      ],
+      "llm_calls_made": 2,
+      "total_prompt_tokens": 5613,
+      "total_completion_tokens": 491,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

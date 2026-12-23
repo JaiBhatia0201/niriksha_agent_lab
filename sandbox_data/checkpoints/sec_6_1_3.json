@@ -1,0 +1,224 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1.3",
+      "parent_code": "6.1",
+      "title": "Faculty Contribution in Development of SWAYAM MOOCs and other E-Content",
+      "scope": "DEPARTMENT",
+      "marks": 5.0,
+      "source_pages": [
+        40
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of faculty members who developed courses for educational initiatives including SWAYAM MOOCs/SWAYAM PLUS/NPTEL, e-PG Pathshala and other e-contents during the assessment period (past 3 years).",
+        "expected_evidence_artifacts": [
+          "Table 6.1.3.1 list of faculty members with courses developed",
+          "SWAYAM platform course pages/links showing course developed and available online by department faculty",
+          "Course development records/certificates for SWAYAM MOOCs, SWAYAM PLUS/NPTEL, e-PG Pathshala and other e-content"
+        ],
+        "mandatory_dimensions": [
+          "Name of the Faculty",
+          "Name of the Course Developed and available online on Swayam platform by department faculty",
+          "Coverage of past 3 years / assessment period",
+          "Initiatives: SWAYAM MOOCs, SWAYAM PLUS/NPTEL, e-PG Pathshala and other e-contents"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years / assessment period)",
+        "scope_and_exclusion_rules": [
+          "Only courses developed by department faculty and available online on SWAYAM platform (and other listed e-content initiatives) count; do not include courses merely consumed/participated in"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.1.3.1",
+          "caption": "Table No. 6.1.3.1: List of faculty members developed MOOC course for the past 3 years.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            40
+          ],
+          "bbox": [
+            56.4,
+            549.5,
+            555.7,
+            643.1
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Faculty",
+              "Name of the Course Developed and available online on Swayam platform by your Department faculty"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Faculty",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Name of the Course Developed and available online on Swayam platform by your Department faculty",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "FACULTY_MEMBER"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.1.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 40
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 40:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 119.1, 535.6, 359.4], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Name of the Faculty as Resource Person or Participant\", \"Max. 5 per Fac",
+              "duration_ms": 1.44,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 40,
+                "bbox": [
+                  40.0,
+                  520.0,
+                  570.0,
+                  660.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 40 (bbox=[40.0, 520.0, 570.0, 660.0], 32802 bytes). Inspect visually.",
+              "duration_ms": 133.79,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of faculty members who developed courses for educational initiatives including SWAYAM MOOCs/SWAYAM PLUS/NPTEL, e-PG Pathshala and other e-contents during the assessment period (past 3 years).",
+                    "expected_evidence_artifacts": [
+                      "Table 6.1.3.1 list of faculty members with courses developed",
+                      "SWAYAM platform course pages/links showing course developed and available online by department faculty",
+                      "Course development records/certificates for SWAYAM MOOCs, SWAYAM PLUS/NPTEL, e-PG Pathshala and other e-content"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the Faculty",
+                      "Name of the Course Developed and available online on Swayam platform by department faculty",
+                      "Coverage of past 3 years / assessment period",
+                      "Initiatives: SWAYAM MOOCs, SWAYAM PLUS/NPTEL, e-PG Pathshala and other e-contents"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years / assessment period)",
+                    "scope_and_exclusion_rules": [
+                      "Only courses developed by department faculty and available online on SWAYAM platform (and other listed e-content initiatives) count; do not include courses merely consumed/participated in"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.1.3.1",
+                      "caption": "Table No. 6.1.3.1: List of faculty members developed MOOC course for the past 3 years.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        40
+                      ],
+                      "bbox": [
+                        56.4,
+                        549.5,
+                        555.7,
+                        643.1
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Faculty",
+                          "Name of the Course Developed and available online on Swayam platform by your Department faculty"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "FACULTY_MEMBER"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 16041.62,
+          "prompt_tokens": 12517,
+          "completion_tokens": 970
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 12517,
+      "total_completion_tokens": 970,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

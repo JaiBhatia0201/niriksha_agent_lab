@@ -1,0 +1,108 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.2",
+      "parent_code": "1",
+      "title": "Curriculum Structure and Features",
+      "scope": "PROGRAM",
+      "marks": 30.0,
+      "source_pages": [
+        10
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Parent summary heading for Curriculum Structure and Features (30 marks): high-level overview of curriculum structure and features; child sub-sections own their own tables, formulas and evidence and are not duplicated here.",
+        "expected_evidence_artifacts": [
+          "Child sub-section evidence under 1.2 (curriculum structure and features tables/records owned by child sections)"
+        ],
+        "mandatory_dimensions": [
+          "Curriculum structure",
+          "Curriculum features"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Do not duplicate child sub-section tables or formulas in this parent summary section"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Parent summary heading for Curriculum Structure and Features (30 marks): high-level overview of curriculum structure and features; child sub-sections own their own tables, formulas and evidence and are not duplicated here.",
+                    "expected_evidence_artifacts": [
+                      "Child sub-section evidence under 1.2 (curriculum structure and features tables/records owned by child sections)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Curriculum structure",
+                      "Curriculum features"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Do not duplicate child sub-section tables or formulas in this parent summary section"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 9652.1,
+          "prompt_tokens": 2718,
+          "completion_tokens": 406
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2718,
+      "total_completion_tokens": 406,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

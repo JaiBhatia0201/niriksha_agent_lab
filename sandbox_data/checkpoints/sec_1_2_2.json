@@ -1,0 +1,439 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.2.2",
+      "parent_code": "1.2",
+      "title": "Curriculum Structure",
+      "scope": "PROGRAM",
+      "marks": 10.0,
+      "source_pages": [
+        10
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of courses in terms of teaching and learning scheme and number of credits in the Program curriculum, using National Credit Framework conversion of 30 hours learning = 1 credit.",
+        "expected_evidence_artifacts": [
+          "Approved program curriculum / syllabus document listing all courses with teaching and learning scheme",
+          "Course-wise L-T-P-SL hour breakup and total hours per semester",
+          "Credit calculation sheet showing Total Hours/30 per course"
+        ],
+        "mandatory_dimensions": [
+          "Course Code and Course Titles for each course",
+          "Classroom Instruction (CI) hours per semester split into L and T",
+          "Lab Instruction (LI) hours per semester as P",
+          "Term Work (TW) and Self Learning (SL) hours per semester as SL",
+          "Total no. of Hours per semester",
+          "Total Credits (C)* as Total Hours/30"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Universities still following LTP must transform them into no. of hours and fill in the table",
+          "CI includes Lecture, Tutorial, Case method, Demonstrations, Video demonstration, Problem based learning etc.",
+          "LI includes experiments/practical performances/problem-based experiences in laboratory, workshop, field or other locations",
+          "TW includes assignments, seminars, micro projects, industrial visits, any other student activities",
+          "SL includes Self Learning, MOOCs, spoken tutorials, online educational resources if provided in curriculum structure"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "1.2.2.1",
+          "caption": "Table No.1.2.2.1: Details of various courses presented in terms of teaching and learning scheme.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            10
+          ],
+          "bbox": [
+            75.9,
+            277.0,
+            536.3,
+            460.1
+          ],
+          "header_rows": [
+            [
+              "Course Code",
+              "Course Titles",
+              "Teaching & Learning Scheme",
+              "Teaching & Learning Scheme",
+              "Teaching & Learning Scheme",
+              "Teaching & Learning Scheme",
+              "Total no. of Hours per semester",
+              "Total Credits (C)* (Total Hours/30)"
+            ],
+            [
+              "",
+              "",
+              "Classroom Instruction (CI) (in hours per semester)",
+              "Classroom Instruction (CI) (in hours per semester)",
+              "Lab Instruction (LI) (in hours per semester)",
+              "Term Work (TW) and Self Learning (SL) (TW+ SL) (in hours per semester)",
+              "",
+              ""
+            ],
+            [
+              "Course Code",
+              "Course Titles",
+              "L",
+              "T",
+              "P",
+              "SL",
+              "Total no. of Hours per semester",
+              "Total Credits (C)* (Total Hours/30)"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Course Code",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Course Titles",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Teaching & Learning Scheme - Classroom Instruction (CI) (in hours per semester) - L",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "Teaching & Learning Scheme - Classroom Instruction (CI) (in hours per semester) - T",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "Teaching & Learning Scheme - Lab Instruction (LI) (in hours per semester) - P",
+              "data_type": "int"
+            },
+            {
+              "index": 5,
+              "label": "Teaching & Learning Scheme - Term Work (TW) and Self Learning (SL) (TW+ SL) (in hours per semester) - SL",
+              "data_type": "int"
+            },
+            {
+              "index": 6,
+              "label": "Total no. of Hours per semester",
+              "data_type": "int"
+            },
+            {
+              "index": 7,
+              "label": "Total Credits (C)* (Total Hours/30)",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "COURSE"
+          }
+        }
+      ],
+      "reference_examples": [
+        {
+          "label": "Example rows in Table No.1.2.2.1",
+          "kind": "table_sample",
+          "sample_text": "101 C++: L=42, T=14, P=28, SL=36, Total Hours=120, Credits=120/30=4; 102 Chemistry Laboratory: P=42, SL=18, Total Hours=60, Credits=60/30=2",
+          "source_pages": [
+            10
+          ]
+        }
+      ],
+      "math": {
+        "exports_variables": [
+          "total_hours",
+          "total_credits"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "total_hours",
+            "expression": "L + T + P + SL",
+            "brackets": []
+          },
+          {
+            "target_symbol": "total_credits",
+            "expression": "total_hours / 30",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "Course 101 C++",
+            "formula_target": "total_hours",
+            "inputs": {
+              "L": 42,
+              "T": 14,
+              "P": 28,
+              "SL": 36
+            },
+            "expected_output": 120.0,
+            "computed_output": 120.0,
+            "passed": true
+          },
+          {
+            "label": "Course 101 C++ credits",
+            "formula_target": "total_credits",
+            "inputs": {
+              "total_hours": 120
+            },
+            "expected_output": 4.0,
+            "computed_output": 4.0,
+            "passed": true
+          },
+          {
+            "label": "Course 102 Chemistry Laboratory credits",
+            "formula_target": "total_credits",
+            "inputs": {
+              "total_hours": 60
+            },
+            "expected_output": 2.0,
+            "computed_output": 2.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.2.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 10
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 10:\n[{\"detector\": \"pymupdf\", \"bbox\": [75.9, 277.0, 536.3, 460.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"\", \"\", \"Teaching & Learning Scheme\", \"\", \"\", \"\", \"\", \"\"], [\"Course\", \"Course\", ",
+              "duration_ms": 1.45,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 10,
+                "bbox": [
+                  75.9,
+                  277.0,
+                  536.3,
+                  460.1
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 10 (bbox=[75.9, 277.0, 536.3, 460.1], 63632 bytes). Inspect visually.",
+              "duration_ms": 94.38,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "total_hours / 30",
+                "inputs": {
+                  "total_hours": 120
+                },
+                "expected_output": 4.0
+              },
+              "result_summary": "PASS: computed=4.0, expected=4.0 for expr='total_hours / 30'",
+              "duration_ms": 0.49,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of courses in terms of teaching and learning scheme and number of credits in the Program curriculum, using National Credit Framework conversion of 30 hours learning = 1 credit.",
+                    "expected_evidence_artifacts": [
+                      "Approved program curriculum / syllabus document listing all courses with teaching and learning scheme",
+                      "Course-wise L-T-P-SL hour breakup and total hours per semester",
+                      "Credit calculation sheet showing Total Hours/30 per course"
+                    ],
+                    "mandatory_dimensions": [
+                      "Course Code and Course Titles for each course",
+                      "Classroom Instruction (CI) hours per semester split into L and T",
+                      "Lab Instruction (LI) hours per semester as P",
+                      "Term Work (TW) and Self Learning (SL) hours per semester as SL",
+                      "Total no. of Hours per semester",
+                      "Total Credits (C)* as Total Hours/30"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Universities still following LTP must transform them into no. of hours and fill in the table",
+                      "CI includes Lecture, Tutorial, Case method, Demonstrations, Video demonstration, Problem based learning etc.",
+                      "LI includes experiments/practical performances/problem-based experiences in laboratory, workshop, field or other locations",
+                      "TW includes assignments, seminars, micro projects, industrial visits, any other student activities",
+                      "SL includes Self Learning, MOOCs, spoken tutorials, online educational resources if provided in curriculum structure"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.2.2.1",
+                      "caption": "Table No.1.2.2.1: Details of various courses presented in terms of teaching and learning scheme.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        10
+                      ],
+                      "bbox": [
+                        75.9,
+                        277.0,
+                        536.3,
+                        460.1
+                      ],
+                      "header_rows": [
+                        [
+                          "Course Code",
+                          "Course Titles",
+                          "Teaching & Learning Scheme",
+                          "Teaching & Learning Scheme",
+                          "Teaching & Learning Scheme",
+                          "Teaching & Learning Scheme",
+                          "Total no. of Hours per semester",
+                          "Total Credits (C)* (Total Hours/30)"
+                        ],
+                        [
+                          "",
+                          "",
+                          "Classroom Instruction (CI) (in hours per semester)",
+                          "Classroom Instruction (CI) (in hours per semester)",
+                          "Lab Instruction (LI) (in hours per semester)",
+                          "Term Work (TW) and Self Learning (SL) (TW+ SL) (in hours per semester)",
+                          "",
+                          ""
+                        ],
+                        [
+                          "Course Code",
+                          "Course Titles",
+                          "L",
+                          "T",
+                          "P",
+                          "SL",
+                          "Total no. of Hours per semester",
+                          "Total Credits (C)* (Total Hours/30)"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "COURSE"
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Example rows in Table No.1.2.2.1",
+                      "kind": "table_sample",
+                      "sample_text": "101 C++: L=42, T=14, P=28, SL=36, Total Hours=120, Credits=120/30=4; 102 Chemistry Laboratory: P=42, SL=18, Total Hours=60, Credits=60/30=2",
+                      "source_pages": [
+                        10
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "total_hours",
+                      "total_credits"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "total_hours",
+                        "expression": "L + T + P + SL",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "total_credits",
+                        "expression": "total_hours / 30",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Course 101 C++",
+                        "formula_target": "total_hours",
+                        "inputs": {
+                          "L": 42,
+                          "T": 14,
+                          "P": 28,
+                          "SL": 36
+                        },
+                        "expected_output": 120.0
+                      },
+                      {
+                        "label": "Course 101 C++ credits",
+                        "formula_target": "total_credits",
+                        "inputs": {
+                          "total_hours": 120
+                        },
+                        "expected_output": 4.0
+                      },
+                      {
+                        "label": "Course 102 Chemistry Laboratory credits",
+                        "formula_target": "total_credits",
+                        "inputs": {
+                          "total_hours": 60
+                        },
+                        "expected_output": 2.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 46052.42,
+          "prompt_tokens": 18037,
+          "completion_tokens": 2340
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 18037,
+      "total_completion_tokens": 2340,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

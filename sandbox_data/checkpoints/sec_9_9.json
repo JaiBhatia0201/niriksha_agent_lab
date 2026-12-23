@@ -1,0 +1,114 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.9",
+      "parent_code": "9",
+      "title": "Quality of Learning Resources (Hard/Soft)",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        53
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Describe available hard and soft learning resources including e-resources (books and journals), their accessibility to students, and support provided for self-learning activities.",
+        "expected_evidence_artifacts": [
+          "Library holdings / catalogue listing of books and journals (print and e-resources)",
+          "E-resource subscription / access records (e.g. e-journal / e-book platform access logs, institutional subscriptions)",
+          "Accessibility evidence: library access hours, OPAC / remote access arrangements, student access records",
+          "Self-learning support records: study material / e-content, guidance, learning support services"
+        ],
+        "mandatory_dimensions": [
+          "Available learning resources - hard resources (books and journals)",
+          "Available learning resources - soft / e-resources (e-books and e-journals)",
+          "Accessibility of these resources to students",
+          "Support provided to students for self-learning activities"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.9",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Describe available hard and soft learning resources including e-resources (books and journals), their accessibility to students, and support provided for self-learning activities.",
+                    "expected_evidence_artifacts": [
+                      "Library holdings / catalogue listing of books and journals (print and e-resources)",
+                      "E-resource subscription / access records (e.g. e-journal / e-book platform access logs, institutional subscriptions)",
+                      "Accessibility evidence: library access hours, OPAC / remote access arrangements, student access records",
+                      "Self-learning support records: study material / e-content, guidance, learning support services"
+                    ],
+                    "mandatory_dimensions": [
+                      "Available learning resources - hard resources (books and journals)",
+                      "Available learning resources - soft / e-resources (e-books and e-journals)",
+                      "Accessibility of these resources to students",
+                      "Support provided to students for self-learning activities"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 9347.22,
+          "prompt_tokens": 2736,
+          "completion_tokens": 360
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2736,
+      "total_completion_tokens": 360,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

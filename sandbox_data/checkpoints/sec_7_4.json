@@ -1,0 +1,232 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "7.4",
+      "parent_code": "7",
+      "title": "Safety Measures in Laboratories",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        46,
+        47
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of various safety measures deployed in each laboratory within the Department.",
+        "expected_evidence_artifacts": [
+          "Department laboratory inventory / list of laboratories",
+          "Laboratory-wise safety measures documentation (SOPs, safety checklists, fire extinguisher / first-aid / PPE / ventilation / emergency exit records per lab)"
+        ],
+        "mandatory_dimensions": [
+          "Name of each laboratory",
+          "Safety measures deployed in each laboratory"
+        ],
+        "entity_grain": "LAB",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Cover each laboratory within the Department, one row per laboratory",
+          "Safety measures must be laboratory-specific, not generic department-level statements"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "7.4.1",
+          "caption": "Table No. 7.4.1: List of various safety measures in laboratories.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            47
+          ],
+          "bbox": [
+            72.7,
+            83.2,
+            539.4,
+            165.9
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Laboratory",
+              "Safety measures"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Laboratory",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Safety measures",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "each laboratory in the Department"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "7.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 46
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 46:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.0, 187.2, 530.5, 360.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S. N.\", \"Name of the Laborato ry\", \"No. of student s per setup (Batch Size)\", \"",
+              "duration_ms": 3.78,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 47
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 47:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.7, 83.2, 539.4, 165.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"\", \"Name of the Laboratory\", \"\", \"Safety measures\"], [\"\", \"\", \"\", \"\", \"\"",
+              "duration_ms": 1.64,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 47,
+                "bbox": [
+                  24.0,
+                  64.0,
+                  588.0,
+                  243.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 47 (bbox=[24.0, 64.0, 588.0, 243.0], 138694 bytes). Inspect visually.",
+              "duration_ms": 242.79,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of various safety measures deployed in each laboratory within the Department.",
+                    "expected_evidence_artifacts": [
+                      "Department laboratory inventory / list of laboratories",
+                      "Laboratory-wise safety measures documentation (SOPs, safety checklists, fire extinguisher / first-aid / PPE / ventilation / emergency exit records per lab)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of each laboratory",
+                      "Safety measures deployed in each laboratory"
+                    ],
+                    "entity_grain": "LAB",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Cover each laboratory within the Department, one row per laboratory",
+                      "Safety measures must be laboratory-specific, not generic department-level statements"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "7.4.1",
+                      "caption": "Table No. 7.4.1: List of various safety measures in laboratories.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        47
+                      ],
+                      "bbox": [
+                        72.7,
+                        83.2,
+                        539.4,
+                        165.9
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Laboratory",
+                          "Safety measures"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "each laboratory in the Department"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 29427.07,
+          "prompt_tokens": 16170,
+          "completion_tokens": 1041
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 16170,
+      "total_completion_tokens": 1041,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

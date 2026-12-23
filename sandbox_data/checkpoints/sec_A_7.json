@@ -1,0 +1,282 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "A.7",
+      "parent_code": "PART_A",
+      "title": "Details of all the Programs being Offered by the Institution",
+      "scope": "INSTITUTION",
+      "marks": null,
+      "source_pages": [
+        4
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "List every program offered by the institution with its start year, sanctioned intake, intake changes, AICTE approval details and accreditation status/history.",
+        "expected_evidence_artifacts": [
+          "Institution program list / AICTE approval letters for each program",
+          "Sanctioned intake / intake increase-decrease approval records with years",
+          "Accreditation status records / visit reports and accreditation certificates for each program"
+        ],
+        "mandatory_dimensions": [
+          "Program Name",
+          "Year of start",
+          "Sanctioned Intake",
+          "Increase/decrease in intake, if any",
+          "Year of increase/decrease",
+          "AICTE/Approval details",
+          "Accreditation Status* (one applicable option with period/visit dates)",
+          "No. of times program accredited"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "All years - Year of start through CAY, including Year of increase/decrease",
+        "scope_and_exclusion_rules": [
+          "Add rows as needed - one row per program offered by the institution",
+          "Accreditation Status*: write applicable one only - Applying first time / Granted accreditation for 2/3 years (specify period) / Granted accreditation for 5/6 years (specify period) / Not accredited (specify visit dates, year) / Withdrawn (specify visit dates, year) / Not eligible for accreditation / Eligible but not applied"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "A7",
+          "caption": "Table No. A7: Details of all the programs being offered by the Institution.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            4
+          ],
+          "bbox": [
+            72.3,
+            105.0,
+            539.8,
+            214.5
+          ],
+          "header_rows": [
+            [
+              "S. No.",
+              "Program Name",
+              "Year of start",
+              "Sanctioned Intake",
+              "Increase/decrease in intake, if any",
+              "Year of increase/decrease",
+              "AICTE/Approval details",
+              "Accreditation Status*",
+              "No. of times program accredited"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S. No.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Program Name",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Year of start",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "Sanctioned Intake",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "Increase/decrease in intake, if any",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Year of increase/decrease",
+              "data_type": "int"
+            },
+            {
+              "index": 6,
+              "label": "AICTE/Approval details",
+              "data_type": "str"
+            },
+            {
+              "index": 7,
+              "label": "Accreditation Status*",
+              "data_type": "str"
+            },
+            {
+              "index": 8,
+              "label": "No. of times program accredited",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "PROGRAM"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "A.7",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 4
+              },
+              "result_summary": "Detected 6 table candidate(s) on page 4:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.3, 105.0, 539.8, 214.5], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.\", \"Program\", \"Year\", \"Sanctio\", \"Increase/\", \"Year of\", \"AICTE/\", \"Accreditat",
+              "duration_ms": 3.22,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 4,
+                "bbox": [
+                  72.3,
+                  85.7,
+                  539.8,
+                  397.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 4 (bbox=[72.3, 85.7, 539.8, 397.0], 96773 bytes). Inspect visually.",
+              "duration_ms": 110.58,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "List every program offered by the institution with its start year, sanctioned intake, intake changes, AICTE approval details and accreditation status/history.",
+                    "expected_evidence_artifacts": [
+                      "Institution program list / AICTE approval letters for each program",
+                      "Sanctioned intake / intake increase-decrease approval records with years",
+                      "Accreditation status records / visit reports and accreditation certificates for each program"
+                    ],
+                    "mandatory_dimensions": [
+                      "Program Name",
+                      "Year of start",
+                      "Sanctioned Intake",
+                      "Increase/decrease in intake, if any",
+                      "Year of increase/decrease",
+                      "AICTE/Approval details",
+                      "Accreditation Status* (one applicable option with period/visit dates)",
+                      "No. of times program accredited"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "All years - Year of start through CAY, including Year of increase/decrease",
+                    "scope_and_exclusion_rules": [
+                      "Add rows as needed - one row per program offered by the institution",
+                      "Accreditation Status*: write applicable one only - Applying first time / Granted accreditation for 2/3 years (specify period) / Granted accreditation for 5/6 years (specify period) / Not accredited (specify visit dates, year) / Withdrawn (specify visit dates, year) / Not eligible for accreditation / Eligible but not applied"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "A7",
+                      "caption": "Table No. A7: Details of all the programs being offered by the Institution.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        4
+                      ],
+                      "bbox": [
+                        72.3,
+                        105.0,
+                        539.8,
+                        214.5
+                      ],
+                      "header_rows": [
+                        [
+                          "S. No.",
+                          "Program Name",
+                          "Year of start",
+                          "Sanctioned Intake",
+                          "Increase/decrease in intake, if any",
+                          "Year of increase/decrease",
+                          "AICTE/Approval details",
+                          "Accreditation Status*",
+                          "No. of times program accredited"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "int",
+                        "int",
+                        "str",
+                        "int",
+                        "str",
+                        "str",
+                        "int"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "PROGRAM"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 23646.67,
+          "prompt_tokens": 13379,
+          "completion_tokens": 1064
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 13379,
+      "total_completion_tokens": 1064,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

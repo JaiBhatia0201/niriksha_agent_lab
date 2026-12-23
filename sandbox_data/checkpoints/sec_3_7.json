@@ -1,0 +1,106 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "3.7",
+      "parent_code": "3",
+      "title": "Attainment of Course Outcomes",
+      "scope": "PROGRAM",
+      "marks": 25.0,
+      "source_pages": [
+        15
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Parent summary heading for Attainment of Course Outcomes (25 marks); child sub-sections own the detailed tables, formulas and evidence for course outcome attainment.",
+        "expected_evidence_artifacts": [
+          "Child sub-section tables and calculations for course outcome attainment under 3.7"
+        ],
+        "mandatory_dimensions": [
+          "Course outcome attainment as detailed in child sub-sections of 3.7"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Do not duplicate child sub-section tables or formulas in this parent summary section"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "3.7",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 25.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Parent summary heading for Attainment of Course Outcomes (25 marks); child sub-sections own the detailed tables, formulas and evidence for course outcome attainment.",
+                    "expected_evidence_artifacts": [
+                      "Child sub-section tables and calculations for course outcome attainment under 3.7"
+                    ],
+                    "mandatory_dimensions": [
+                      "Course outcome attainment as detailed in child sub-sections of 3.7"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Do not duplicate child sub-section tables or formulas in this parent summary section"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 6698.33,
+          "prompt_tokens": 2720,
+          "completion_tokens": 365
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2720,
+      "total_completion_tokens": 365,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

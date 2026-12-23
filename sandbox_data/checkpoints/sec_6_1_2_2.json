@@ -1,0 +1,476 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1.2.2",
+      "parent_code": "6.1.2",
+      "title": "Faculty Members’ Participation in STTPs/FDPs",
+      "scope": "DEPARTMENT",
+      "marks": 5.0,
+      "source_pages": [
+        39,
+        40
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Evidence of faculty participation in STTP/FDP events during assessment period, with special reference to faculty competency for the program under consideration, scored per faculty and normalized by required faculty (RDF).",
+        "expected_evidence_artifacts": [
+          "Table 6.1.2.2.1 filled list of faculty as resource person or participant with per-year points (max 5 per faculty)",
+          "STTP/FDP participation certificates / programme schedules showing duration (2-5 days vs >5 days) and external organizer",
+          "Department student strength DS data from section 5.1 to compute RDF=DS/20"
+        ],
+        "mandatory_dimensions": [
+          "Faculty name as resource person or participant",
+          "Participation in 2 to 5 days FDP/STTP: 3 points",
+          "Participation in >5 days FDP/STTP: 5 points",
+          "Maximum 5 points per faculty per year",
+          "External programs only - parent institute programs excluded",
+          "No duplicate data from section 6.1.4"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Do not give duplicate data from section 6.1.4",
+          "Faculty members who participated in FDP/STTP programs at the parent institute will not be counted. Only participation in external programs will be considered",
+          "Consider all students (DS) in the department alone to determine RDF",
+          "Points limited to 5 for each assessment year; marks limited to 5 over assessment period"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.1.2.2.1",
+          "caption": "Table No. 6.1.2.2.1: List of faculty members participated in STTP/FDP events.",
+          "archetype": "repeating_with_formula_footer",
+          "page_span": [
+            40
+          ],
+          "bbox": [
+            72.2,
+            119.1,
+            535.6,
+            359.4
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Faculty as Resource Person or Participant",
+              "Max. 5 per Faculty",
+              "Max. 5 per Faculty",
+              "Max. 5 per Faculty"
+            ],
+            [
+              "S.N.",
+              "Name of the Faculty as Resource Person or Participant",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Faculty as Resource Person or Participant",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Max. 5 per Faculty - CAYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "Max. 5 per Faculty - CAYm2",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "Max. 5 per Faculty - CAYm3",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "1",
+            "..",
+            "N"
+          ],
+          "footer_rows": [
+            "Sum",
+            "RDF=Number of faculty required to comply with the 20:1 student-faculty ratio in the Department alone, as per section 5.1 of SAR (RDF=DS/20).",
+            "Assessment Points (AP)= (Sum/(0.5* RDF)) (Points limited to 5 for each assessment year)",
+            "Average assessment points over 3 years= ((AP_1+AP_2+AP_3)/3) (Marks limited to 5 over the assessment period)"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "RDF",
+          "AP_1",
+          "AP_2",
+          "AP_3",
+          "average_assessment_points"
+        ],
+        "imports_variables": [
+          {
+            "symbol": "DS",
+            "provider_section_code": "5.1",
+            "hint": "DS = department student strength; RDF=DS/20"
+          }
+        ],
+        "formulas": [
+          {
+            "target_symbol": "RDF",
+            "expression": "DS / 20",
+            "brackets": []
+          },
+          {
+            "target_symbol": "AP",
+            "expression": "min(5.0, Sum / (0.5 * RDF))",
+            "brackets": []
+          },
+          {
+            "target_symbol": "average_assessment_points",
+            "expression": "min(5.0, (AP_1 + AP_2 + AP_3) / 3)",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "AP calculation",
+            "formula_target": "AP",
+            "inputs": {
+              "Sum": 10,
+              "RDF": 10
+            },
+            "expected_output": 2.0,
+            "computed_output": 2.0,
+            "passed": true
+          },
+          {
+            "label": "RDF calculation",
+            "formula_target": "RDF",
+            "inputs": {
+              "DS": 200
+            },
+            "expected_output": 10.0,
+            "computed_output": 10.0,
+            "passed": true
+          },
+          {
+            "label": "Average assessment points",
+            "formula_target": "average_assessment_points",
+            "inputs": {
+              "AP_1": 4.0,
+              "AP_2": 5.0,
+              "AP_3": 3.0
+            },
+            "expected_output": 4.0,
+            "computed_output": 4.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.1.2.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 39
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 39:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.3, 196.8, 539.8, 280.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Name of the Faculty\", \"\", \"Name of the Professional\", \"\", \"Name of the ",
+              "duration_ms": 3.2,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 40
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 40:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 119.1, 535.6, 359.4], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Name of the Faculty as Resource Person or Participant\", \"Max. 5 per Fac",
+              "duration_ms": 1.63,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 40,
+                "bbox": [
+                  56.0,
+                  95.0,
+                  560.0,
+                  370.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 40 (bbox=[56.0, 95.0, 560.0, 370.0], 83326 bytes). Inspect visually.",
+              "duration_ms": 126.64,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(5.0, Sum / (0.5 * RDF))",
+                "inputs": {
+                  "Sum": 10,
+                  "RDF": 10
+                },
+                "expected_output": 5.0
+              },
+              "result_summary": "FAIL: computed=2.0, expected=5.0 for expr='min(5.0, Sum / (0.5 * RDF))'",
+              "duration_ms": 0.87,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(5.0, Sum / (0.5 * RDF))",
+                "inputs": {
+                  "Sum": 10,
+                  "RDF": 10
+                },
+                "expected_output": 2.0
+              },
+              "result_summary": "PASS: computed=2.0, expected=2.0 for expr='min(5.0, Sum / (0.5 * RDF))'",
+              "duration_ms": 0.41,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "DS / 20",
+                "inputs": {
+                  "DS": 200
+                },
+                "expected_output": 10.0
+              },
+              "result_summary": "PASS: computed=10.0, expected=10.0 for expr='DS / 20'",
+              "duration_ms": 0.26,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 7,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(5.0, (AP_1 + AP_2 + AP_3) / 3)",
+                "inputs": {
+                  "AP_1": 4.0,
+                  "AP_2": 5.0,
+                  "AP_3": 3.0
+                },
+                "expected_output": 4.0
+              },
+              "result_summary": "PASS: computed=4.0, expected=4.0 for expr='min(5.0, (AP_1 + AP_2 + AP_3) / 3)'",
+              "duration_ms": 0.44,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 8,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Evidence of faculty participation in STTP/FDP events during assessment period, with special reference to faculty competency for the program under consideration, scored per faculty and normalized by required faculty (RDF).",
+                    "expected_evidence_artifacts": [
+                      "Table 6.1.2.2.1 filled list of faculty as resource person or participant with per-year points (max 5 per faculty)",
+                      "STTP/FDP participation certificates / programme schedules showing duration (2-5 days vs >5 days) and external organizer",
+                      "Department student strength DS data from section 5.1 to compute RDF=DS/20"
+                    ],
+                    "mandatory_dimensions": [
+                      "Faculty name as resource person or participant",
+                      "Participation in 2 to 5 days FDP/STTP: 3 points",
+                      "Participation in >5 days FDP/STTP: 5 points",
+                      "Maximum 5 points per faculty per year",
+                      "External programs only - parent institute programs excluded",
+                      "No duplicate data from section 6.1.4"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Do not give duplicate data from section 6.1.4",
+                      "Faculty members who participated in FDP/STTP programs at the parent institute will not be counted. Only participation in external programs will be considered",
+                      "Consider all students (DS) in the department alone to determine RDF",
+                      "Points limited to 5 for each assessment year; marks limited to 5 over assessment period"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.1.2.2.1",
+                      "caption": "Table No. 6.1.2.2.1: List of faculty members participated in STTP/FDP events.",
+                      "archetype": "repeating_with_formula_footer",
+                      "page_span": [
+                        40
+                      ],
+                      "bbox": [
+                        72.2,
+                        119.1,
+                        535.6,
+                        359.4
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Faculty as Resource Person or Participant",
+                          "Max. 5 per Faculty",
+                          "Max. 5 per Faculty",
+                          "Max. 5 per Faculty"
+                        ],
+                        [
+                          "S.N.",
+                          "Name of the Faculty as Resource Person or Participant",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "1",
+                        "..",
+                        "N"
+                      ],
+                      "footer_rows": [
+                        "Sum",
+                        "RDF=Number of faculty required to comply with the 20:1 student-faculty ratio in the Department alone, as per section 5.1 of SAR (RDF=DS/20).",
+                        "Assessment Points (AP)= (Sum/(0.5* RDF)) (Points limited to 5 for each assessment year)",
+                        "Average assessment points over 3 years= ((AP_1+AP_2+AP_3)/3) (Marks limited to 5 over the assessment period)"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "RDF",
+                      "AP_1",
+                      "AP_2",
+                      "AP_3",
+                      "average_assessment_points"
+                    ],
+                    "imports_variables": [
+                      {
+                        "symbol": "DS",
+                        "provider_section_code": "5.1",
+                        "hint": "DS = department student strength; RDF=DS/20"
+                      }
+                    ],
+                    "formulas": [
+                      {
+                        "target_symbol": "RDF",
+                        "expression": "DS / 20",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "AP",
+                        "expression": "min(5.0, Sum / (0.5 * RDF))",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "average_assessment_points",
+                        "expression": "min(5.0, (AP_1 + AP_2 + AP_3) / 3)",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "AP calculation",
+                        "formula_target": "AP",
+                        "inputs": {
+                          "Sum": 10,
+                          "RDF": 10
+                        },
+                        "expected_output": 2.0
+                      },
+                      {
+                        "label": "RDF calculation",
+                        "formula_target": "RDF",
+                        "inputs": {
+                          "DS": 200
+                        },
+                        "expected_output": 10.0
+                      },
+                      {
+                        "label": "Average assessment points",
+                        "formula_target": "average_assessment_points",
+                        "inputs": {
+                          "AP_1": 4.0,
+                          "AP_2": 5.0,
+                          "AP_3": 3.0
+                        },
+                        "expected_output": 4.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.06,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 54940.28,
+          "prompt_tokens": 41532,
+          "completion_tokens": 3182
+        }
+      ],
+      "llm_calls_made": 9,
+      "total_prompt_tokens": 41532,
+      "total_completion_tokens": 3182,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

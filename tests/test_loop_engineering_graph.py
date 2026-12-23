@@ -206,3 +206,81 @@ async def test_langgraph_dual_loop_self_heals_page35_2d_fraction(tmp_path: Path)
     assert trace.self_healed is True
     assert "view_pdf_region_image" in trace.tools_used
     assert "test_formula_python" in trace.tools_used
+
+
+def test_multi_formula_worked_examples_match_their_own_formula():
+    from src.contracts.section import CompiledFormulaSpec, SemanticEvidenceSpec, VariableAndMathContract, WorkedExampleTest
+
+    win = SectionWindow(section_code="5.2", title="Faculty Qualification", marks=25.0, start_page=34, end_page=34)
+    cand = SectionRequirementContract(
+        section_code="5.2",
+        title="Faculty Qualification",
+        marks=25.0,
+        source_pages=[34],
+        semantic_evidence=SemanticEvidenceSpec(
+            intent_summary="Compute FQI across 3 years",
+            expected_evidence_artifacts=["Faculty qualification roster"],
+            mandatory_dimensions=["PhD count X", "MTech count Y", "RF"],
+        ),
+        math=VariableAndMathContract(
+            formulas=[
+                CompiledFormulaSpec(target_symbol="FQI", expression="2.5 * ((10 * X + 4 * Y) / RF)"),
+                CompiledFormulaSpec(target_symbol="Avg_FQI", expression="(FQI1 + FQI2 + FQI3) / 3"),
+            ],
+            worked_example_tests=[
+                WorkedExampleTest(label="Single-year FQI", inputs={"X": 10, "Y": 10, "RF": 20}, expected_output=17.5),
+                WorkedExampleTest(label="3-year Average", inputs={"FQI1": 15.0, "FQI2": 18.0, "FQI3": 21.0}, expected_output=18.0),
+            ],
+        ),
+    )
+    errors, _ = run_deterministic_goal_checks(win, cand, gates=[], page_texts={34: ""})
+    assert errors == []
+    assert all(ex.passed for ex in cand.math.worked_example_tests)
+
+
+def test_coerce_submission_extracts_reference_examples_and_marks_fallback():
+    from src.agents.section_react_agent import _coerce_submission
+
+    win = SectionWindow(section_code="7.2", title="Additional Facilities", marks=None, start_page=46, end_page=46)
+    contract, _ = _coerce_submission(
+        win,
+        {
+            "section_contract": {
+                "marks": 10,
+                "semantic_evidence": {
+                    "intent_summary": "List additional lab facilities",
+                    "expected_evidence_artifacts": ["Lab purchase invoices"],
+                    "mandatory_dimensions": ["Facility details"],
+                },
+                "reference_examples": [
+                    {
+                        "label": "Example for Table 5.1.2",
+                        "kind": "table_sample",
+                        "sample_text": "UG1: B=120, C=120, D=120 -> S1=2357",
+                        "source_pages": [33],
+                    }
+                ],
+            }
+        },
+        "sar.pdf",
+        1,
+    )
+    assert contract.marks == 10.0
+    assert len(contract.reference_examples) == 1
+    assert contract.reference_examples[0].label == "Example for Table 5.1.2"
+
+
+@pytest.mark.asyncio
+async def test_scout_captures_criterion_intros_annexures_declaration_and_rejects_bogus_codes(tmp_path: Path):
+    from src.agents.scout import run_document_scout
+
+    store = PerceptionStore(cache_dir=tmp_path / "cache")
+    sha = store.ingest_pdf(str(NBA_PDF))
+    ctx, windows = await run_document_scout(sha, store, llm=None)
+    fillable_codes = [w.section_code for w in windows if w.node_kind == "FILLABLE_SECTION"]
+    assert "96.67" not in fillable_codes
+    assert "PAGE_1" not in fillable_codes
+    assert len(fillable_codes) == len(set(fillable_codes))
+    assert "4" in fillable_codes and "5" in fillable_codes and "DECLARATION" in fillable_codes
+    annex_codes = [r.block_code for r in ctx.reference_dictionaries]
+    assert annex_codes == ["ANNEXURE_I", "ANNEXURE_II", "ANNEXURE_III"]

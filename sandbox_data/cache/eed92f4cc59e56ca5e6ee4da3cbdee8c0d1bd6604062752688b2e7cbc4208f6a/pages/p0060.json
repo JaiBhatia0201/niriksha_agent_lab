@@ -1,0 +1,389 @@
+{
+  "page_number": 60,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n60 \n \nNATIONAL BOARD OF ACCREDITATION \n❖ Advanced Communication and Information System,  \n❖ Advanced Electronics and Communication Engineering,  \n❖ Applied Electronics and Communications,   \n❖ Communication Engineering,   \n❖ Electronics & Communication Engineering (Industry Integrated),   \n❖ Electronics & Telecommunication Engineering,   \n❖ Electronics and Communication Engineering (Microwaves),  \n❖ Electronics and Communication Engineering (Sandwich),   \n❖ Electronics Communication and Instrumentation Engineering,  \n❖ Telecommunication Engineering. \n❖ Instrumentation Engineering  \n❖ Applied Electronics & Instrumentation Engineering,  \n❖ Automation and Robotics,  \n❖ Automation Engineering,  \n❖ Biomedical Instrumentation,   \n❖ Electronic Instrumentation and Control Engineering,  \n❖ Electronics & Instrumentation Engineering,  \n❖ Electronics Instrumentation and Control Engineering  \n❖ Power Electronics and Instrumentation Engineering  \n❖ Instrument Technology  \n❖ Instrumentation  \n❖ Instrumentation & Control Engineering  \n❖ Instrumentation & Electronics  \n❖ Instrumentation Technology  \n❖ Robotics and Automation \n❖ Mechatronics Engineering  \n❖ Mechatronics,  \n❖ Mechatronics Engineering (Sandwich) \n❖ Medical Electronics  \n❖ Medical Electronics Engineering,  \n❖ Medical Lab Technology,  \n❖ Electronics and Biomedical Engineering \n❖ IOT \n❖ AI \n❖ ML \n❖ Data Science  \n❖ Electronics and Instrumentation  \n❖ Smart Electronics \n❖ Embedded and Real Time system \n❖ Nano Electronics \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "❖ Advanced Communication and Information System,",
+      "bbox": [
+        90.0,
+        70.0,
+        428.5,
+        84.6
+      ]
+    },
+    {
+      "text": "❖ Advanced Electronics and Communication Engineering,",
+      "bbox": [
+        90.0,
+        85.9,
+        448.4,
+        100.4
+      ]
+    },
+    {
+      "text": "❖ Applied Electronics and Communications,",
+      "bbox": [
+        90.0,
+        101.6,
+        369.3,
+        116.1
+      ]
+    },
+    {
+      "text": "❖ Communication Engineering,",
+      "bbox": [
+        90.0,
+        117.3,
+        294.5,
+        131.9
+      ]
+    },
+    {
+      "text": "❖ Electronics & Communication Engineering (Industry Integrated),",
+      "bbox": [
+        90.0,
+        133.0,
+        510.4,
+        147.6
+      ]
+    },
+    {
+      "text": "❖ Electronics & Telecommunication Engineering,",
+      "bbox": [
+        90.0,
+        148.8,
+        399.3,
+        163.3
+      ]
+    },
+    {
+      "text": "❖ Electronics and Communication Engineering (Microwaves),",
+      "bbox": [
+        90.0,
+        164.5,
+        470.6,
+        179.0
+      ]
+    },
+    {
+      "text": "❖ Electronics and Communication Engineering (Sandwich),",
+      "bbox": [
+        90.0,
+        180.3,
+        462.6,
+        194.9
+      ]
+    },
+    {
+      "text": "❖ Electronics Communication and Instrumentation Engineering,",
+      "bbox": [
+        90.0,
+        196.0,
+        487.7,
+        210.6
+      ]
+    },
+    {
+      "text": "❖ Telecommunication Engineering.",
+      "bbox": [
+        90.0,
+        211.8,
+        309.0,
+        226.3
+      ]
+    },
+    {
+      "text": "❖ Instrumentation Engineering",
+      "bbox": [
+        90.0,
+        227.5,
+        289.6,
+        242.0
+      ]
+    },
+    {
+      "text": "❖ Applied Electronics & Instrumentation Engineering,",
+      "bbox": [
+        90.0,
+        243.2,
+        424.7,
+        257.8
+      ]
+    },
+    {
+      "text": "❖ Automation and Robotics,",
+      "bbox": [
+        90.0,
+        259.0,
+        272.1,
+        273.5
+      ]
+    },
+    {
+      "text": "❖ Automation Engineering,",
+      "bbox": [
+        90.0,
+        274.7,
+        266.0,
+        289.2
+      ]
+    },
+    {
+      "text": "❖ Biomedical Instrumentation,",
+      "bbox": [
+        90.0,
+        290.5,
+        292.1,
+        305.1
+      ]
+    },
+    {
+      "text": "❖ Electronic Instrumentation and Control Engineering,",
+      "bbox": [
+        90.0,
+        306.2,
+        431.3,
+        320.8
+      ]
+    },
+    {
+      "text": "❖ Electronics & Instrumentation Engineering,",
+      "bbox": [
+        90.0,
+        322.0,
+        375.9,
+        336.5
+      ]
+    },
+    {
+      "text": "❖ Electronics Instrumentation and Control Engineering",
+      "bbox": [
+        90.0,
+        337.7,
+        433.1,
+        352.2
+      ]
+    },
+    {
+      "text": "❖ Power Electronics and Instrumentation Engineering",
+      "bbox": [
+        90.0,
+        353.4,
+        426.1,
+        367.9
+      ]
+    },
+    {
+      "text": "❖ Instrument Technology",
+      "bbox": [
+        90.0,
+        369.1,
+        256.6,
+        383.7
+      ]
+    },
+    {
+      "text": "❖ Instrumentation",
+      "bbox": [
+        90.0,
+        385.0,
+        214.0,
+        399.5
+      ]
+    },
+    {
+      "text": "❖ Instrumentation & Control Engineering",
+      "bbox": [
+        90.0,
+        400.7,
+        350.5,
+        415.2
+      ]
+    },
+    {
+      "text": "❖ Instrumentation & Electronics",
+      "bbox": [
+        90.0,
+        416.4,
+        296.1,
+        431.0
+      ]
+    },
+    {
+      "text": "❖ Instrumentation Technology",
+      "bbox": [
+        90.0,
+        432.1,
+        286.8,
+        446.7
+      ]
+    },
+    {
+      "text": "❖ Robotics and Automation",
+      "bbox": [
+        90.0,
+        447.9,
+        263.5,
+        462.4
+      ]
+    },
+    {
+      "text": "❖ Mechatronics Engineering",
+      "bbox": [
+        90.0,
+        463.6,
+        270.9,
+        478.1
+      ]
+    },
+    {
+      "text": "❖ Mechatronics,",
+      "bbox": [
+        90.0,
+        479.3,
+        199.8,
+        493.8
+      ]
+    },
+    {
+      "text": "❖ Mechatronics Engineering (Sandwich)",
+      "bbox": [
+        90.0,
+        495.1,
+        339.3,
+        509.7
+      ]
+    },
+    {
+      "text": "❖ Medical Electronics",
+      "bbox": [
+        90.0,
+        510.9,
+        230.4,
+        525.4
+      ]
+    },
+    {
+      "text": "❖ Medical Electronics Engineering,",
+      "bbox": [
+        90.0,
+        526.6,
+        310.3,
+        541.1
+      ]
+    },
+    {
+      "text": "❖ Medical Lab Technology,",
+      "bbox": [
+        90.0,
+        542.3,
+        264.0,
+        556.8
+      ]
+    },
+    {
+      "text": "❖ Electronics and Biomedical Engineering",
+      "bbox": [
+        90.0,
+        558.0,
+        348.6,
+        572.6
+      ]
+    },
+    {
+      "text": "❖ IOT",
+      "bbox": [
+        90.0,
+        573.7,
+        134.1,
+        588.3
+      ]
+    },
+    {
+      "text": "❖ AI",
+      "bbox": [
+        90.0,
+        589.6,
+        125.4,
+        604.1
+      ]
+    },
+    {
+      "text": "❖ ML",
+      "bbox": [
+        90.0,
+        605.3,
+        129.0,
+        619.9
+      ]
+    },
+    {
+      "text": "❖ Data Science",
+      "bbox": [
+        90.0,
+        621.0,
+        195.0,
+        635.6
+      ]
+    },
+    {
+      "text": "❖ Electronics and Instrumentation",
+      "bbox": [
+        90.0,
+        636.8,
+        309.7,
+        651.3
+      ]
+    },
+    {
+      "text": "❖ Smart Electronics",
+      "bbox": [
+        90.0,
+        652.5,
+        218.2,
+        667.0
+      ]
+    },
+    {
+      "text": "❖ Embedded and Real Time system",
+      "bbox": [
+        90.0,
+        668.2,
+        313.5,
+        682.7
+      ]
+    },
+    {
+      "text": "❖ Nano Electronics",
+      "bbox": [
+        90.0,
+        684.0,
+        212.4,
+        698.6
+      ]
+    },
+    {
+      "text": "60",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [],
+  "has_math_signal": false
+}

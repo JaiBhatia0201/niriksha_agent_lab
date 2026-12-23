@@ -1,0 +1,255 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1.4",
+      "parent_code": "6.1",
+      "title": "Faculty Certification of MOOCs through SWAYAM, etc.",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        40,
+        41
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "List department faculty who obtained MOOC certification through SWAYAM/SWAYAM PLUS/NPTEL and other approved programs during the assessment period (past 3 years).",
+        "expected_evidence_artifacts": [
+          "MOOC certification certificates / completion records from SWAYAM, SWAYAM PLUS, NPTEL or other approved platforms",
+          "Table 6.1.4.1 listing faculty, course passed, offering agency and grade"
+        ],
+        "mandatory_dimensions": [
+          "Name of the Faculty",
+          "Name of Course Passed",
+          "Course Offered by (agency)",
+          "Grade obtained if any"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years / assessment period)",
+        "scope_and_exclusion_rules": [
+          "Only certifications obtained through platforms like SWAYAM/SWAYAM PLUS/NPTEL and other approved programs count; course development (6.1.3) is a separate section"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.1.4.1",
+          "caption": "Table No. 6.1.4.1: List of faculty members obtained certification of MOOCs for the past 3 years.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            41
+          ],
+          "bbox": [
+            72.2,
+            94.7,
+            539.9,
+            188.2
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Faculty",
+              "Name of Course Passed",
+              "Course Offered by (agency)",
+              "Grade obtained if any"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Faculty",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Name of Course Passed",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Course Offered by (agency)",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Grade obtained if any",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.1.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 40
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 40:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 119.1, 535.6, 359.4], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Name of the Faculty as Resource Person or Participant\", \"Max. 5 per Fac",
+              "duration_ms": 2.42,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 40
+              },
+              "result_summary": "Page 40 (612x792pt) | Captions: Table No. 6.1.2.2.1: List of faculty members participated in STTP/FDP events.; Table No. 6.1.3.1: List of faculty members developed MOOC course for the past 3 years. | Math signal: True\n \n \n40 \n \nNATIONAL BOA",
+              "duration_ms": 4.61,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 41
+              },
+              "result_summary": "Page 41 (612x792pt) | Captions: Table No. 6.1.4.1: List of faculty members obtained certification of MOOCs for the past 3; Table No. 6.1.5.1: List of FDPs/STPs organized by Department for the past 3 years.; Table No. 6.1.6.1: List of facult",
+              "duration_ms": 4.11,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 41
+              },
+              "result_summary": "Detected 5 table candidate(s) on page 41:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 94.7, 539.9, 188.2], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Name of the Faculty\", \"Name of Course Passed\", \"Course Offered by (agenc",
+              "duration_ms": 3.79,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "List department faculty who obtained MOOC certification through SWAYAM/SWAYAM PLUS/NPTEL and other approved programs during the assessment period (past 3 years).",
+                    "expected_evidence_artifacts": [
+                      "MOOC certification certificates / completion records from SWAYAM, SWAYAM PLUS, NPTEL or other approved platforms",
+                      "Table 6.1.4.1 listing faculty, course passed, offering agency and grade"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the Faculty",
+                      "Name of Course Passed",
+                      "Course Offered by (agency)",
+                      "Grade obtained if any"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years / assessment period)",
+                    "scope_and_exclusion_rules": [
+                      "Only certifications obtained through platforms like SWAYAM/SWAYAM PLUS/NPTEL and other approved programs count; course development (6.1.3) is a separate section"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.1.4.1",
+                      "caption": "Table No. 6.1.4.1: List of faculty members obtained certification of MOOCs for the past 3 years.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        41
+                      ],
+                      "bbox": [
+                        72.2,
+                        94.7,
+                        539.9,
+                        188.2
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Faculty",
+                          "Name of Course Passed",
+                          "Course Offered by (agency)",
+                          "Grade obtained if any"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.04,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 28440.27,
+          "prompt_tokens": 22062,
+          "completion_tokens": 1302
+        }
+      ],
+      "llm_calls_made": 6,
+      "total_prompt_tokens": 22062,
+      "total_completion_tokens": 1302,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

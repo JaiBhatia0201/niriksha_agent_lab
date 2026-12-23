@@ -1,0 +1,1052 @@
+{
+  "page_number": 23,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n23 \n \nNATIONAL BOARD OF ACCREDITATION \n4.1. \nEnrolment Ratio in the First Year (20) \n \nER Points= 20 * (Average ER/100) \n \nTable No.4.1.1: Student enrolment ratio in the 1st year. \nItem (Students enrolled in the First Year on average \nover 3 academic years (CAY, CAYm1 and CAYm2)) \nCAY \n \nCAYm1 \n \nCAYm2 \n \nN= Sanctioned intake of the program in the 1st year (as per \nAICTE/Competent authority) \n \n \n \nN1= Total no. of students admitted in the 1st year minus the \nno. of students, who migrated to other programs/ \ninstitutions plus no. of students, who migrated to this \nprogram \n \n \n \nN4= Total no. of students admitted in the 1st year via all \nsupernumerary quotas \n \n \n \nEnrolment Ratio (ER)= (N1+N4)/N \nER_1 \nER_2 \nER_3 \nAverage ER= (ER_1+ ER_2+ ER_3)/3 \n \n \nExample for Table No.4.1.1:  Student enrolment ratio in the 1st year. \nItem (Students enrolled in the First Year on average \nover 3 academic years (CAY, CAYm1 and CAYm2)) \n CAY \n2023-\n24 \nCAYm1 \n2022-\n23 \nCAYm2 \n2021-\n22 \nN= Sanctioned intake of the program in the 1st year (as per \nAICTE/Competent authority) \n120 \n120 \n120 \nN1= Total no. of students admitted in the 1st year minus the \nno. of students, who migrated to other programs/ \ninstitutions plus no. of students, who migrated to this \nprogram \n120 \n120 \n116 \nN4= Total no. of students admitted in the 1st year via all \nsupernumerary quotas \n00 \n01 \n00 \nEnrolment Ratio (ER)=(N1+N4)/N \n100 \n100.83 \n96.67 \nAverage ER = (ER_1+ ER_2+ ER_3)/3 \n99.17% \n \nTable No. 4.1.2: The marks distribution for enrolment ratio in the 1st year. \nItem (Students enrolled in the First Year on average over 3 academic years \n(CAY, CAYm1 and CAYm2)) \nMarks \n \n>= 90% students enrolled in the First Year on average over 3 academic years (CAY, \nCAYm1 and CAYm2) \n20 \n>= 80% students enrolled in the First Year on average over 3 academic years (CAY, \nCAYm1 and CAYm2)  \n17 \n>= 70% students enrolled in the First Year on average over 3 academic years (CAY, \nCAYm1 and CAYm2) \n14 \n>= 60% students enrolled in the First Year on average over 3 academic years (CAY, \nCAYm1 and CAYm2)  \n11 \n>= 50% students enrolled in the First Year on average over 3 academic years (CAY, \nCAYm1 and CAYm2) \n08 \n>= 40% students enrolled in the First Year on average over 3 academic years (CAY, \nCAYm1 and CAYm2)  \n05 \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "4.1.",
+      "bbox": [
+        72.0,
+        70.0,
+        96.3,
+        82.1
+      ]
+    },
+    {
+      "text": "Enrolment Ratio in the First Year (20)",
+      "bbox": [
+        108.0,
+        70.0,
+        324.4,
+        82.1
+      ]
+    },
+    {
+      "text": "ER Points= 20 * (Average ER/100)",
+      "bbox": [
+        108.0,
+        94.4,
+        293.4,
+        106.5
+      ]
+    },
+    {
+      "text": "Table No.4.1.1: Student enrolment ratio in the 1st year.",
+      "bbox": [
+        189.3,
+        118.8,
+        480.1,
+        130.8
+      ]
+    },
+    {
+      "text": "Item (Students enrolled in the First Year on average",
+      "bbox": [
+        77.7,
+        131.4,
+        386.8,
+        145.5
+      ]
+    },
+    {
+      "text": "CAY",
+      "bbox": [
+        394.6,
+        131.4,
+        420.4,
+        143.4
+      ]
+    },
+    {
+      "text": "CAYm1",
+      "bbox": [
+        443.4,
+        131.4,
+        486.9,
+        143.4
+      ]
+    },
+    {
+      "text": "CAYm2",
+      "bbox": [
+        494.3,
+        131.4,
+        537.8,
+        143.4
+      ]
+    },
+    {
+      "text": "over 3 academic years (CAY, CAYm1 and CAYm2))",
+      "bbox": [
+        77.7,
+        143.5,
+        363.8,
+        157.6
+      ]
+    },
+    {
+      "text": "N= Sanctioned intake of the program in the 1st year (as per",
+      "bbox": [
+        76.6,
+        158.1,
+        387.1,
+        172.2
+      ]
+    },
+    {
+      "text": "AICTE/Competent authority)",
+      "bbox": [
+        108.1,
+        170.3,
+        255.4,
+        184.4
+      ]
+    },
+    {
+      "text": "N1= Total no. of students admitted in the 1st year minus the",
+      "bbox": [
+        76.6,
+        185.0,
+        387.1,
+        197.1
+      ]
+    },
+    {
+      "text": "no. of students, who migrated to other programs/",
+      "bbox": [
+        108.1,
+        197.1,
+        387.2,
+        209.2
+      ]
+    },
+    {
+      "text": "institutions plus no. of students, who migrated to this",
+      "bbox": [
+        108.1,
+        209.3,
+        386.9,
+        221.3
+      ]
+    },
+    {
+      "text": "program",
+      "bbox": [
+        108.1,
+        221.5,
+        154.5,
+        233.6
+      ]
+    },
+    {
+      "text": "N4= Total no. of students admitted in the 1st year via all",
+      "bbox": [
+        76.6,
+        234.1,
+        387.2,
+        246.2
+      ]
+    },
+    {
+      "text": "supernumerary quotas",
+      "bbox": [
+        108.1,
+        246.2,
+        225.8,
+        258.3
+      ]
+    },
+    {
+      "text": "Enrolment Ratio (ER)= (N1+N4)/N",
+      "bbox": [
+        76.6,
+        259.3,
+        255.6,
+        271.4
+      ]
+    },
+    {
+      "text": "ER_1",
+      "bbox": [
+        394.6,
+        259.3,
+        424.2,
+        271.4
+      ]
+    },
+    {
+      "text": "ER_2",
+      "bbox": [
+        443.4,
+        259.3,
+        472.9,
+        271.4
+      ]
+    },
+    {
+      "text": "ER_3",
+      "bbox": [
+        494.3,
+        259.3,
+        523.8,
+        271.4
+      ]
+    },
+    {
+      "text": "Average ER= (ER_1+ ER_2+ ER_3)/3",
+      "bbox": [
+        77.7,
+        277.3,
+        278.7,
+        289.4
+      ]
+    },
+    {
+      "text": "Example for Table No.4.1.1:  Student enrolment ratio in the 1st year.",
+      "bbox": [
+        72.0,
+        305.3,
+        435.2,
+        317.4
+      ]
+    },
+    {
+      "text": "Item (Students enrolled in the First Year on average",
+      "bbox": [
+        77.7,
+        317.9,
+        388.7,
+        332.0
+      ]
+    },
+    {
+      "text": "CAY",
+      "bbox": [
+        393.7,
+        317.9,
+        422.9,
+        330.0
+      ]
+    },
+    {
+      "text": "CAYm1",
+      "bbox": [
+        442.5,
+        317.9,
+        486.0,
+        330.0
+      ]
+    },
+    {
+      "text": "CAYm2",
+      "bbox": [
+        493.2,
+        317.9,
+        536.7,
+        330.0
+      ]
+    },
+    {
+      "text": "over 3 academic years (CAY, CAYm1 and CAYm2))",
+      "bbox": [
+        77.7,
+        330.0,
+        363.8,
+        344.1
+      ]
+    },
+    {
+      "text": "2023-",
+      "bbox": [
+        396.3,
+        330.0,
+        429.4,
+        342.1
+      ]
+    },
+    {
+      "text": "2022-",
+      "bbox": [
+        447.2,
+        330.0,
+        480.3,
+        342.1
+      ]
+    },
+    {
+      "text": "2021-",
+      "bbox": [
+        497.9,
+        330.0,
+        531.0,
+        342.1
+      ]
+    },
+    {
+      "text": "24",
+      "bbox": [
+        396.3,
+        342.2,
+        413.9,
+        354.3
+      ]
+    },
+    {
+      "text": "23",
+      "bbox": [
+        456.8,
+        342.2,
+        474.4,
+        354.3
+      ]
+    },
+    {
+      "text": "22",
+      "bbox": [
+        507.5,
+        342.2,
+        525.0,
+        354.3
+      ]
+    },
+    {
+      "text": "N= Sanctioned intake of the program in the 1st year (as per",
+      "bbox": [
+        76.6,
+        354.8,
+        389.0,
+        369.0
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        405.1,
+        354.8,
+        427.7,
+        366.9
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        454.3,
+        354.8,
+        476.9,
+        366.9
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        504.9,
+        354.8,
+        527.5,
+        366.9
+      ]
+    },
+    {
+      "text": "AICTE/Competent authority)",
+      "bbox": [
+        108.1,
+        367.0,
+        255.4,
+        381.1
+      ]
+    },
+    {
+      "text": "N1= Total no. of students admitted in the 1st year minus the",
+      "bbox": [
+        76.6,
+        381.6,
+        389.0,
+        393.7
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        405.1,
+        381.6,
+        427.7,
+        393.7
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        454.3,
+        381.6,
+        476.9,
+        393.7
+      ]
+    },
+    {
+      "text": "116",
+      "bbox": [
+        504.9,
+        381.6,
+        527.5,
+        393.7
+      ]
+    },
+    {
+      "text": "no. of students, who migrated to other programs/",
+      "bbox": [
+        108.1,
+        393.8,
+        389.0,
+        405.9
+      ]
+    },
+    {
+      "text": "institutions plus no. of students, who migrated to this",
+      "bbox": [
+        108.1,
+        406.0,
+        388.7,
+        418.0
+      ]
+    },
+    {
+      "text": "program",
+      "bbox": [
+        108.1,
+        418.1,
+        154.5,
+        430.2
+      ]
+    },
+    {
+      "text": "N4= Total no. of students admitted in the 1st year via all",
+      "bbox": [
+        76.6,
+        430.8,
+        388.9,
+        442.9
+      ]
+    },
+    {
+      "text": "00",
+      "bbox": [
+        408.3,
+        430.8,
+        424.6,
+        442.9
+      ]
+    },
+    {
+      "text": "01",
+      "bbox": [
+        457.5,
+        430.8,
+        473.8,
+        442.9
+      ]
+    },
+    {
+      "text": "00",
+      "bbox": [
+        508.2,
+        430.8,
+        524.4,
+        442.9
+      ]
+    },
+    {
+      "text": "supernumerary quotas",
+      "bbox": [
+        108.1,
+        442.9,
+        225.8,
+        455.0
+      ]
+    },
+    {
+      "text": "Enrolment Ratio (ER)=(N1+N4)/N",
+      "bbox": [
+        77.7,
+        455.5,
+        253.2,
+        467.6
+      ]
+    },
+    {
+      "text": "100",
+      "bbox": [
+        405.1,
+        455.5,
+        427.7,
+        467.6
+      ]
+    },
+    {
+      "text": "100.83",
+      "bbox": [
+        446.1,
+        455.5,
+        485.0,
+        467.6
+      ]
+    },
+    {
+      "text": "96.67",
+      "bbox": [
+        500.0,
+        455.5,
+        532.6,
+        467.6
+      ]
+    },
+    {
+      "text": "Average ER = (ER_1+ ER_2+ ER_3)/3",
+      "bbox": [
+        77.7,
+        473.5,
+        275.8,
+        485.6
+      ]
+    },
+    {
+      "text": "99.17%",
+      "bbox": [
+        445.4,
+        473.5,
+        488.8,
+        485.6
+      ]
+    },
+    {
+      "text": "Table No. 4.1.2: The marks distribution for enrolment ratio in the 1st year.",
+      "bbox": [
+        133.0,
+        499.1,
+        518.5,
+        511.2
+      ]
+    },
+    {
+      "text": "Item (Students enrolled in the First Year on average over 3 academic years",
+      "bbox": [
+        74.1,
+        513.7,
+        497.8,
+        527.9
+      ]
+    },
+    {
+      "text": "Marks",
+      "bbox": [
+        503.7,
+        514.7,
+        540.9,
+        526.8
+      ]
+    },
+    {
+      "text": "(CAY, CAYm1 and CAYm2))",
+      "bbox": [
+        74.1,
+        525.9,
+        230.9,
+        540.0
+      ]
+    },
+    {
+      "text": ">= 90% students enrolled in the First Year on average over 3 academic years (CAY,",
+      "bbox": [
+        76.3,
+        544.0,
+        502.8,
+        556.1
+      ]
+    },
+    {
+      "text": "20",
+      "bbox": [
+        514.3,
+        550.1,
+        530.5,
+        562.2
+      ]
+    },
+    {
+      "text": "CAYm1 and CAYm2)",
+      "bbox": [
+        76.3,
+        556.2,
+        182.1,
+        568.3
+      ]
+    },
+    {
+      "text": ">= 80% students enrolled in the First Year on average over 3 academic years (CAY,",
+      "bbox": [
+        76.3,
+        572.3,
+        502.8,
+        584.4
+      ]
+    },
+    {
+      "text": "17",
+      "bbox": [
+        514.3,
+        572.3,
+        530.5,
+        584.4
+      ]
+    },
+    {
+      "text": "CAYm1 and CAYm2)",
+      "bbox": [
+        76.3,
+        584.6,
+        185.6,
+        596.6
+      ]
+    },
+    {
+      "text": ">= 70% students enrolled in the First Year on average over 3 academic years (CAY,",
+      "bbox": [
+        76.3,
+        600.7,
+        502.8,
+        612.7
+      ]
+    },
+    {
+      "text": "14",
+      "bbox": [
+        514.3,
+        600.7,
+        530.5,
+        612.7
+      ]
+    },
+    {
+      "text": "CAYm1 and CAYm2)",
+      "bbox": [
+        76.3,
+        612.8,
+        182.1,
+        624.8
+      ]
+    },
+    {
+      "text": ">= 60% students enrolled in the First Year on average over 3 academic years (CAY,",
+      "bbox": [
+        76.3,
+        629.0,
+        502.8,
+        641.0
+      ]
+    },
+    {
+      "text": "11",
+      "bbox": [
+        514.3,
+        629.0,
+        530.5,
+        641.0
+      ]
+    },
+    {
+      "text": "CAYm1 and CAYm2)",
+      "bbox": [
+        76.3,
+        641.1,
+        185.6,
+        653.2
+      ]
+    },
+    {
+      "text": ">= 50% students enrolled in the First Year on average over 3 academic years (CAY,",
+      "bbox": [
+        76.3,
+        657.3,
+        502.8,
+        669.4
+      ]
+    },
+    {
+      "text": "08",
+      "bbox": [
+        514.3,
+        657.3,
+        530.5,
+        669.4
+      ]
+    },
+    {
+      "text": "CAYm1 and CAYm2)",
+      "bbox": [
+        76.3,
+        669.4,
+        182.1,
+        681.5
+      ]
+    },
+    {
+      "text": ">= 40% students enrolled in the First Year on average over 3 academic years (CAY,",
+      "bbox": [
+        76.3,
+        685.6,
+        503.1,
+        697.7
+      ]
+    },
+    {
+      "text": "05",
+      "bbox": [
+        514.3,
+        685.6,
+        530.5,
+        697.7
+      ]
+    },
+    {
+      "text": "CAYm1 and CAYm2)",
+      "bbox": [
+        76.3,
+        697.7,
+        185.6,
+        709.8
+      ]
+    },
+    {
+      "text": "23",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No.4.1.1: Student enrolment ratio in the 1st year.",
+    "Example for Table No.4.1.1:  Student enrolment ratio in the 1st year.",
+    "Table No. 4.1.2: The marks distribution for enrolment ratio in the 1st year."
+  ],
+  "tables": [
+    {
+      "page": 23,
+      "bbox": [
+        72.4,
+        131.2,
+        539.7,
+        292.8
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "",
+          "Item (Students enrolled in the First Year on average",
+          "",
+          "",
+          "CAY",
+          "",
+          "",
+          "CAYm1",
+          "",
+          "",
+          "CAYm2",
+          ""
+        ],
+        [
+          "",
+          "over 3 academic years (CAY, CAYm1 and CAYm2))",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N= Sanctioned intake of the program in the 1st year (as per AICTE/Competent authority)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/ institutions plus no. of students, who migrated to this program",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N4= Total no. of students admitted in the 1st year via all supernumerary quotas",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Enrolment Ratio (ER)= (N1+N4)/N",
+          "",
+          "",
+          "ER_1",
+          "",
+          "",
+          "ER_2",
+          "",
+          "",
+          "ER_3",
+          "",
+          ""
+        ],
+        [
+          "Average ER= (ER_1+ ER_2+ ER_3)/3",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 23,
+      "bbox": [
+        72.4,
+        317.7,
+        539.7,
+        489.1
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Item (Students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2))",
+          "",
+          "CAY",
+          "",
+          "",
+          "CAYm1",
+          "",
+          "",
+          "CAYm2",
+          ""
+        ],
+        [
+          "",
+          "",
+          "2023-",
+          "",
+          "",
+          "2022-",
+          "",
+          "",
+          "2021-",
+          ""
+        ],
+        [
+          "",
+          "",
+          "24",
+          "",
+          "",
+          "23",
+          "",
+          "",
+          "22",
+          ""
+        ],
+        [
+          "N= Sanctioned intake of the program in the 1st year (as per AICTE/Competent authority)",
+          "120",
+          "",
+          "",
+          "120",
+          "",
+          "",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/ institutions plus no. of students, who migrated to this program",
+          "120",
+          "",
+          "",
+          "120",
+          "",
+          "",
+          "116",
+          "",
+          ""
+        ],
+        [
+          "N4= Total no. of students admitted in the 1st year via all supernumerary quotas",
+          "00",
+          "",
+          "",
+          "01",
+          "",
+          "",
+          "00",
+          "",
+          ""
+        ],
+        [
+          "Enrolment Ratio (ER)=(N1+N4)/N",
+          "100",
+          "",
+          "",
+          "100.83",
+          "",
+          "",
+          "96.67",
+          "",
+          ""
+        ],
+        [
+          "Average ER = (ER_1+ ER_2+ ER_3)/3",
+          "99.17%",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 23,
+      "bbox": [
+        72.4,
+        512.4,
+        539.7,
+        711.9
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Item (Students enrolled in the First Year on average over 3 academic years",
+          "Marks"
+        ],
+        [
+          "(CAY, CAYm1 and CAYm2))",
+          ""
+        ],
+        [
+          ">= 90% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+          "20"
+        ],
+        [
+          ">= 80% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+          "17"
+        ],
+        [
+          ">= 70% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+          "14"
+        ],
+        [
+          ">= 60% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+          "11"
+        ],
+        [
+          ">= 50% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+          "08"
+        ],
+        [
+          ">= 40% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+          "05"
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 23,
+      "bbox": [
+        24.0,
+        112.8,
+        588.0,
+        301.3
+      ],
+      "caption": "Table No.4.1.1: Student enrolment ratio in the 1st year.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 23,
+      "bbox": [
+        24.0,
+        299.3,
+        588.0,
+        495.1
+      ],
+      "caption": "Example for Table No.4.1.1:  Student enrolment ratio in the 1st year.",
+      "is_example": true,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 23,
+      "bbox": [
+        24.0,
+        493.1,
+        588.0,
+        768.0
+      ],
+      "caption": "Table No. 4.1.2: The marks distribution for enrolment ratio in the 1st year.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

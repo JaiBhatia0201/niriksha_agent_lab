@@ -1,0 +1,1265 @@
+{
+  "page_number": 30,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n30 \n \nNATIONAL BOARD OF ACCREDITATION \n5.1. \nStudent-Faculty Ratio (30) \n(SFR to be calculated at Department level considering all UG and PG engineering \nprograms in the Department; include allied department programs/clusters as well.) \n❖ No. of UG(Engineering) programs in Department including allied departments/ \nclusters (UGn):  \n➢ UG1=1st UG program \n➢ UGn=nth UG program \n▪ \nB= No. of Students in UG 2nd year (ST) \n▪ \nC= No. of Students in UG 3rd year (ST) \n▪ \nD= No. of Students in UG 4th year (ST) \n❖ No. of PG (Engineering) programs in Department including allied departments/ \nclusters (PGm):  \n➢ PG1=1st PG program. \n➢ PGm=mth PG program \n▪ \nA= No. of Students in PG 1st year \n▪ \nB= No. of Students in PG 2nd year \n❖ Student Faculty Ratio (SFR) = S/F \n➢ S= No. of students of all programs in the Department including all students of \nallied departments/clusters. \n▪ \nNo. of students (ST)=Sanctioned Intake (SA)+ Actual admitted students \nvia lateral entry including leftover seats (L) if any (limited to 10 % of SA) \n▪ \nStudents who admitted under supernumerary quotas (SNQ, EWS, etc) will \nnot be considered in calculating SFR value. Those students are exempted.  \n➢ F=Total no. of regular or contractual faculty members (Full Time) in the \nDepartment, including allied departments/clusters (excluding first year faculty \n(The faculty members who have a 100% teaching load in the first-year \ncourses)). \nExample: Table No. 5.1.1: Calculation of no. of students admitted in the program \nthough lateral entry or left-over seats. \nLet assume that sanctioned intake of the program (SA)=120 \nExample \ncase \nNo. \nof \nstudents \nadmitted \nin \n1st \nyear  \nLeftover \nseats/Unfilled \nseats in 1st \nyear   \nNo. \nof \nactually \nstudents admitted in \n2nd year, L= a+ b;  \n \na=Lateral \nentry \nadmission (maximum \n10% of SA)  \n \nb=Leftover \nseats \nadmitted in 2nd year \nNo. of students in \nthe program to be \nconsidered for SFR \ncalculation \n(ST)= \n(SA + L) limited to \n110 % of SA \nCase 1 \n120 \n00 \n00 \n120 (120+00) \nCase 2 \n120 \n00 \n12 \n132 (120+12) \nCase 3 \n120 \n00 \n06 \n126 (120+06) \nCase 4 \n60 \n60 \n00 \n120 (120+00) \nCase 5 \n75 \n45 \n06 \n126 (120+06) \nCase 6 \n82 \n38 \n12 \n132 (120+12) \nCase 7 \n88 \n32 \n44* \n132 (120+12) \nCase 8 \n60 \n60 \n42* \n132 (120+12) \n*Note:  \nIf the number of students admitted in 2nd year via lateral entry including left over seats \n(L) is more than 10% of the sanctioned intake in the respective program, then the \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "5.1.",
+      "bbox": [
+        72.0,
+        70.2,
+        96.3,
+        82.3
+      ]
+    },
+    {
+      "text": "Student-Faculty Ratio (30)",
+      "bbox": [
+        108.0,
+        70.2,
+        262.3,
+        82.2
+      ]
+    },
+    {
+      "text": "(SFR to be calculated at Department level considering all UG and PG engineering",
+      "bbox": [
+        108.0,
+        87.2,
+        543.4,
+        99.3
+      ]
+    },
+    {
+      "text": "programs in the Department; include allied department programs/clusters as well.)",
+      "bbox": [
+        108.0,
+        100.4,
+        532.1,
+        112.5
+      ]
+    },
+    {
+      "text": "❖ No. of UG(Engineering) programs in Department including allied departments/",
+      "bbox": [
+        108.0,
+        117.5,
+        543.6,
+        129.5
+      ]
+    },
+    {
+      "text": "clusters (UGn):",
+      "bbox": [
+        126.0,
+        129.6,
+        208.3,
+        141.6
+      ]
+    },
+    {
+      "text": "➢ UG1=1st UG program",
+      "bbox": [
+        126.0,
+        141.8,
+        252.2,
+        153.9
+      ]
+    },
+    {
+      "text": "➢ UGn=nth UG program",
+      "bbox": [
+        126.0,
+        153.9,
+        252.8,
+        166.0
+      ]
+    },
+    {
+      "text": "B= No. of Students in UG 2nd year (ST)",
+      "bbox": [
+        162.0,
+        166.1,
+        365.4,
+        178.1
+      ]
+    },
+    {
+      "text": "▪",
+      "bbox": [
+        144.0,
+        167.0,
+        151.3,
+        178.2
+      ]
+    },
+    {
+      "text": "C= No. of Students in UG 3rd year (ST)",
+      "bbox": [
+        162.0,
+        178.2,
+        363.7,
+        190.2
+      ]
+    },
+    {
+      "text": "▪",
+      "bbox": [
+        144.0,
+        179.2,
+        151.3,
+        190.3
+      ]
+    },
+    {
+      "text": "D= No. of Students in UG 4th year (ST)",
+      "bbox": [
+        162.0,
+        190.4,
+        364.5,
+        202.5
+      ]
+    },
+    {
+      "text": "▪",
+      "bbox": [
+        144.0,
+        191.4,
+        151.3,
+        202.5
+      ]
+    },
+    {
+      "text": "❖ No. of PG (Engineering) programs in Department including allied departments/",
+      "bbox": [
+        108.0,
+        202.5,
+        543.6,
+        214.6
+      ]
+    },
+    {
+      "text": "clusters (PGm):",
+      "bbox": [
+        126.0,
+        214.7,
+        209.2,
+        226.7
+      ]
+    },
+    {
+      "text": "➢ PG1=1st PG program.",
+      "bbox": [
+        126.0,
+        226.9,
+        253.3,
+        239.0
+      ]
+    },
+    {
+      "text": "➢ PGm=mth PG program",
+      "bbox": [
+        126.0,
+        239.0,
+        255.9,
+        251.1
+      ]
+    },
+    {
+      "text": "A= No. of Students in PG 1st year",
+      "bbox": [
+        162.0,
+        251.2,
+        335.5,
+        263.2
+      ]
+    },
+    {
+      "text": "▪",
+      "bbox": [
+        144.0,
+        252.2,
+        151.3,
+        263.3
+      ]
+    },
+    {
+      "text": "B= No. of Students in PG 2nd year",
+      "bbox": [
+        162.0,
+        263.3,
+        337.5,
+        275.4
+      ]
+    },
+    {
+      "text": "▪",
+      "bbox": [
+        144.0,
+        264.3,
+        151.3,
+        275.4
+      ]
+    },
+    {
+      "text": "❖ Student Faculty Ratio (SFR) = S/F",
+      "bbox": [
+        108.0,
+        275.5,
+        304.2,
+        287.6
+      ]
+    },
+    {
+      "text": "➢ S= No. of students of all programs in the Department including all students of",
+      "bbox": [
+        130.6,
+        287.6,
+        543.5,
+        299.7
+      ]
+    },
+    {
+      "text": "allied departments/clusters.",
+      "bbox": [
+        144.0,
+        299.8,
+        288.3,
+        311.8
+      ]
+    },
+    {
+      "text": "No. of students (ST)=Sanctioned Intake (SA)+ Actual admitted students",
+      "bbox": [
+        162.0,
+        311.9,
+        543.6,
+        324.0
+      ]
+    },
+    {
+      "text": "▪",
+      "bbox": [
+        144.0,
+        312.9,
+        151.3,
+        324.0
+      ]
+    },
+    {
+      "text": "via lateral entry including leftover seats (L) if any (limited to 10 % of SA)",
+      "bbox": [
+        162.0,
+        324.1,
+        536.3,
+        336.2
+      ]
+    },
+    {
+      "text": "Students who admitted under supernumerary quotas (SNQ, EWS, etc) will",
+      "bbox": [
+        162.0,
+        336.2,
+        543.4,
+        348.3
+      ]
+    },
+    {
+      "text": "▪",
+      "bbox": [
+        144.0,
+        337.2,
+        151.3,
+        348.3
+      ]
+    },
+    {
+      "text": "not be considered in calculating SFR value. Those students are exempted.",
+      "bbox": [
+        162.0,
+        348.4,
+        547.2,
+        360.4
+      ]
+    },
+    {
+      "text": "➢ F=Total no. of regular or contractual faculty members (Full Time) in the",
+      "bbox": [
+        126.0,
+        360.6,
+        543.2,
+        372.7
+      ]
+    },
+    {
+      "text": "Department, including allied departments/clusters (excluding first year faculty",
+      "bbox": [
+        144.0,
+        372.7,
+        543.6,
+        384.8
+      ]
+    },
+    {
+      "text": "(The faculty members who have a 100% teaching load in the first-year",
+      "bbox": [
+        144.0,
+        384.8,
+        543.6,
+        396.9
+      ]
+    },
+    {
+      "text": "courses)).",
+      "bbox": [
+        144.0,
+        397.0,
+        198.6,
+        409.0
+      ]
+    },
+    {
+      "text": "Example: Table No. 5.1.1: Calculation of no. of students admitted in the program",
+      "bbox": [
+        108.0,
+        409.2,
+        541.4,
+        421.3
+      ]
+    },
+    {
+      "text": "though lateral entry or left-over seats.",
+      "bbox": [
+        108.0,
+        421.3,
+        305.7,
+        433.4
+      ]
+    },
+    {
+      "text": "Let assume that sanctioned intake of the program (SA)=120",
+      "bbox": [
+        77.7,
+        433.9,
+        421.5,
+        446.0
+      ]
+    },
+    {
+      "text": "Example",
+      "bbox": [
+        77.7,
+        449.3,
+        128.8,
+        461.4
+      ]
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        136.3,
+        449.3,
+        158.6,
+        461.4
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        175.6,
+        449.3,
+        190.1,
+        461.4
+      ]
+    },
+    {
+      "text": "Leftover",
+      "bbox": [
+        197.6,
+        449.3,
+        247.6,
+        461.4
+      ]
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        288.4,
+        449.3,
+        310.7,
+        461.4
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        332.9,
+        449.3,
+        347.4,
+        461.4
+      ]
+    },
+    {
+      "text": "actually",
+      "bbox": [
+        369.7,
+        449.3,
+        417.3,
+        461.4
+      ]
+    },
+    {
+      "text": "No. of students in",
+      "bbox": [
+        424.8,
+        449.3,
+        537.8,
+        461.4
+      ]
+    },
+    {
+      "text": "case",
+      "bbox": [
+        77.7,
+        461.4,
+        106.1,
+        473.5
+      ]
+    },
+    {
+      "text": "students",
+      "bbox": [
+        136.3,
+        461.4,
+        188.6,
+        473.5
+      ]
+    },
+    {
+      "text": "seats/Unfilled",
+      "bbox": [
+        197.6,
+        461.4,
+        280.9,
+        473.5
+      ]
+    },
+    {
+      "text": "students admitted in",
+      "bbox": [
+        288.4,
+        461.4,
+        417.3,
+        473.5
+      ]
+    },
+    {
+      "text": "the program to be",
+      "bbox": [
+        424.8,
+        461.4,
+        537.8,
+        473.5
+      ]
+    },
+    {
+      "text": "admitted",
+      "bbox": [
+        136.3,
+        473.5,
+        190.1,
+        485.6
+      ]
+    },
+    {
+      "text": "seats in 1st",
+      "bbox": [
+        197.6,
+        473.5,
+        261.9,
+        485.6
+      ]
+    },
+    {
+      "text": "2nd year, L= a+ b;",
+      "bbox": [
+        288.4,
+        473.5,
+        395.0,
+        485.6
+      ]
+    },
+    {
+      "text": "considered for SFR",
+      "bbox": [
+        424.8,
+        473.5,
+        537.8,
+        485.6
+      ]
+    },
+    {
+      "text": "in",
+      "bbox": [
+        136.3,
+        485.8,
+        150.2,
+        497.9
+      ]
+    },
+    {
+      "text": "1st",
+      "bbox": [
+        172.8,
+        485.8,
+        190.2,
+        497.9
+      ]
+    },
+    {
+      "text": "year",
+      "bbox": [
+        197.6,
+        485.8,
+        232.7,
+        497.9
+      ]
+    },
+    {
+      "text": "calculation",
+      "bbox": [
+        424.8,
+        485.8,
+        489.1,
+        497.9
+      ]
+    },
+    {
+      "text": "(ST)=",
+      "bbox": [
+        500.9,
+        485.8,
+        537.9,
+        497.9
+      ]
+    },
+    {
+      "text": "a=Lateral",
+      "bbox": [
+        288.4,
+        487.0,
+        346.4,
+        499.1
+      ]
+    },
+    {
+      "text": "entry",
+      "bbox": [
+        384.1,
+        487.0,
+        417.3,
+        499.1
+      ]
+    },
+    {
+      "text": "year",
+      "bbox": [
+        136.3,
+        497.9,
+        167.9,
+        510.0
+      ]
+    },
+    {
+      "text": "(SA + L) limited to",
+      "bbox": [
+        424.8,
+        497.9,
+        537.8,
+        510.0
+      ]
+    },
+    {
+      "text": "admission (maximum",
+      "bbox": [
+        288.4,
+        499.1,
+        417.3,
+        511.2
+      ]
+    },
+    {
+      "text": "110 % of SA",
+      "bbox": [
+        424.8,
+        510.0,
+        498.5,
+        522.1
+      ]
+    },
+    {
+      "text": "10% of SA)",
+      "bbox": [
+        288.4,
+        511.2,
+        360.5,
+        523.3
+      ]
+    },
+    {
+      "text": "b=Leftover",
+      "bbox": [
+        288.4,
+        524.7,
+        354.1,
+        536.7
+      ]
+    },
+    {
+      "text": "seats",
+      "bbox": [
+        384.2,
+        524.7,
+        417.3,
+        536.7
+      ]
+    },
+    {
+      "text": "admitted in 2nd year",
+      "bbox": [
+        288.4,
+        536.8,
+        404.2,
+        548.9
+      ]
+    },
+    {
+      "text": "Case 1",
+      "bbox": [
+        77.7,
+        549.5,
+        115.2,
+        561.6
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        151.9,
+        549.5,
+        174.5,
+        561.6
+      ]
+    },
+    {
+      "text": "00",
+      "bbox": [
+        231.2,
+        549.5,
+        247.4,
+        561.6
+      ]
+    },
+    {
+      "text": "00",
+      "bbox": [
+        344.8,
+        549.5,
+        361.1,
+        561.6
+      ]
+    },
+    {
+      "text": "120 (120+00)",
+      "bbox": [
+        443.7,
+        549.5,
+        518.9,
+        561.6
+      ]
+    },
+    {
+      "text": "Case 2",
+      "bbox": [
+        77.7,
+        565.7,
+        115.2,
+        577.8
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        151.9,
+        565.7,
+        174.5,
+        577.8
+      ]
+    },
+    {
+      "text": "00",
+      "bbox": [
+        231.2,
+        565.7,
+        247.4,
+        577.8
+      ]
+    },
+    {
+      "text": "12",
+      "bbox": [
+        344.8,
+        565.7,
+        361.1,
+        577.8
+      ]
+    },
+    {
+      "text": "132 (120+12)",
+      "bbox": [
+        443.7,
+        565.7,
+        518.9,
+        577.8
+      ]
+    },
+    {
+      "text": "Case 3",
+      "bbox": [
+        77.7,
+        579.7,
+        115.2,
+        591.7
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        151.9,
+        579.7,
+        174.5,
+        591.7
+      ]
+    },
+    {
+      "text": "00",
+      "bbox": [
+        231.2,
+        579.7,
+        247.4,
+        591.7
+      ]
+    },
+    {
+      "text": "06",
+      "bbox": [
+        344.8,
+        579.7,
+        361.1,
+        591.7
+      ]
+    },
+    {
+      "text": "126 (120+06)",
+      "bbox": [
+        443.7,
+        579.7,
+        518.9,
+        591.7
+      ]
+    },
+    {
+      "text": "Case 4",
+      "bbox": [
+        77.7,
+        593.2,
+        115.2,
+        605.3
+      ]
+    },
+    {
+      "text": "60",
+      "bbox": [
+        155.2,
+        593.2,
+        171.4,
+        605.3
+      ]
+    },
+    {
+      "text": "60",
+      "bbox": [
+        231.2,
+        593.2,
+        247.4,
+        605.3
+      ]
+    },
+    {
+      "text": "00",
+      "bbox": [
+        344.8,
+        593.2,
+        361.1,
+        605.3
+      ]
+    },
+    {
+      "text": "120 (120+00)",
+      "bbox": [
+        443.7,
+        593.2,
+        518.9,
+        605.3
+      ]
+    },
+    {
+      "text": "Case 5",
+      "bbox": [
+        77.7,
+        606.2,
+        115.2,
+        618.2
+      ]
+    },
+    {
+      "text": "75",
+      "bbox": [
+        155.2,
+        606.2,
+        171.4,
+        618.2
+      ]
+    },
+    {
+      "text": "45",
+      "bbox": [
+        231.2,
+        606.2,
+        247.4,
+        618.2
+      ]
+    },
+    {
+      "text": "06",
+      "bbox": [
+        344.8,
+        606.2,
+        361.1,
+        618.2
+      ]
+    },
+    {
+      "text": "126 (120+06)",
+      "bbox": [
+        443.7,
+        606.2,
+        518.9,
+        618.2
+      ]
+    },
+    {
+      "text": "Case 6",
+      "bbox": [
+        77.7,
+        624.2,
+        115.2,
+        636.2
+      ]
+    },
+    {
+      "text": "82",
+      "bbox": [
+        155.2,
+        624.2,
+        171.4,
+        636.2
+      ]
+    },
+    {
+      "text": "38",
+      "bbox": [
+        231.2,
+        624.2,
+        247.4,
+        636.2
+      ]
+    },
+    {
+      "text": "12",
+      "bbox": [
+        344.8,
+        624.2,
+        361.1,
+        636.2
+      ]
+    },
+    {
+      "text": "132 (120+12)",
+      "bbox": [
+        443.7,
+        624.2,
+        518.9,
+        636.2
+      ]
+    },
+    {
+      "text": "Case 7",
+      "bbox": [
+        77.7,
+        638.6,
+        115.2,
+        650.6
+      ]
+    },
+    {
+      "text": "88",
+      "bbox": [
+        155.2,
+        638.6,
+        171.4,
+        650.6
+      ]
+    },
+    {
+      "text": "32",
+      "bbox": [
+        231.2,
+        638.6,
+        247.4,
+        650.6
+      ]
+    },
+    {
+      "text": "44*",
+      "bbox": [
+        341.6,
+        638.6,
+        364.2,
+        650.6
+      ]
+    },
+    {
+      "text": "132 (120+12)",
+      "bbox": [
+        443.7,
+        638.6,
+        518.9,
+        650.6
+      ]
+    },
+    {
+      "text": "Case 8",
+      "bbox": [
+        77.7,
+        656.6,
+        115.2,
+        668.6
+      ]
+    },
+    {
+      "text": "60",
+      "bbox": [
+        155.2,
+        656.6,
+        171.4,
+        668.6
+      ]
+    },
+    {
+      "text": "60",
+      "bbox": [
+        231.2,
+        656.6,
+        247.4,
+        668.6
+      ]
+    },
+    {
+      "text": "42*",
+      "bbox": [
+        341.6,
+        656.6,
+        364.2,
+        668.6
+      ]
+    },
+    {
+      "text": "132 (120+12)",
+      "bbox": [
+        443.7,
+        656.6,
+        518.9,
+        668.6
+      ]
+    },
+    {
+      "text": "*Note:",
+      "bbox": [
+        72.0,
+        670.5,
+        116.0,
+        682.6
+      ]
+    },
+    {
+      "text": "If the number of students admitted in 2nd year via lateral entry including left over seats",
+      "bbox": [
+        108.0,
+        682.7,
+        543.5,
+        694.8
+      ]
+    },
+    {
+      "text": "(L) is more than 10% of the sanctioned intake in the respective program, then the",
+      "bbox": [
+        108.0,
+        694.8,
+        543.1,
+        706.9
+      ]
+    },
+    {
+      "text": "30",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [
+    {
+      "page": 30,
+      "bbox": [
+        72.2,
+        433.7,
+        539.9,
+        670.2
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "",
+          "Let assume that sanctioned intake of the program (SA)=120",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Example case",
+          "Example",
+          "No. of students admitted in 1st year",
+          "Leftover seats/Unfilled seats in 1st year",
+          "",
+          "No. of actually",
+          "",
+          "No. of students in the program to be considered for SFR calculation (ST)= (SA + L) limited to 110 % of SA",
+          "No. of students in",
+          ""
+        ],
+        [
+          "",
+          "case",
+          "",
+          "",
+          "",
+          "students admitted in",
+          "",
+          "",
+          "the program to be",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "2nd year, L= a+ b;",
+          "",
+          "",
+          "considered for SFR",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "a=Lateral entry",
+          "",
+          "",
+          "calculation (ST)=",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "admission (maximum",
+          "",
+          "",
+          "(SA + L) limited to",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "10% of SA)",
+          "",
+          "",
+          "110 % of SA",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "b=Leftover seats",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "admitted in 2nd year",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Case 1",
+          "",
+          "120",
+          "00",
+          "00",
+          "",
+          "",
+          "120 (120+00)",
+          "",
+          ""
+        ],
+        [
+          "Case 2",
+          "",
+          "120",
+          "00",
+          "12",
+          "",
+          "",
+          "132 (120+12)",
+          "",
+          ""
+        ],
+        [
+          "Case 3",
+          "",
+          "120",
+          "00",
+          "06",
+          "",
+          "",
+          "126 (120+06)",
+          "",
+          ""
+        ],
+        [
+          "Case 4",
+          "",
+          "60",
+          "60",
+          "00",
+          "",
+          "",
+          "120 (120+00)",
+          "",
+          ""
+        ],
+        [
+          "Case 5",
+          "",
+          "75",
+          "45",
+          "06",
+          "",
+          "",
+          "126 (120+06)",
+          "",
+          ""
+        ],
+        [
+          "Case 6",
+          "",
+          "82",
+          "38",
+          "12",
+          "",
+          "",
+          "132 (120+12)",
+          "",
+          ""
+        ],
+        [
+          "Case 7",
+          "",
+          "88",
+          "32",
+          "44*",
+          "",
+          "",
+          "132 (120+12)",
+          "",
+          ""
+        ],
+        [
+          "Case 8",
+          "",
+          "60",
+          "60",
+          "42*",
+          "",
+          "",
+          "132 (120+12)",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    }
+  ],
+  "has_math_signal": true
+}

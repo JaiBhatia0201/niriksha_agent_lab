@@ -1,0 +1,424 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "5",
+      "parent_code": "PART_B",
+      "title": "Faculty Information",
+      "scope": "DEPARTMENT",
+      "marks": 100.0,
+      "source_pages": [
+        29
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide cumulative faculty details for the Department and allied Departments for CAY and previous two academic years to support faculty-student ratio and faculty quality assessment under Criterion 5.",
+        "expected_evidence_artifacts": [
+          "Table No. 5A faculty details sheet for all three academic years (CAY, CAYm1, CAYm2)",
+          "Faculty appointment orders / joining and leaving records",
+          "AICTE qualification and experience certificates / degree certificates",
+          "Selection process records for contractual faculty",
+          "Teaching / practical load records for Department faculty"
+        ],
+        "mandatory_dimensions": [
+          "Name, PAN No., APAAR faculty ID, highest degree, university, area of specialization",
+          "Date of joining in this institution, experience in years in current institute, designation at time joining",
+          "Present designation and date designated as Professor/Associate Professor if any",
+          "Nature of association (Regular/Contract/Ad hoc), full-time/part-time/hourly status if contractual",
+          "Currently associated (Y/N) and date of leaving if not currently associated"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAY, CAYm1, CAYm2 (three academic years starting from current academic year)",
+        "scope_and_exclusion_rules": [
+          "Faculty for MCA, BCA and other non-engineering programs in Department/allied Departments should not be included in Table No. 5A",
+          "Faculty members in the Department who do not have teaching or practical loads will not be counted",
+          "Visiting faculty/adjunct faculty working on hourly basis will not be counted",
+          "Part-time or hourly based faculty are excepted from consideration; regular and contractual (except part-time/hourly) are considered",
+          "Director/Principal/Dean/other academic/administrative posts with teaching/practical load in the Department will be counted"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "5A",
+          "caption": "Table No. 5A: Faculty details",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            29
+          ],
+          "bbox": [
+            24.0,
+            80.7,
+            768.0,
+            357.8
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Faculty",
+              "PAN No.",
+              "APAAR faculty ID* (if any)",
+              "Highest degree",
+              "University",
+              "Area of Specialization",
+              "Date of Joining in this Institution",
+              "Experience in years in current institute",
+              "Designation at Time Joining in this Institution",
+              "Present Designation",
+              "The date on which Designated as Professor/ Associate Professor if any",
+              "Nature of Association (Regular/ Contract/ Ad hoc)",
+              "If contractual mention Full time or (Part time or hourly based)",
+              "Currently Associated (Y/N)",
+              "Date of Leaving if any (In case Currently Associated is \" No\" )"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Faculty",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "PAN No.",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "APAAR faculty ID* (if any)",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Highest degree",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "University",
+              "data_type": "str"
+            },
+            {
+              "index": 6,
+              "label": "Area of Specialization",
+              "data_type": "str"
+            },
+            {
+              "index": 7,
+              "label": "Date of Joining in this Institution",
+              "data_type": "str"
+            },
+            {
+              "index": 8,
+              "label": "Experience in years in current institute",
+              "data_type": "float"
+            },
+            {
+              "index": 9,
+              "label": "Designation at Time Joining in this Institution",
+              "data_type": "str"
+            },
+            {
+              "index": 10,
+              "label": "Present Designation",
+              "data_type": "str"
+            },
+            {
+              "index": 11,
+              "label": "The date on which Designated as Professor/ Associate Professor if any",
+              "data_type": "str"
+            },
+            {
+              "index": 12,
+              "label": "Nature of Association (Regular/ Contract/ Ad hoc)",
+              "data_type": "str"
+            },
+            {
+              "index": 13,
+              "label": "If contractual mention Full time or (Part time or hourly based)",
+              "data_type": "str"
+            },
+            {
+              "index": 14,
+              "label": "Currently Associated (Y/N)",
+              "data_type": "str"
+            },
+            {
+              "index": 15,
+              "label": "Date of Leaving if any (In case Currently Associated is \" No\" )",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "each faculty member across CAY, CAYm1, CAYm2"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [
+      {
+        "rule_code": "PQ_5_REGULAR_AICTE",
+        "title": "Regular faculty shall meet AICTE qualifications and experience requirements",
+        "category": "FACULTY",
+        "mandatory": true,
+        "linked_variables": [],
+        "pass_expression": "is_regular and meets_aicte_qualifications and meets_aicte_experience",
+        "gap_expression": null,
+        "applicability_condition": "Nature of Association is Regular",
+        "provenance": {
+          "pdf_filename": "2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (3)_0450.pdf",
+          "page_number": 29,
+          "verbatim_quote": "All regular faculty members shall meet the AICTE qualifications and experience requirements."
+        },
+        "verification_status": "VERIFIED"
+      },
+      {
+        "rule_code": "PQ_5_CONTRACTUAL_2SEMESTERS",
+        "title": "Contractual faculty considered only if taught 2 consecutive semesters full-time in corresponding academic year",
+        "category": "FACULTY",
+        "mandatory": true,
+        "linked_variables": [],
+        "pass_expression": "is_contractual and full_time and consecutive_semesters >= 2",
+        "gap_expression": null,
+        "applicability_condition": "Nature of Association is Contract/Ad hoc",
+        "provenance": {
+          "pdf_filename": "2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (3)_0450.pdf",
+          "page_number": 29,
+          "verbatim_quote": "who have taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered"
+        },
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "trace": {
+      "section_code": "5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 29
+              },
+              "result_summary": "Detected 1 table candidate(s) on page 29:\n[{\"detector\": \"caption_region\", \"bbox\": [24.0, 80.7, 768.0, 357.8], \"caption\": \"Table No. 5A: Faculty details\", \"is_example\": false, \"rows_preview\": []}]",
+              "duration_ms": 1.7,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 29,
+                "bbox": [
+                  24.0,
+                  80.7,
+                  768.0,
+                  357.8
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 29 (bbox=[24.0, 80.7, 768.0, 357.8], 211923 bytes). Inspect visually.",
+              "duration_ms": 273.14,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "verify_verbatim_quote",
+              "arguments": {
+                "page_number": 29,
+                "quote": "All regular faculty members shall meet the AICTE qualifications and experience requirements."
+              },
+              "result_summary": "VERIFIED on page 29",
+              "duration_ms": 2.51,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "verify_verbatim_quote",
+              "arguments": {
+                "page_number": 29,
+                "quote": "who have taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered"
+              },
+              "result_summary": "VERIFIED on page 29",
+              "duration_ms": 4.6,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 100.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide cumulative faculty details for the Department and allied Departments for CAY and previous two academic years to support faculty-student ratio and faculty quality assessment under Criterion 5.",
+                    "expected_evidence_artifacts": [
+                      "Table No. 5A faculty details sheet for all three academic years (CAY, CAYm1, CAYm2)",
+                      "Faculty appointment orders / joining and leaving records",
+                      "AICTE qualification and experience certificates / degree certificates",
+                      "Selection process records for contractual faculty",
+                      "Teaching / practical load records for Department faculty"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name, PAN No., APAAR faculty ID, highest degree, university, area of specialization",
+                      "Date of joining in this institution, experience in years in current institute, designation at time joining",
+                      "Present designation and date designated as Professor/Associate Professor if any",
+                      "Nature of association (Regular/Contract/Ad hoc), full-time/part-time/hourly status if contractual",
+                      "Currently associated (Y/N) and date of leaving if not currently associated"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAY, CAYm1, CAYm2 (three academic years starting from current academic year)",
+                    "scope_and_exclusion_rules": [
+                      "Faculty for MCA, BCA and other non-engineering programs in Department/allied Departments should not be included in Table No. 5A",
+                      "Faculty members in the Department who do not have teaching or practical loads will not be counted",
+                      "Visiting faculty/adjunct faculty working on hourly basis will not be counted",
+                      "Part-time or hourly based faculty are excepted from consideration; regular and contractual (except part-time/hourly) are considered",
+                      "Director/Principal/Dean/other academic/administrative posts with teaching/practical load in the Department will be counted"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "5A",
+                      "caption": "Table No. 5A: Faculty details",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        29
+                      ],
+                      "bbox": [
+                        24.0,
+                        80.7,
+                        768.0,
+                        357.8
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Faculty",
+                          "PAN No.",
+                          "APAAR faculty ID* (if any)",
+                          "Highest degree",
+                          "University",
+                          "Area of Specialization",
+                          "Date of Joining in this Institution",
+                          "Experience in years in current institute",
+                          "Designation at Time Joining in this Institution",
+                          "Present Designation",
+                          "The date on which Designated as Professor/ Associate Professor if any",
+                          "Nature of Association (Regular/ Contract/ Ad hoc)",
+                          "If contractual mention Full time or (Part time or hourly based)",
+                          "Currently Associated (Y/N)",
+                          "Date of Leaving if any (In case Currently Associated is \" No\" )"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "float",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "each faculty member across CAY, CAYm1, CAYm2"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": [
+                  {
+                    "rule_code": "PQ_5_REGULAR_AICTE",
+                    "title": "Regular faculty shall meet AICTE qualifications and experience requirements",
+                    "category": "FACULTY",
+                    "mandatory": true,
+                    "linked_variables": [],
+                    "pass_expression": "is_regular and meets_aicte_qualifications and meets_aicte_experience",
+                    "gap_expression": null,
+                    "applicability_condition": "Nature of Association is Regular",
+                    "page_number": 29,
+                    "verbatim_quote": "All regular faculty members shall meet the AICTE qualifications and experience requirements."
+                  },
+                  {
+                    "rule_code": "PQ_5_CONTRACTUAL_2SEMESTERS",
+                    "title": "Contractual faculty considered only if taught 2 consecutive semesters full-time in corresponding academic year",
+                    "category": "FACULTY",
+                    "mandatory": true,
+                    "linked_variables": [],
+                    "pass_expression": "is_contractual and full_time and consecutive_semesters >= 2",
+                    "gap_expression": null,
+                    "applicability_condition": "Nature of Association is Contract/Ad hoc",
+                    "page_number": 29,
+                    "verbatim_quote": "who have taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered"
+                  }
+                ]
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 48793.7,
+          "prompt_tokens": 22634,
+          "completion_tokens": 1917
+        }
+      ],
+      "llm_calls_made": 6,
+      "total_prompt_tokens": 22634,
+      "total_completion_tokens": 1917,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

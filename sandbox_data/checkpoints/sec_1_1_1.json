@@ -1,0 +1,118 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.1.1",
+      "parent_code": "1.1",
+      "title": "State the Vision and Mission of the Institute and the Department",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        9
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "State the Vision and Mission of the Institute and the Department, distinguishing vision as aspirations and mission as the broad approach to achieve those aspirations.",
+        "expected_evidence_artifacts": [
+          "Institute Vision and Mission statement document / institutional profile",
+          "Department Vision and Mission statement document",
+          "Approved vision and mission statements as printed in institute/department handbook or website"
+        ],
+        "mandatory_dimensions": [
+          "Institute Vision statement",
+          "Institute Mission statement",
+          "Department Vision statement",
+          "Department Mission statement"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Vision must indicate aspirations; Mission must state the broad approach to achieve aspirations",
+          "Must cover both Institute and Department levels"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.1.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "State the Vision and Mission of the Institute and the Department, distinguishing vision as aspirations and mission as the broad approach to achieve those aspirations.",
+                    "expected_evidence_artifacts": [
+                      "Institute Vision and Mission statement document / institutional profile",
+                      "Department Vision and Mission statement document",
+                      "Approved vision and mission statements as printed in institute/department handbook or website"
+                    ],
+                    "mandatory_dimensions": [
+                      "Institute Vision statement",
+                      "Institute Mission statement",
+                      "Department Vision statement",
+                      "Department Mission statement"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Vision must indicate aspirations; Mission must state the broad approach to achieve aspirations",
+                      "Must cover both Institute and Department levels"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.04,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 6126.72,
+          "prompt_tokens": 2718,
+          "completion_tokens": 314
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2718,
+      "total_completion_tokens": 314,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.1.2",
+      "parent_code": "1.1",
+      "title": "State PEOs of the Program",
+      "scope": "PROGRAM",
+      "marks": 5.0,
+      "source_pages": [
+        9
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "State the Program Educational Objectives (PEOs) of the program seeking accreditation, 3 to 5 in number, as broad program-level outcomes.",
+        "expected_evidence_artifacts": [
+          "Program PEO statement document / program handbook listing PEOs",
+          "Accreditation application PEO declaration for the program"
+        ],
+        "mandatory_dimensions": [
+          "PEO 1",
+          "PEO 2",
+          "PEO 3",
+          "PEO 4 (if applicable)",
+          "PEO 5 (if applicable)"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "State only 3 to 5 PEOs",
+          "PEOs are program-level, not course outcomes or POs"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.1.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "State the Program Educational Objectives (PEOs) of the program seeking accreditation, 3 to 5 in number, as broad program-level outcomes.",
+                    "expected_evidence_artifacts": [
+                      "Program PEO statement document / program handbook listing PEOs",
+                      "Accreditation application PEO declaration for the program"
+                    ],
+                    "mandatory_dimensions": [
+                      "PEO 1",
+                      "PEO 2",
+                      "PEO 3",
+                      "PEO 4 (if applicable)",
+                      "PEO 5 (if applicable)"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "State only 3 to 5 PEOs",
+                      "PEOs are program-level, not course outcomes or POs"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 6169.73,
+          "prompt_tokens": 2706,
+          "completion_tokens": 320
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2706,
+      "total_completion_tokens": 320,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

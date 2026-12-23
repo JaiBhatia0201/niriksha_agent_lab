@@ -102,10 +102,20 @@ class CompiledFormulaSpec(BaseModel):
 
 class WorkedExampleTest(BaseModel):
     label: str
+    formula_target: str | None = None
     inputs: dict[str, float | int | bool]
     expected_output: float | bool
     computed_output: float | bool | None = None
     passed: bool | None = None
+
+
+class ReferenceExample(BaseModel):
+    """Illustrative sample table/row/calculation from the template (FORMAT REFERENCE ONLY — never copy numbers)."""
+
+    label: str
+    kind: Literal["table_sample", "narrative_sample", "calculation_sample"] = "table_sample"
+    sample_text: str
+    source_pages: list[int] = Field(default_factory=list)
 
 
 class VariableImportSpec(BaseModel):
@@ -131,6 +141,7 @@ class SectionRequirementContract(BaseModel):
     printed_caption_note: str | None = None
     semantic_evidence: SemanticEvidenceSpec = Field(default_factory=SemanticEvidenceSpec)
     tables: list[TableOrFormBlueprint] = Field(default_factory=list)
+    reference_examples: list[ReferenceExample] = Field(default_factory=list)
     math: VariableAndMathContract = Field(default_factory=VariableAndMathContract)
     verification_status: VerificationStatus = "VERIFIED"
     attempts_used: int = 1

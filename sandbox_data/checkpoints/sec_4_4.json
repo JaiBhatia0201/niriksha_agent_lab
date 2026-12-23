@@ -1,0 +1,374 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4.4",
+      "parent_code": "4",
+      "title": "Academic Performance of the Second Year Students of the Program",
+      "scope": "PROGRAM",
+      "marks": 10.0,
+      "source_pages": [
+        25
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Measure academic performance of second-year students of the program as Average Academic Performance Index (API) over three preceding academic years, using mean grade point average (or percentage/10) of successful students weighted by success rate.",
+        "expected_evidence_artifacts": [
+          "2nd year grade point average / percentage marks records for all successful students per CAYm1, CAYm2, CAYm3",
+          "List/count of successful students (proceeded to 3rd year) per year",
+          "List/count of students appeared in 2nd year examination per year",
+          "University examination result sheets / grade cards for 2nd year"
+        ],
+        "mandatory_dimensions": [
+          "X: Mean of 2nd year grade point average of all successful students on a 10-point scale OR Mean of percentage of marks of all successful students in 2nd year /10",
+          "Y: Total no. of successful students",
+          "Z: Total no. of students appeared in the examination",
+          "API = X * (Y/Z) for each of CAYm1, CAYm2, CAYm3 (AP1, AP2, AP3)",
+          "Average API = (AP1 + AP2 + AP3)/3"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Successful students are those who have proceeded to the 3rd year only",
+          "Use either GPA scale or percentage/10, not both, for X",
+          "Only 2nd year students of the program"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4.4.1",
+          "caption": "Table No.4.4.1: Academic Performance of the Second Year Students of the Program.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            25
+          ],
+          "bbox": [
+            72.4,
+            332.8,
+            553.5,
+            507.3
+          ],
+          "header_rows": [
+            [
+              "Academic Performance",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Academic Performance",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "CAYm2",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "CAYm3",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "X= (Mean of 2nd year grade point average of all successful students on a 10-point scale) or (Mean of the percentage of marks of all successful students in 2nd year/10)",
+            "Y= Total no. of successful students",
+            "Z =Total no. of students appeared in the examination",
+            "API = X* (Y/Z)"
+          ],
+          "footer_rows": [
+            "Average API = (AP1 + AP2 + AP3)/3"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "X",
+          "Y",
+          "Z",
+          "API",
+          "AP1",
+          "AP2",
+          "AP3",
+          "Average API"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "API",
+            "expression": "X * (Y / Z)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "Average API",
+            "expression": "(AP1 + AP2 + AP3) / 3",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "API test",
+            "formula_target": "API",
+            "inputs": {
+              "X": 8.0,
+              "Y": 90,
+              "Z": 100
+            },
+            "expected_output": 7.2,
+            "computed_output": 7.2,
+            "passed": true
+          },
+          {
+            "label": "Average API test",
+            "formula_target": "Average API",
+            "inputs": {
+              "AP1": 7.2,
+              "AP2": 7.5,
+              "AP3": 7.8
+            },
+            "expected_output": 7.5,
+            "computed_output": 7.5,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 25
+              },
+              "result_summary": "Detected 3 table candidate(s) on page 25:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 70.4, 553.5, 169.0], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Y= Total no. of successful students\", \"\", \"\", \"\"], [\"Z = Total no. of students a",
+              "duration_ms": 2.75,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 25,
+                "bbox": [
+                  72.0,
+                  290.0,
+                  560.0,
+                  520.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 25 (bbox=[72.0, 290.0, 560.0, 520.0], 62577 bytes). Inspect visually.",
+              "duration_ms": 175.34,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "X * (Y / Z)",
+                "inputs": {
+                  "X": 8.0,
+                  "Y": 90,
+                  "Z": 100
+                },
+                "expected_output": 7.2
+              },
+              "result_summary": "PASS: computed=7.2, expected=7.2 for expr='X * (Y / Z)'",
+              "duration_ms": 0.26,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "(AP1 + AP2 + AP3) / 3",
+                "inputs": {
+                  "AP1": 7.2,
+                  "AP2": 7.5,
+                  "AP3": 7.8
+                },
+                "expected_output": 7.5
+              },
+              "result_summary": "PASS: computed=7.5, expected=7.5 for expr='(AP1 + AP2 + AP3) / 3'",
+              "duration_ms": 0.5,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Measure academic performance of second-year students of the program as Average Academic Performance Index (API) over three preceding academic years, using mean grade point average (or percentage/10) of successful students weighted by success rate.",
+                    "expected_evidence_artifacts": [
+                      "2nd year grade point average / percentage marks records for all successful students per CAYm1, CAYm2, CAYm3",
+                      "List/count of successful students (proceeded to 3rd year) per year",
+                      "List/count of students appeared in 2nd year examination per year",
+                      "University examination result sheets / grade cards for 2nd year"
+                    ],
+                    "mandatory_dimensions": [
+                      "X: Mean of 2nd year grade point average of all successful students on a 10-point scale OR Mean of percentage of marks of all successful students in 2nd year /10",
+                      "Y: Total no. of successful students",
+                      "Z: Total no. of students appeared in the examination",
+                      "API = X * (Y/Z) for each of CAYm1, CAYm2, CAYm3 (AP1, AP2, AP3)",
+                      "Average API = (AP1 + AP2 + AP3)/3"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Successful students are those who have proceeded to the 3rd year only",
+                      "Use either GPA scale or percentage/10, not both, for X",
+                      "Only 2nd year students of the program"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4.4.1",
+                      "caption": "Table No.4.4.1: Academic Performance of the Second Year Students of the Program.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        25
+                      ],
+                      "bbox": [
+                        72.4,
+                        332.8,
+                        553.5,
+                        507.3
+                      ],
+                      "header_rows": [
+                        [
+                          "Academic Performance",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "X= (Mean of 2nd year grade point average of all successful students on a 10-point scale) or (Mean of the percentage of marks of all successful students in 2nd year/10)",
+                        "Y= Total no. of successful students",
+                        "Z =Total no. of students appeared in the examination",
+                        "API = X* (Y/Z)"
+                      ],
+                      "footer_rows": [
+                        "Average API = (AP1 + AP2 + AP3)/3"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "X",
+                      "Y",
+                      "Z",
+                      "API",
+                      "AP1",
+                      "AP2",
+                      "AP3",
+                      "Average API"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "API",
+                        "expression": "X * (Y / Z)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Average API",
+                        "expression": "(AP1 + AP2 + AP3) / 3",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "API test",
+                        "formula_target": "API",
+                        "inputs": {
+                          "X": 8.0,
+                          "Y": 90,
+                          "Z": 100
+                        },
+                        "expected_output": 7.2
+                      },
+                      {
+                        "label": "Average API test",
+                        "formula_target": "Average API",
+                        "inputs": {
+                          "AP1": 7.2,
+                          "AP2": 7.5,
+                          "AP3": 7.8
+                        },
+                        "expected_output": 7.5
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 35425.84,
+          "prompt_tokens": 22306,
+          "completion_tokens": 1654
+        }
+      ],
+      "llm_calls_made": 6,
+      "total_prompt_tokens": 22306,
+      "total_completion_tokens": 1654,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

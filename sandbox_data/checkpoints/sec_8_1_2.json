@@ -1,0 +1,132 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "8.1.2",
+      "parent_code": "8.1",
+      "title": "Actions Taken Based on the Results of Evaluation of the POs/PSOs Attainment",
+      "scope": "PROGRAM",
+      "marks": 20.0,
+      "source_pages": [
+        48
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Identify areas of weakness in the program based on analysis of PO/PSO attainment evaluation levels, and document measures identified and implemented during two years to improve PO attainment levels.",
+        "expected_evidence_artifacts": [
+          "PO/PSO attainment evaluation reports and attainment level analysis for the program",
+          "Gap/weakness identification records mapped to specific POs/PSOs",
+          "Action-taken / corrective action plan records linked to identified weaknesses",
+          "Curriculum intervention records such as revised syllabus, course content or curriculum mapping changes",
+          "Pedagogical initiative records such as revised teaching-learning methods, assessments or remedial teaching",
+          "Support system improvement records such as laboratory, mentoring, counselling or learning-resource enhancements",
+          "Evidence of re-evaluation or follow-up showing improvement in PO attainment after interventions"
+        ],
+        "mandatory_dimensions": [
+          "Areas of weakness identified in the program based on PO/PSO attainment evaluation",
+          "Measures identified to improve PO attainment levels",
+          "Measures implemented during two years",
+          "Curriculum interventions",
+          "Pedagogical initiatives",
+          "Support system improvements",
+          "Linkage between attainment gaps, actions taken, and improvement in PO attainment"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "Two years (CAYm1 and CAYm2)",
+        "scope_and_exclusion_rules": [
+          "Only actions based on the results of evaluation of PO/PSO attainment are in scope; generic activities not linked to attainment gaps should be excluded",
+          "Actions must be identified and implemented, not merely planned or proposed"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "8.1.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Identify areas of weakness in the program based on analysis of PO/PSO attainment evaluation levels, and document measures identified and implemented during two years to improve PO attainment levels.",
+                    "expected_evidence_artifacts": [
+                      "PO/PSO attainment evaluation reports and attainment level analysis for the program",
+                      "Gap/weakness identification records mapped to specific POs/PSOs",
+                      "Action-taken / corrective action plan records linked to identified weaknesses",
+                      "Curriculum intervention records such as revised syllabus, course content or curriculum mapping changes",
+                      "Pedagogical initiative records such as revised teaching-learning methods, assessments or remedial teaching",
+                      "Support system improvement records such as laboratory, mentoring, counselling or learning-resource enhancements",
+                      "Evidence of re-evaluation or follow-up showing improvement in PO attainment after interventions"
+                    ],
+                    "mandatory_dimensions": [
+                      "Areas of weakness identified in the program based on PO/PSO attainment evaluation",
+                      "Measures identified to improve PO attainment levels",
+                      "Measures implemented during two years",
+                      "Curriculum interventions",
+                      "Pedagogical initiatives",
+                      "Support system improvements",
+                      "Linkage between attainment gaps, actions taken, and improvement in PO attainment"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "Two years (CAYm1 and CAYm2)",
+                    "scope_and_exclusion_rules": [
+                      "Only actions based on the results of evaluation of PO/PSO attainment are in scope; generic activities not linked to attainment gaps should be excluded",
+                      "Actions must be identified and implemented, not merely planned or proposed"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 18246.05,
+          "prompt_tokens": 2768,
+          "completion_tokens": 679
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2768,
+      "total_completion_tokens": 679,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

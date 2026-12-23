@@ -1,0 +1,506 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "5.3",
+      "parent_code": "5",
+      "title": "Faculty Cadre Proportion",
+      "scope": "DEPARTMENT",
+      "marks": 25.0,
+      "source_pages": [
+        34,
+        35
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Assess faculty cadre proportion 1:2:6 (Professors:Associate:Assistant) against required numbers derived from 20:1 student-faculty ratio, using average over CAY, CAYm1, CAYm2.",
+        "expected_evidence_artifacts": [
+          "Table No.5.3.1 faculty cadre proportion details sheet with Required/Available by cadre for CAY, CAYm1, CAYm2 and Average Numbers",
+          "Department + allied departments faculty lists by cadre (Professors, Associate Professors, Assistant Professors) with AICTE/UGC qualification and experience",
+          "Student count S from section 5.1 for department and allied departments to compute RF1/RF2/RF3"
+        ],
+        "mandatory_dimensions": [
+          "Professors required RF1 and available AF1",
+          "Associate Professors required RF2 and available AF2",
+          "Assistant Professors required RF3 and available AF3",
+          "Cadre proportion 1(RF1):2(RF2):6(RF3) based on 20:1 ratio",
+          "AICTE/UGC norms for cadre, qualification and experience",
+          "Average Numbers across CAY, CAYm1, CAYm2"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAY, CAYm1, CAYm2",
+        "scope_and_exclusion_rules": [
+          "Include all Professors, Associate Professors and Assistant Professors in department and allied departments for RF/AF calculation",
+          "Include all students S as defined in section 5.1 in department and allied departments to determine RF1, RF2, RF3",
+          "MCA, BCA and other non-engineering programs need sufficient faculty to support them and exclude faculty listed in Table No.5.3.1 (AF1, AF2, AF3)",
+          "If AF1 = AF2 = 0, then zero mark",
+          "Maximum marks limited to 25 if exceeded"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "5.3.1",
+          "caption": "Table No.5.3.1: Faculty cadre proportion details.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            35
+          ],
+          "bbox": [
+            72.2,
+            229.4,
+            539.9,
+            340.9
+          ],
+          "header_rows": [
+            [
+              "Year",
+              "Professors",
+              "Professors",
+              "Associate Professors",
+              "Associate Professors",
+              "Assistant Professors",
+              "Assistant Professors"
+            ],
+            [
+              "Year",
+              "Required Faculty(RF1)",
+              "Available Faculty(AF1)",
+              "Required Faculty(RF2)",
+              "Available Faculty(AF2)",
+              "Required Faculty(RF3)",
+              "Available Faculty(AF3)"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Year",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Professors - Required Faculty(RF1)",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "Professors - Available Faculty(AF1)",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "Associate Professors - Required Faculty(RF2)",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "Associate Professors - Available Faculty(AF2)",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "Assistant Professors - Required Faculty(RF3)",
+              "data_type": "float"
+            },
+            {
+              "index": 6,
+              "label": "Assistant Professors - Available Faculty(AF3)",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "CAY",
+            "CAYm1",
+            "CAYm2"
+          ],
+          "footer_rows": [
+            "Average Numbers"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [
+        {
+          "label": "Case 1",
+          "kind": "calculation_sample",
+          "sample_text": "AF1/RF1=1; AF2/RF2=1; AF3/RF3=1 => (1+0.6+0.4)*12.5=25",
+          "source_pages": [
+            35
+          ]
+        },
+        {
+          "label": "Case 2",
+          "kind": "calculation_sample",
+          "sample_text": "AF1/RF1=1; AF2/RF2=4/2; AF3/RF3=8/9 => (1+1.2+0.36)*12.5=32 (limited to 25)",
+          "source_pages": [
+            35
+          ]
+        }
+      ],
+      "math": {
+        "exports_variables": [
+          "RF1",
+          "RF2",
+          "RF3",
+          "AF1",
+          "AF2",
+          "AF3",
+          "cadre_marks"
+        ],
+        "imports_variables": [
+          {
+            "symbol": "S",
+            "provider_section_code": "5.1",
+            "hint": "S = no. of students as per section 5.1; required faculty = S/20"
+          }
+        ],
+        "formulas": [
+          {
+            "target_symbol": "RF1",
+            "expression": "(1/9) * (S/20)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "RF2",
+            "expression": "(2/9) * (S/20)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "RF3",
+            "expression": "(6/9) * (S/20)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "cadre_marks",
+            "expression": "0 if (AF1 == 0 and AF2 == 0) else min(25.0, ((AF1/RF1) + (AF2/RF2)*0.6 + (AF3/RF3)*0.4) * 12.5)",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "Case 1",
+            "formula_target": "cadre_marks",
+            "inputs": {
+              "AF1": 1,
+              "RF1": 1,
+              "AF2": 1,
+              "RF2": 1,
+              "AF3": 1,
+              "RF3": 1
+            },
+            "expected_output": 25.0,
+            "computed_output": 25.0,
+            "passed": true
+          },
+          {
+            "label": "Case 2",
+            "formula_target": "cadre_marks",
+            "inputs": {
+              "AF1": 1,
+              "RF1": 1,
+              "AF2": 4,
+              "RF2": 2,
+              "AF3": 8,
+              "RF3": 9
+            },
+            "expected_output": 25.0,
+            "computed_output": 25.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "5.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 34
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 34:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 229.4, 539.9, 340.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Year\", \"X\", \"Y\", \"RF\", \"FQI= 2.5 * [(10X +4Y)/RF]\"], [\"CAY\", \"\", \"\", \"\", \"\"], [",
+              "duration_ms": 3.25,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 34
+              },
+              "result_summary": "Rendered PNG crop of page 34 (bbox=full_page, 389712 bytes). Inspect visually.",
+              "duration_ms": 397.26,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 35
+              },
+              "result_summary": "Rendered PNG crop of page 35 (bbox=full_page, 445930 bytes). Inspect visually.",
+              "duration_ms": 676.42,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "0 if (AF1 == 0 and AF2 == 0) else min(25.0, ((AF1/RF1) + (AF2/RF2)*0.6 + (AF3/RF3)*0.4) * 12.5)",
+                "inputs": {
+                  "AF1": 1,
+                  "RF1": 1,
+                  "AF2": 1,
+                  "RF2": 1,
+                  "AF3": 1,
+                  "RF3": 1
+                },
+                "expected_output": 25.0
+              },
+              "result_summary": "PASS: computed=25.0, expected=25.0 for expr='0 if (AF1 == 0 and AF2 == 0) else min(25.0, ((AF1/RF1) + (AF2/RF2)*0.6 + (AF3/RF3)*0.4) * 12.5)'",
+              "duration_ms": 0.91,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "0 if (AF1 == 0 and AF2 == 0) else min(25.0, ((AF1/RF1) + (AF2/RF2)*0.6 + (AF3/RF3)*0.4) * 12.5)",
+                "inputs": {
+                  "AF1": 1,
+                  "RF1": 1,
+                  "AF2": 4,
+                  "RF2": 2,
+                  "AF3": 8,
+                  "RF3": 9
+                },
+                "expected_output": 25.0
+              },
+              "result_summary": "PASS: computed=25.0, expected=25.0 for expr='0 if (AF1 == 0 and AF2 == 0) else min(25.0, ((AF1/RF1) + (AF2/RF2)*0.6 + (AF3/RF3)*0.4) * 12.5)'",
+              "duration_ms": 0.51,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 25.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Assess faculty cadre proportion 1:2:6 (Professors:Associate:Assistant) against required numbers derived from 20:1 student-faculty ratio, using average over CAY, CAYm1, CAYm2.",
+                    "expected_evidence_artifacts": [
+                      "Table No.5.3.1 faculty cadre proportion details sheet with Required/Available by cadre for CAY, CAYm1, CAYm2 and Average Numbers",
+                      "Department + allied departments faculty lists by cadre (Professors, Associate Professors, Assistant Professors) with AICTE/UGC qualification and experience",
+                      "Student count S from section 5.1 for department and allied departments to compute RF1/RF2/RF3"
+                    ],
+                    "mandatory_dimensions": [
+                      "Professors required RF1 and available AF1",
+                      "Associate Professors required RF2 and available AF2",
+                      "Assistant Professors required RF3 and available AF3",
+                      "Cadre proportion 1(RF1):2(RF2):6(RF3) based on 20:1 ratio",
+                      "AICTE/UGC norms for cadre, qualification and experience",
+                      "Average Numbers across CAY, CAYm1, CAYm2"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "Include all Professors, Associate Professors and Assistant Professors in department and allied departments for RF/AF calculation",
+                      "Include all students S as defined in section 5.1 in department and allied departments to determine RF1, RF2, RF3",
+                      "MCA, BCA and other non-engineering programs need sufficient faculty to support them and exclude faculty listed in Table No.5.3.1 (AF1, AF2, AF3)",
+                      "If AF1 = AF2 = 0, then zero mark",
+                      "Maximum marks limited to 25 if exceeded"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "5.3.1",
+                      "caption": "Table No.5.3.1: Faculty cadre proportion details.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        35
+                      ],
+                      "bbox": [
+                        72.2,
+                        229.4,
+                        539.9,
+                        340.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Year",
+                          "Professors",
+                          "Professors",
+                          "Associate Professors",
+                          "Associate Professors",
+                          "Assistant Professors",
+                          "Assistant Professors"
+                        ],
+                        [
+                          "Year",
+                          "Required Faculty(RF1)",
+                          "Available Faculty(AF1)",
+                          "Required Faculty(RF2)",
+                          "Available Faculty(AF2)",
+                          "Required Faculty(RF3)",
+                          "Available Faculty(AF3)"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "CAY",
+                        "CAYm1",
+                        "CAYm2"
+                      ],
+                      "footer_rows": [
+                        "Average Numbers"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Case 1",
+                      "kind": "calculation_sample",
+                      "sample_text": "AF1/RF1=1; AF2/RF2=1; AF3/RF3=1 => (1+0.6+0.4)*12.5=25",
+                      "source_pages": [
+                        35
+                      ]
+                    },
+                    {
+                      "label": "Case 2",
+                      "kind": "calculation_sample",
+                      "sample_text": "AF1/RF1=1; AF2/RF2=4/2; AF3/RF3=8/9 => (1+1.2+0.36)*12.5=32 (limited to 25)",
+                      "source_pages": [
+                        35
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "RF1",
+                      "RF2",
+                      "RF3",
+                      "AF1",
+                      "AF2",
+                      "AF3",
+                      "cadre_marks"
+                    ],
+                    "imports_variables": [
+                      {
+                        "symbol": "S",
+                        "provider_section_code": "5.1",
+                        "hint": "S = no. of students as per section 5.1; required faculty = S/20"
+                      }
+                    ],
+                    "formulas": [
+                      {
+                        "target_symbol": "RF1",
+                        "expression": "(1/9) * (S/20)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "RF2",
+                        "expression": "(2/9) * (S/20)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "RF3",
+                        "expression": "(6/9) * (S/20)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "cadre_marks",
+                        "expression": "0 if (AF1 == 0 and AF2 == 0) else min(25.0, ((AF1/RF1) + (AF2/RF2)*0.6 + (AF3/RF3)*0.4) * 12.5)",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Case 1",
+                        "formula_target": "cadre_marks",
+                        "inputs": {
+                          "AF1": 1,
+                          "RF1": 1,
+                          "AF2": 1,
+                          "RF2": 1,
+                          "AF3": 1,
+                          "RF3": 1
+                        },
+                        "expected_output": 25.0
+                      },
+                      {
+                        "label": "Case 2",
+                        "formula_target": "cadre_marks",
+                        "inputs": {
+                          "AF1": 1,
+                          "RF1": 1,
+                          "AF2": 4,
+                          "RF2": 2,
+                          "AF3": 8,
+                          "RF3": 9
+                        },
+                        "expected_output": 25.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 52159.61,
+          "prompt_tokens": 33008,
+          "completion_tokens": 2603
+        }
+      ],
+      "llm_calls_made": 7,
+      "total_prompt_tokens": 33008,
+      "total_completion_tokens": 2603,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

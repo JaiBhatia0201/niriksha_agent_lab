@@ -1,0 +1,288 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "7.1",
+      "parent_code": "7",
+      "title": "Adequate and Well-Equipped Laboratories, and Technical Manpower",
+      "scope": "PROGRAM",
+      "marks": 40.0,
+      "source_pages": [
+        46
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "List laboratories for the program and at department level with batch size, major equipment, weekly utilization across courses, and technical support staff with qualifications.",
+        "expected_evidence_artifacts": [
+          "Laboratory inventory / lab list for program and department",
+          "Equipment list per laboratory",
+          "Weekly lab utilization / timetable showing courses using each lab",
+          "Technical staff appointment records with designation and qualifications"
+        ],
+        "mandatory_dimensions": [
+          "Name of laboratory",
+          "No. of students per setup (Batch Size)",
+          "Name of major equipment",
+          "Weekly utilization status - all courses for which lab is utilized",
+          "Technical manpower: name, designation, qualification"
+        ],
+        "entity_grain": "LAB",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Do not give duplicate data from sections 7.2 and 7.5"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "7.1.1",
+          "caption": "Table No.7.1.1: List of laboratories and technical manpower.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            46
+          ],
+          "bbox": [
+            64.0,
+            187.2,
+            530.5,
+            360.1
+          ],
+          "header_rows": [
+            [
+              "S. N.",
+              "Name of the Laboratory",
+              "No. of students per setup (Batch Size)",
+              "Name of the major equipment",
+              "Weekly utilization status (all the courses for which the lab is utilized)",
+              "Technical Manpower support",
+              "Technical Manpower support",
+              "Technical Manpower support"
+            ],
+            [
+              "S. N.",
+              "Name of the Laboratory",
+              "No. of students per setup (Batch Size)",
+              "Name of the major equipment",
+              "Weekly utilization status (all the courses for which the lab is utilized)",
+              "Name of the technical staff",
+              "Designation",
+              "Qualification"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S. N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Laboratory",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "No. of students per setup (Batch Size)",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "Name of the major equipment",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Weekly utilization status (all the courses for which the lab is utilized)",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Technical Manpower support - Name of the technical staff",
+              "data_type": "str"
+            },
+            {
+              "index": 6,
+              "label": "Technical Manpower support - Designation",
+              "data_type": "str"
+            },
+            {
+              "index": 7,
+              "label": "Technical Manpower support - Qualification",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "laboratory"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "7.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 46
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 46:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.0, 187.2, 530.5, 360.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S. N.\", \"Name of the Laborato ry\", \"No. of student s per setup (Batch Size)\", \"",
+              "duration_ms": 5.0,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 46,
+                "bbox": [
+                  24.0,
+                  168.1,
+                  588.0,
+                  447.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 46 (bbox=[24.0, 168.1, 588.0, 447.0], 255031 bytes). Inspect visually.",
+              "duration_ms": 269.67,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 40.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "List laboratories for the program and at department level with batch size, major equipment, weekly utilization across courses, and technical support staff with qualifications.",
+                    "expected_evidence_artifacts": [
+                      "Laboratory inventory / lab list for program and department",
+                      "Equipment list per laboratory",
+                      "Weekly lab utilization / timetable showing courses using each lab",
+                      "Technical staff appointment records with designation and qualifications"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of laboratory",
+                      "No. of students per setup (Batch Size)",
+                      "Name of major equipment",
+                      "Weekly utilization status - all courses for which lab is utilized",
+                      "Technical manpower: name, designation, qualification"
+                    ],
+                    "entity_grain": "LAB",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Do not give duplicate data from sections 7.2 and 7.5"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "7.1.1",
+                      "caption": "Table No.7.1.1: List of laboratories and technical manpower.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        46
+                      ],
+                      "bbox": [
+                        64.0,
+                        187.2,
+                        530.5,
+                        360.1
+                      ],
+                      "header_rows": [
+                        [
+                          "S. N.",
+                          "Name of the Laboratory",
+                          "No. of students per setup (Batch Size)",
+                          "Name of the major equipment",
+                          "Weekly utilization status (all the courses for which the lab is utilized)",
+                          "Technical Manpower support",
+                          "Technical Manpower support",
+                          "Technical Manpower support"
+                        ],
+                        [
+                          "S. N.",
+                          "Name of the Laboratory",
+                          "No. of students per setup (Batch Size)",
+                          "Name of the major equipment",
+                          "Weekly utilization status (all the courses for which the lab is utilized)",
+                          "Name of the technical staff",
+                          "Designation",
+                          "Qualification"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "laboratory"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 16663.84,
+          "prompt_tokens": 13184,
+          "completion_tokens": 982
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 13184,
+      "total_completion_tokens": 982,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

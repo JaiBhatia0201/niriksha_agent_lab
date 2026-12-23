@@ -1,0 +1,394 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "5.4",
+      "parent_code": "5",
+      "title": "Visiting/Adjunct Faculty/Professor of Practice",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        35,
+        36
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of participation and contributions in teaching, learning, or practical work by visiting, adjunct, emeritus faculty, professors of practice, etc., from industry, research organizations & reputed institutions as well as retired professors, during the assessment period.",
+        "expected_evidence_artifacts": [
+          "Table 5.4.1 list of visiting/adjunct faculty/professor of practice with name, designation & organization, course handled and hours handled for CAYm1, CAYm2 and CAYm3",
+          "Records/appointments of visiting/adjunct/emeritus/professor of practice from industry, research organizations, reputed institutions and retired professors",
+          "Teaching / practical load records showing hours of interaction per person per year"
+        ],
+        "mandatory_dimensions": [
+          "Provision of visiting or adjunct faculty/emeritus professor/professor of practice etc. (1 mark)",
+          "Minimum 50 hours per year of interaction with adjunct faculty from industry or research organization, retired professors, etc. (9 marks)",
+          "Name of the Person",
+          "Designation & Organization",
+          "Name of the Course handled",
+          "No. of hours handled in each of CAYm1, CAYm2 and CAYm3 and Total no. of hours per year"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Count only visiting, adjunct, emeritus faculty, professors of practice etc. from industry, research organizations & reputed institutions as well as retired professors",
+          "A minimum of 50 hours of interaction in a year will result in 3 marks for that year (3 marks * 3 years = 9 marks)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "5.4.1",
+          "caption": "Table No. 5.4.1: List of visiting/adjunct faculty/professor of practice and their teaching and practical loads.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            36
+          ],
+          "bbox": [
+            72.2,
+            131.2,
+            539.9,
+            449.3
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Person",
+              "Designation & Organization",
+              "Name of the Course",
+              "No. of hours handled"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Person",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Designation & Organization",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Name of the Course",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "No. of hours handled",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [
+            "Total no. of hours:"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+            "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "visiting_marks",
+          "interaction_marks_CAYm1",
+          "interaction_marks_CAYm2",
+          "interaction_marks_CAYm3"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "interaction_marks_CAYm1",
+            "expression": "3 if total_CAYm1 >= 50 else 0",
+            "brackets": [
+              {
+                "label": ">= 50 hours",
+                "condition": "total_CAYm1 >= 50",
+                "score": 3.0
+              }
+            ]
+          },
+          {
+            "target_symbol": "interaction_marks_CAYm2",
+            "expression": "3 if total_CAYm2 >= 50 else 0",
+            "brackets": [
+              {
+                "label": ">= 50 hours",
+                "condition": "total_CAYm2 >= 50",
+                "score": 3.0
+              }
+            ]
+          },
+          {
+            "target_symbol": "interaction_marks_CAYm3",
+            "expression": "3 if total_CAYm3 >= 50 else 0",
+            "brackets": [
+              {
+                "label": ">= 50 hours",
+                "condition": "total_CAYm3 >= 50",
+                "score": 3.0
+              }
+            ]
+          },
+          {
+            "target_symbol": "visiting_marks",
+            "expression": "(1 if provision else 0) + (3 if total_CAYm1 >= 50 else 0) + (3 if total_CAYm2 >= 50 else 0) + (3 if total_CAYm3 >= 50 else 0)",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [
+      {
+        "rule_code": "PQ_5.4_50HOURS",
+        "title": "Minimum 50 hours per year of interaction with adjunct faculty",
+        "category": "FACULTY",
+        "mandatory": true,
+        "linked_variables": [
+          "total_CAYm1",
+          "total_CAYm2",
+          "total_CAYm3"
+        ],
+        "pass_expression": "total_CAYm1 >= 50 and total_CAYm2 >= 50 and total_CAYm3 >= 50",
+        "gap_expression": null,
+        "applicability_condition": null,
+        "provenance": {
+          "pdf_filename": "2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (3)_0450.pdf",
+          "page_number": 35,
+          "verbatim_quote": "Minimum 50 hours per year of interaction with adjunct faculty from industry or research organization, retired professors, etc. (9)"
+        },
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "trace": {
+      "section_code": "5.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 35
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 35:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 83.1, 539.5, 240.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"\", \"Professors\", \"\", \"Associate Professors\", \"\", \"",
+              "duration_ms": 2.05,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 36
+              },
+              "result_summary": "Rendered PNG crop of page 36 (bbox=full_page, 281635 bytes). Inspect visually.",
+              "duration_ms": 537.15,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 36
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 36:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 131.2, 539.9, 449.3], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"\", \"Name of the\", \"\", \"\", \"Designation &\", \"\", \"\", \"Name of the\", \"\", \"",
+              "duration_ms": 1.74,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "verify_verbatim_quote",
+              "arguments": {
+                "page_number": 35,
+                "quote": "Minimum 50 hours per year of interaction with adjunct faculty from industry or research organization, retired professors, etc. (9)"
+              },
+              "result_summary": "VERIFIED on page 35",
+              "duration_ms": 4.5,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of participation and contributions in teaching, learning, or practical work by visiting, adjunct, emeritus faculty, professors of practice, etc., from industry, research organizations & reputed institutions as well as retired professors, during the assessment period.",
+                    "expected_evidence_artifacts": [
+                      "Table 5.4.1 list of visiting/adjunct faculty/professor of practice with name, designation & organization, course handled and hours handled for CAYm1, CAYm2 and CAYm3",
+                      "Records/appointments of visiting/adjunct/emeritus/professor of practice from industry, research organizations, reputed institutions and retired professors",
+                      "Teaching / practical load records showing hours of interaction per person per year"
+                    ],
+                    "mandatory_dimensions": [
+                      "Provision of visiting or adjunct faculty/emeritus professor/professor of practice etc. (1 mark)",
+                      "Minimum 50 hours per year of interaction with adjunct faculty from industry or research organization, retired professors, etc. (9 marks)",
+                      "Name of the Person",
+                      "Designation & Organization",
+                      "Name of the Course handled",
+                      "No. of hours handled in each of CAYm1, CAYm2 and CAYm3 and Total no. of hours per year"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Count only visiting, adjunct, emeritus faculty, professors of practice etc. from industry, research organizations & reputed institutions as well as retired professors",
+                      "A minimum of 50 hours of interaction in a year will result in 3 marks for that year (3 marks * 3 years = 9 marks)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "5.4.1",
+                      "caption": "Table No. 5.4.1: List of visiting/adjunct faculty/professor of practice and their teaching and practical loads.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        36
+                      ],
+                      "bbox": [
+                        72.2,
+                        131.2,
+                        539.9,
+                        449.3
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Person",
+                          "Designation & Organization",
+                          "Name of the Course",
+                          "No. of hours handled"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [
+                        "Total no. of hours:"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+                        "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "visiting_marks",
+                      "interaction_marks_CAYm1",
+                      "interaction_marks_CAYm2",
+                      "interaction_marks_CAYm3"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "interaction_marks_CAYm1",
+                        "expression": "3 if total_CAYm1 >= 50 else 0",
+                        "brackets": [
+                          {
+                            "label": ">= 50 hours",
+                            "condition": "total_CAYm1 >= 50",
+                            "score": 3.0
+                          }
+                        ]
+                      },
+                      {
+                        "target_symbol": "interaction_marks_CAYm2",
+                        "expression": "3 if total_CAYm2 >= 50 else 0",
+                        "brackets": [
+                          {
+                            "label": ">= 50 hours",
+                            "condition": "total_CAYm2 >= 50",
+                            "score": 3.0
+                          }
+                        ]
+                      },
+                      {
+                        "target_symbol": "interaction_marks_CAYm3",
+                        "expression": "3 if total_CAYm3 >= 50 else 0",
+                        "brackets": [
+                          {
+                            "label": ">= 50 hours",
+                            "condition": "total_CAYm3 >= 50",
+                            "score": 3.0
+                          }
+                        ]
+                      },
+                      {
+                        "target_symbol": "visiting_marks",
+                        "expression": "(1 if provision else 0) + (3 if total_CAYm1 >= 50 else 0) + (3 if total_CAYm2 >= 50 else 0) + (3 if total_CAYm3 >= 50 else 0)",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": [
+                  {
+                    "rule_code": "PQ_5.4_50HOURS",
+                    "title": "Minimum 50 hours per year of interaction with adjunct faculty",
+                    "category": "FACULTY",
+                    "mandatory": true,
+                    "linked_variables": [
+                      "total_CAYm1",
+                      "total_CAYm2",
+                      "total_CAYm3"
+                    ],
+                    "pass_expression": "total_CAYm1 >= 50 and total_CAYm2 >= 50 and total_CAYm3 >= 50",
+                    "gap_expression": null,
+                    "applicability_condition": null,
+                    "page_number": 35,
+                    "verbatim_quote": "Minimum 50 hours per year of interaction with adjunct faculty from industry or research organization, retired professors, etc. (9)"
+                  }
+                ]
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 48968.18,
+          "prompt_tokens": 23431,
+          "completion_tokens": 2689
+        }
+      ],
+      "llm_calls_made": 6,
+      "total_prompt_tokens": 23431,
+      "total_completion_tokens": 2689,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

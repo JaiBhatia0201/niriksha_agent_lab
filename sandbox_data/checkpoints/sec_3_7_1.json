@@ -1,0 +1,128 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "3.7.1",
+      "parent_code": "3.7",
+      "title": "Describe the Assessment Tools and Processes Used to Gather the Data for the",
+      "scope": "PROGRAM",
+      "marks": 5.0,
+      "source_pages": [
+        15
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Describe the assessment tools and processes used to gather data for evaluation of Course Outcome (CO) attainment, showing how student learning is measured.",
+        "expected_evidence_artifacts": [
+          "Course assessment plan / scheme of assessment mapping tools to COs",
+          "Semester-end examination question papers and answer schemes",
+          "Mid-semester test papers and records",
+          "Laboratory examination records / practical assessment sheets",
+          "Student portfolios / assignments / project records where used",
+          "Assessment rubrics / marking criteria for each tool"
+        ],
+        "mandatory_dimensions": [
+          "Semester-end examinations",
+          "Mid-semester tests",
+          "Laboratory examinations",
+          "Student portfolios and other tools (e.g. assignments, presentations, projects)",
+          "How each tool measures student learning and hence attainment of course outcomes",
+          "Processes used to gather data for CO evaluation"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Focus on assessment tools and processes for gathering data for CO evaluation, not on PO attainment or programme-level outcomes",
+          "Describe tools actually used, not generic textbook descriptions"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "3.7.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Describe the assessment tools and processes used to gather data for evaluation of Course Outcome (CO) attainment, showing how student learning is measured.",
+                    "expected_evidence_artifacts": [
+                      "Course assessment plan / scheme of assessment mapping tools to COs",
+                      "Semester-end examination question papers and answer schemes",
+                      "Mid-semester test papers and records",
+                      "Laboratory examination records / practical assessment sheets",
+                      "Student portfolios / assignments / project records where used",
+                      "Assessment rubrics / marking criteria for each tool"
+                    ],
+                    "mandatory_dimensions": [
+                      "Semester-end examinations",
+                      "Mid-semester tests",
+                      "Laboratory examinations",
+                      "Student portfolios and other tools (e.g. assignments, presentations, projects)",
+                      "How each tool measures student learning and hence attainment of course outcomes",
+                      "Processes used to gather data for CO evaluation"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Focus on assessment tools and processes for gathering data for CO evaluation, not on PO attainment or programme-level outcomes",
+                      "Describe tools actually used, not generic textbook descriptions"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 7947.59,
+          "prompt_tokens": 2746,
+          "completion_tokens": 475
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2746,
+      "total_completion_tokens": 475,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

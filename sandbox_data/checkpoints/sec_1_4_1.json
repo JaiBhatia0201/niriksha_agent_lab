@@ -1,0 +1,545 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.4.1",
+      "parent_code": "1.4",
+      "title": "Course Outcome (Semester Wise)",
+      "scope": "PROGRAM",
+      "marks": 15.0,
+      "source_pages": [
+        12
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide sample Course Outcomes (COs) for two core courses per semester from semesters 1-8, with measurable outcomes towards attaining POs and PSOs, maximum around 6 outcomes per course.",
+        "expected_evidence_artifacts": [
+          "Course outcome sheets for two core courses per semester 1-8 (16 course instances)",
+          "Course syllabus / curriculum documents showing CO statements mapped to POs and PSOs",
+          "Semester-wise course title and course code records"
+        ],
+        "mandatory_dimensions": [
+          "Semester No",
+          "Course Title",
+          "Course Code",
+          "Course Outcome No.",
+          "Course Outcome Statement",
+          "Measurable outcomes towards attaining POs and PSOs",
+          "Maximum around 6 outcomes per course"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "Semesters 1-8 (sample, two core courses per semester)",
+        "scope_and_exclusion_rules": [
+          "Only two core courses per semester from 1-8 semesters as a sample, not all courses",
+          "Maximum number of outcomes for a course is expected to be around 6",
+          "COs should reflect measurable outcomes towards attaining POs and PSOs"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "1.4.1.1",
+          "caption": "Table No. 1.4.1.1: Course outcomes.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            12
+          ],
+          "bbox": [
+            50.0,
+            180.0,
+            560.0,
+            380.0
+          ],
+          "header_rows": [
+            [
+              "Semester No:",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Course Title:",
+              "",
+              "Course Code:",
+              ""
+            ],
+            [
+              "Course Outcome No.",
+              "Course Outcome Statement",
+              "",
+              ""
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Semester No: - Course Title: - Course Outcome No.",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Course Outcome Statement",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Course Code:",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "col_3",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "Semester No (1-8) and Course Title/Course Code - two core courses per semester",
+            "repeat_table_instances_for": "Two core courses per semester for semesters 1-8"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "NEEDS_HUMAN_REVIEW",
+      "attempts_used": 3,
+      "unresolved_issues": [
+        {
+          "code": "GOAL_CHECK_FAILED",
+          "message": "Table 1.4.1.1 merged header structure is broken: 'Semester No:' spans the value area across columns 2-4, 'Course Outcome Statement' spans columns 2-4, and 'Course Title:' / 'Course Code:' are separate label/value pairs in row 2. Candidate header_rows and leaf_columns collapse these into a single merged label 'Semester No: - Course Title: - Course Outcome No.' and invent a spurious 'col_3', misrepresenting the parent->child merged layout.",
+          "severity": "error"
+        }
+      ]
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.4.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 12
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 12:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.9, 408.4, 568.3, 579.0], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Course Outcomes (COs) code & Statement\", \"Program Outcomes (POs)\", \"\", \"\", \"\", ",
+              "duration_ms": 3.88,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 12,
+                "bbox": [
+                  24.0,
+                  140.0,
+                  588.0,
+                  600.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 12 (bbox=[24.0, 140.0, 588.0, 600.0], 327285 bytes). Inspect visually.",
+              "duration_ms": 313.97,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide Course Outcomes (COs) for two core courses per semester from 1-8 semesters as a sample, with maximum around 6 outcomes per course, reflecting measurable outcomes towards attaining POs and PSOs.",
+                    "expected_evidence_artifacts": [
+                      "Course outcome sheet/table for two core courses per semester (semesters 1-8) showing Semester No, Course Title and Course Code",
+                      "Course Outcome No. and Course Outcome Statement rows for each sampled course"
+                    ],
+                    "mandatory_dimensions": [
+                      "Semester No",
+                      "Course Title",
+                      "Course Code",
+                      "Course Outcome No.",
+                      "Course Outcome Statement",
+                      "Measurable outcomes towards attaining POs and PSOs",
+                      "Maximum number of outcomes per course around 6"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "Semesters 1-8 (two core courses per semester as sample)",
+                    "scope_and_exclusion_rules": [
+                      "Only two core courses per semester from 1-8 semesters as a sample",
+                      "Maximum number of outcomes for a course is expected to be around 6"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.4.1.1",
+                      "caption": "Table No. 1.4.1.1: Course outcomes.",
+                      "archetype": "structured_form_fields",
+                      "page_span": [
+                        12
+                      ],
+                      "bbox": [
+                        91.1,
+                        172.9,
+                        444.6,
+                        215.6
+                      ],
+                      "header_rows": [
+                        [
+                          "Semester No:",
+                          "",
+                          ""
+                        ],
+                        [
+                          "Course Title:",
+                          "",
+                          "Course Code:"
+                        ],
+                        [
+                          "Course Outcome No.",
+                          "Course Outcome Statement",
+                          ""
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "Two core courses per semester, semesters 1-8",
+                        "repeat_table_instances_for": "Two core courses per semester (semesters 1-8)"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Table 1.4.1.1 merged header structure is broken: candidate collapses 'Semester No:', 'Course Title:' and 'Course Outcome No.' into a single leaf column (index 0) and places 'Course Code:' as a separate leaf column (index 2), whereas the original has Semester No spanning the full width, Course Title and Course Code side-by-side on the second row, and Course Outcome No. / Course Outcome Statement side-by-side on the third row with Course Outcome Statement spanning the remaining width.",
+              "header_rows do not faithfully represent the merged parent->child layout of Table 1.4.1.1, losing the full-width Semester No row and the spanning Course Outcome Statement column."
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 22006.48,
+          "prompt_tokens": 12783,
+          "completion_tokens": 1256
+        },
+        {
+          "round_index": 2,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 12
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 12:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.9, 408.4, 568.3, 579.0], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Course Outcomes (COs) code & Statement\", \"Program Outcomes (POs)\", \"\", \"\", \"\", ",
+              "duration_ms": 2.67,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 12,
+                "bbox": [
+                  24.0,
+                  151.7,
+                  588.0,
+                  304.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 12 (bbox=[24.0, 151.7, 588.0, 304.0], 66519 bytes). Inspect visually.",
+              "duration_ms": 120.24,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide Course Outcomes (COs) for two core courses per semester from 1-8 semesters as a sample, reflecting measurable outcomes towards attaining POs and PSOs.",
+                    "expected_evidence_artifacts": [
+                      "Course outcome sheet / Table 1.4.1.1 completed for two core courses per semester (semesters 1-8)",
+                      "Course syllabus / curriculum document listing course title, course code and semester for each sampled core course",
+                      "CO statements mapped to POs and PSOs (articulation evidence)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Semester No",
+                      "Course Title",
+                      "Course Code",
+                      "Course Outcome No.",
+                      "Course Outcome Statement",
+                      "Measurable outcomes towards attaining POs and PSOs",
+                      "Maximum number of outcomes per course around 6"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Only two core courses per semester from 1-8 semesters as a sample",
+                      "Maximum number of outcomes for a course is expected to be around 6",
+                      "COs should reflect measurable outcomes towards attaining POs and PSOs"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.4.1.1",
+                      "caption": "Table No. 1.4.1.1: Course outcomes.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        12
+                      ],
+                      "bbox": [
+                        91.1,
+                        172.9,
+                        444.6,
+                        215.6
+                      ],
+                      "header_rows": [
+                        [
+                          "Semester No:"
+                        ],
+                        [
+                          "Course Title:",
+                          "Course Code:"
+                        ],
+                        [
+                          "Course Outcome No.",
+                          "Course Outcome Statement"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "two core courses per semester from 1-8 semesters"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 2,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Table 1.4.1.1 header structure is broken: the original has a full-width 'Semester No:' meta row, a three-cell 'Course Title:' / 'Course Code:' meta row, and then two leaf columns 'Course Outcome No.' and 'Course Outcome Statement'. The candidate collapses this into two-column header_rows and leaf_columns labelled 'Semester No: - Course Title: - Course Outcome No.' and 'Semester No: - Course Code: - Course Outcome Statement', incorrectly merging meta fields into the data leaf columns and losing the spanning/three-cell structure."
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 25318.27,
+          "prompt_tokens": 12990,
+          "completion_tokens": 1540
+        },
+        {
+          "round_index": 3,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 12
+              },
+              "result_summary": "Page 12 (612x792pt) | Captions: Table No. 1.4.1.1: Course outcomes.; Table No.1.4.2: Course articulation matrix. | Math signal: True\n \n \n12 \n \nNATIONAL BOARD OF ACCREDITATION \n1.4. \nCourse Outcomes and Course Articulation Matrix (30) \n \n1.4",
+              "duration_ms": 3.55,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 12,
+                "bbox": [
+                  40.0,
+                  80.0,
+                  570.0,
+                  320.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 12 (bbox=[40.0, 80.0, 570.0, 320.0], 61902 bytes). Inspect visually.",
+              "duration_ms": 70.2,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide sample Course Outcomes (COs) for two core courses per semester from semesters 1-8, with measurable outcomes towards attaining POs and PSOs, maximum around 6 outcomes per course.",
+                    "expected_evidence_artifacts": [
+                      "Course outcome sheets for two core courses per semester 1-8 (16 course instances)",
+                      "Course syllabus / curriculum documents showing CO statements mapped to POs and PSOs",
+                      "Semester-wise course title and course code records"
+                    ],
+                    "mandatory_dimensions": [
+                      "Semester No",
+                      "Course Title",
+                      "Course Code",
+                      "Course Outcome No.",
+                      "Course Outcome Statement",
+                      "Measurable outcomes towards attaining POs and PSOs",
+                      "Maximum around 6 outcomes per course"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "Semesters 1-8 (sample, two core courses per semester)",
+                    "scope_and_exclusion_rules": [
+                      "Only two core courses per semester from 1-8 semesters as a sample, not all courses",
+                      "Maximum number of outcomes for a course is expected to be around 6",
+                      "COs should reflect measurable outcomes towards attaining POs and PSOs"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.4.1.1",
+                      "caption": "Table No. 1.4.1.1: Course outcomes.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        12
+                      ],
+                      "bbox": [
+                        50.0,
+                        180.0,
+                        560.0,
+                        380.0
+                      ],
+                      "header_rows": [
+                        [
+                          "Semester No:",
+                          "",
+                          "",
+                          ""
+                        ],
+                        [
+                          "Course Title:",
+                          "",
+                          "Course Code:",
+                          ""
+                        ],
+                        [
+                          "Course Outcome No.",
+                          "Course Outcome Statement",
+                          "",
+                          ""
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "Semester No (1-8) and Course Title/Course Code - two core courses per semester",
+                        "repeat_table_instances_for": "Two core courses per semester for semesters 1-8"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 3,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Table 1.4.1.1 merged header structure is broken: 'Semester No:' spans the value area across columns 2-4, 'Course Outcome Statement' spans columns 2-4, and 'Course Title:' / 'Course Code:' are separate label/value pairs in row 2. Candidate header_rows and leaf_columns collapse these into a single merged label 'Semester No: - Course Title: - Course Outcome No.' and invent a spurious 'col_3', misrepresenting the parent->child merged layout."
+            ],
+            "suggested_next_tools": [
+              "table_structure_extractor",
+              "pdf_page_image_inspector"
+            ]
+          },
+          "latency_ms": 22237.8,
+          "prompt_tokens": 13082,
+          "completion_tokens": 1490
+        }
+      ],
+      "llm_calls_made": 12,
+      "total_prompt_tokens": 38855,
+      "total_completion_tokens": 4286,
+      "final_status": "NEEDS_HUMAN_REVIEW",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "page_number": 62,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n62 \n \nNATIONAL BOARD OF ACCREDITATION \n❖ Manufacturing Engineering \n❖ Manufacturing Engineering & Automation \n❖ Manufacturing Engineering and Technology \n❖ Manufacturing Process & Automation Engineering \n❖ Manufacturing Science and Engineering \n❖ Manufacturing Technology \n❖ Precision Manufacturing \n❖ Production and Industrial Engineering \n❖ Production Engineering (Sandwich) \n❖ Tool engineering \n❖ Automobile Engineering \n❖ Automobile Maintenance Engineering \n❖ Automotive technology \n❖ Mechanical engineering (Auto) \n❖ Mechanical Engineering Automobile \n❖ Industrial Engineering \n❖ Industrial and Production Engineering \n❖ Industrial Engineering and Management \n❖ Mechanical and Automation Engineering \n❖ Mechatronics \n❖ Mechatronics Engineering \n❖ Mechatronics Engineering (sandwich) \n❖ Robotics \n❖ Additive Manufacturing  \n❖ Renewable Energy  \n❖ Mechanical Engineering (ENERGY SYSTEM AND MANAGEMENT) \n❖ Automation and Robotics \n❖ Any other as approved by AICTE as per AICTE Gazette notification 28 \nApril,2017 and its amendment \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "❖ Manufacturing Engineering",
+      "bbox": [
+        90.0,
+        70.0,
+        273.8,
+        84.6
+      ]
+    },
+    {
+      "text": "❖ Manufacturing Engineering & Automation",
+      "bbox": [
+        90.0,
+        85.9,
+        360.6,
+        100.4
+      ]
+    },
+    {
+      "text": "❖ Manufacturing Engineering and Technology",
+      "bbox": [
+        90.0,
+        101.6,
+        372.9,
+        116.1
+      ]
+    },
+    {
+      "text": "❖ Manufacturing Process & Automation Engineering",
+      "bbox": [
+        90.0,
+        117.3,
+        410.4,
+        131.9
+      ]
+    },
+    {
+      "text": "❖ Manufacturing Science and Engineering",
+      "bbox": [
+        90.0,
+        133.0,
+        350.5,
+        147.6
+      ]
+    },
+    {
+      "text": "❖ Manufacturing Technology",
+      "bbox": [
+        90.0,
+        148.8,
+        270.9,
+        163.3
+      ]
+    },
+    {
+      "text": "❖ Precision Manufacturing",
+      "bbox": [
+        90.0,
+        164.5,
+        256.0,
+        179.0
+      ]
+    },
+    {
+      "text": "❖ Production and Industrial Engineering",
+      "bbox": [
+        90.0,
+        180.3,
+        340.1,
+        194.9
+      ]
+    },
+    {
+      "text": "❖ Production Engineering (Sandwich)",
+      "bbox": [
+        90.0,
+        196.0,
+        324.3,
+        210.6
+      ]
+    },
+    {
+      "text": "❖ Tool engineering",
+      "bbox": [
+        90.0,
+        211.8,
+        212.6,
+        226.3
+      ]
+    },
+    {
+      "text": "❖ Automobile Engineering",
+      "bbox": [
+        90.0,
+        227.5,
+        255.8,
+        242.0
+      ]
+    },
+    {
+      "text": "❖ Automobile Maintenance Engineering",
+      "bbox": [
+        90.0,
+        243.2,
+        336.0,
+        257.8
+      ]
+    },
+    {
+      "text": "❖ Automotive technology",
+      "bbox": [
+        90.0,
+        259.0,
+        251.2,
+        273.5
+      ]
+    },
+    {
+      "text": "❖ Mechanical engineering (Auto)",
+      "bbox": [
+        90.0,
+        274.7,
+        296.4,
+        289.2
+      ]
+    },
+    {
+      "text": "❖ Mechanical Engineering Automobile",
+      "bbox": [
+        90.0,
+        290.5,
+        326.0,
+        305.1
+      ]
+    },
+    {
+      "text": "❖ Industrial Engineering",
+      "bbox": [
+        90.0,
+        306.2,
+        245.5,
+        320.8
+      ]
+    },
+    {
+      "text": "❖ Industrial and Production Engineering",
+      "bbox": [
+        90.0,
+        322.0,
+        340.1,
+        336.5
+      ]
+    },
+    {
+      "text": "❖ Industrial Engineering and Management",
+      "bbox": [
+        90.0,
+        337.7,
+        354.0,
+        352.2
+      ]
+    },
+    {
+      "text": "❖ Mechanical and Automation Engineering",
+      "bbox": [
+        90.0,
+        353.4,
+        354.1,
+        367.9
+      ]
+    },
+    {
+      "text": "❖ Mechatronics",
+      "bbox": [
+        90.0,
+        369.1,
+        191.1,
+        383.7
+      ]
+    },
+    {
+      "text": "❖ Mechatronics Engineering",
+      "bbox": [
+        90.0,
+        385.0,
+        266.7,
+        399.5
+      ]
+    },
+    {
+      "text": "❖ Mechatronics Engineering (sandwich)",
+      "bbox": [
+        90.0,
+        400.7,
+        337.3,
+        415.2
+      ]
+    },
+    {
+      "text": "❖ Robotics",
+      "bbox": [
+        90.0,
+        416.4,
+        163.1,
+        431.0
+      ]
+    },
+    {
+      "text": "❖ Additive Manufacturing",
+      "bbox": [
+        90.0,
+        432.1,
+        255.4,
+        446.7
+      ]
+    },
+    {
+      "text": "❖ Renewable Energy",
+      "bbox": [
+        90.0,
+        447.9,
+        228.0,
+        462.4
+      ]
+    },
+    {
+      "text": "❖ Mechanical Engineering (ENERGY SYSTEM AND MANAGEMENT)",
+      "bbox": [
+        90.0,
+        463.6,
+        492.6,
+        478.1
+      ]
+    },
+    {
+      "text": "❖ Automation and Robotics",
+      "bbox": [
+        90.0,
+        479.3,
+        263.5,
+        493.8
+      ]
+    },
+    {
+      "text": "❖ Any other as approved by AICTE as per AICTE Gazette notification 28",
+      "bbox": [
+        90.0,
+        495.0,
+        544.2,
+        509.6
+      ]
+    },
+    {
+      "text": "April,2017 and its amendment",
+      "bbox": [
+        108.0,
+        509.6,
+        296.0,
+        524.2
+      ]
+    },
+    {
+      "text": "62",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [],
+  "has_math_signal": false
+}

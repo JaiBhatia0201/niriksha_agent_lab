@@ -1,0 +1,567 @@
+{
+  "page_number": 29,
+  "width": 792.0,
+  "height": 612.0,
+  "raw_text": " \n \n29 \n \nNATIONAL BOARD OF ACCREDITATION \nCriterion 5: Faculty Information (100) \nTable No. 5A: Faculty details \nS.N. \nName of the Faculty  \nPAN No. \nAPAAR faculty ID*(if any)  \nHighest degree \nUniversity \nArea of Specialization \nDate of Joining in this Institution \nExperience \nin \nyears \nin \ncurrent \ninstitute \nDesignation at Time Joining in this \nInstitution \nPresent Designation \n \nThe date on which Designated as \nProfessor/ Associate Professor if any  \nNature \nof \nAssociation \n(Regular/ \nContract/ Ad hoc) \nIf contractual mention Full time or \n(Part time or hourly based) \nCurrently Associated (Y/N) \nDate of Leaving if any (In case \nCurrently Associated is “ No” ) \n1 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n.. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNote 1: \nPlease provide details of the faculty in the Department and allied Departments, including cumulative information for all three academic years starting from \nthe current academic year (CAY) in the specified format. Programs such as MCA, BCA, and other non-engineering programs running in the Department or \nallied Departments need to have sufficient faculty members to support those programs. Note that these faculty members should not be included in the \nabove said Table no. 5A.  \n \nNote 2:  \nAll the faculty whether regular or contractual (except part-time or hourly based), will be considered. All regular faculty members shall meet the AICTE \nqualifications and experience requirements. The contractual faculty appointed with any terminology whatsoever, who have taught for 2 consecutive \nsemesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered for the purpose of calculation \nin the faculty student ratio. However, following will be ensured in case of contractual faculty \nA. \nShall have the AICTE prescribed qualifications and experience.  \nB. \nShall be appointed on full time basis and worked for consecutive two semesters with or without break between the 2 semesters during the particular \nacademic year under consideration.  \nC. \nShould have gone through an appropriate process of selection and the records of the same shall be made available to the visiting team during NBA \nvisit. \nNote 3: \nA. \nFaculty members in the Department who do not have teaching, or practical loads, will not be counted. \nB. \nDirector/ Principal/ Dean/ other academic/administrative posts, who has teaching/ practical load in the Department will be counted.  \nC. \nVisiting faculty/adjunct faculty, who are working on hourly based faculty will not be counted \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        405.5,
+        31.8,
+        627.4,
+        44.5
+      ]
+    },
+    {
+      "text": "Criterion 5: Faculty Information (100)",
+      "bbox": [
+        63.4,
+        72.1,
+        325.2,
+        86.6
+      ]
+    },
+    {
+      "text": "Table No. 5A: Faculty details",
+      "bbox": [
+        341.1,
+        86.7,
+        495.5,
+        98.8
+      ]
+    },
+    {
+      "text": "Professor/ Associate Professor if any",
+      "bbox": [
+        537.3,
+        98.0,
+        549.3,
+        314.1
+      ]
+    },
+    {
+      "text": "current",
+      "bbox": [
+        399.8,
+        101.7,
+        411.9,
+        146.5
+      ]
+    },
+    {
+      "text": "Designation at Time Joining in this",
+      "bbox": [
+        444.5,
+        101.7,
+        456.6,
+        314.1
+      ]
+    },
+    {
+      "text": "The date on which Designated as",
+      "bbox": [
+        524.8,
+        101.7,
+        536.9,
+        314.1
+      ]
+    },
+    {
+      "text": "(Regular/",
+      "bbox": [
+        574.0,
+        101.7,
+        586.1,
+        161.1
+      ]
+    },
+    {
+      "text": "If contractual mention Full time or",
+      "bbox": [
+        614.3,
+        101.7,
+        626.4,
+        314.1
+      ]
+    },
+    {
+      "text": "Date of Leaving if any (In case",
+      "bbox": [
+        699.1,
+        101.7,
+        711.1,
+        314.1
+      ]
+    },
+    {
+      "text": "Date of Joining in this Institution",
+      "bbox": [
+        359.9,
+        124.1,
+        372.0,
+        314.1
+      ]
+    },
+    {
+      "text": "Currently Associated is “ No” )",
+      "bbox": [
+        711.5,
+        137.7,
+        723.6,
+        314.1
+      ]
+    },
+    {
+      "text": "(Part time or hourly based)",
+      "bbox": [
+        626.7,
+        156.3,
+        638.8,
+        314.1
+      ]
+    },
+    {
+      "text": "in",
+      "bbox": [
+        399.8,
+        156.6,
+        411.9,
+        170.6
+      ]
+    },
+    {
+      "text": "Currently Associated (Y/N)",
+      "bbox": [
+        654.5,
+        157.1,
+        666.6,
+        314.1
+      ]
+    },
+    {
+      "text": "APAAR faculty ID*(if any)",
+      "bbox": [
+        195.2,
+        160.4,
+        207.3,
+        314.1
+      ]
+    },
+    {
+      "text": "Association",
+      "bbox": [
+        574.0,
+        170.6,
+        586.1,
+        238.6
+      ]
+    },
+    {
+      "text": "years",
+      "bbox": [
+        399.8,
+        180.7,
+        411.9,
+        214.8
+      ]
+    },
+    {
+      "text": "Area of Specialization",
+      "bbox": [
+        325.8,
+        188.5,
+        337.9,
+        314.1
+      ]
+    },
+    {
+      "text": "Name of the Faculty",
+      "bbox": [
+        120.7,
+        194.5,
+        132.8,
+        314.1
+      ]
+    },
+    {
+      "text": "Present Designation",
+      "bbox": [
+        489.0,
+        197.0,
+        501.1,
+        314.1
+      ]
+    },
+    {
+      "text": "Contract/ Ad hoc)",
+      "bbox": [
+        586.5,
+        209.0,
+        598.6,
+        314.1
+      ]
+    },
+    {
+      "text": "in",
+      "bbox": [
+        399.8,
+        224.9,
+        411.9,
+        238.8
+      ]
+    },
+    {
+      "text": "Highest degree",
+      "bbox": [
+        246.6,
+        225.4,
+        258.7,
+        314.1
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        574.0,
+        248.1,
+        586.1,
+        262.8
+      ]
+    },
+    {
+      "text": "Experience",
+      "bbox": [
+        399.8,
+        249.0,
+        411.9,
+        314.1
+      ]
+    },
+    {
+      "text": "Institution",
+      "bbox": [
+        456.9,
+        250.6,
+        468.9,
+        314.1
+      ]
+    },
+    {
+      "text": "University",
+      "bbox": [
+        285.5,
+        253.4,
+        297.6,
+        314.1
+      ]
+    },
+    {
+      "text": "institute",
+      "bbox": [
+        412.3,
+        263.4,
+        424.4,
+        314.1
+      ]
+    },
+    {
+      "text": "PAN No.",
+      "bbox": [
+        153.3,
+        264.7,
+        165.4,
+        314.1
+      ]
+    },
+    {
+      "text": "Nature",
+      "bbox": [
+        574.0,
+        272.3,
+        586.1,
+        314.1
+      ]
+    },
+    {
+      "text": "S.N.",
+      "bbox": [
+        69.2,
+        287.9,
+        81.3,
+        314.1
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        69.0,
+        320.3,
+        79.5,
+        332.4
+      ]
+    },
+    {
+      "text": "..",
+      "bbox": [
+        69.0,
+        338.3,
+        79.6,
+        350.4
+      ]
+    },
+    {
+      "text": "Note 1:",
+      "bbox": [
+        63.4,
+        361.8,
+        99.0,
+        371.6
+      ]
+    },
+    {
+      "text": "Please provide details of the faculty in the Department and allied Departments, including cumulative information for all three academic years starting from",
+      "bbox": [
+        108.4,
+        361.8,
+        736.4,
+        371.6
+      ]
+    },
+    {
+      "text": "the current academic year (CAY) in the specified format. Programs such as MCA, BCA, and other non-engineering programs running in the Department or",
+      "bbox": [
+        108.4,
+        371.7,
+        736.5,
+        381.4
+      ]
+    },
+    {
+      "text": "allied Departments need to have sufficient faculty members to support those programs. Note that these faculty members should not be included in the",
+      "bbox": [
+        108.4,
+        381.4,
+        736.3,
+        391.1
+      ]
+    },
+    {
+      "text": "above said Table no. 5A.",
+      "bbox": [
+        108.4,
+        391.1,
+        213.6,
+        400.9
+      ]
+    },
+    {
+      "text": "Note 2:",
+      "bbox": [
+        63.4,
+        406.9,
+        101.8,
+        416.6
+      ]
+    },
+    {
+      "text": "All the faculty whether regular or contractual (except part-time or hourly based), will be considered. All regular faculty members shall meet the AICTE",
+      "bbox": [
+        108.4,
+        406.9,
+        736.5,
+        416.6
+      ]
+    },
+    {
+      "text": "qualifications and experience requirements. The contractual faculty appointed with any terminology whatsoever, who have taught for 2 consecutive",
+      "bbox": [
+        108.4,
+        416.6,
+        736.4,
+        426.3
+      ]
+    },
+    {
+      "text": "semesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered for the purpose of calculation",
+      "bbox": [
+        108.4,
+        426.3,
+        736.5,
+        436.0
+      ]
+    },
+    {
+      "text": "in the faculty student ratio. However, following will be ensured in case of contractual faculty",
+      "bbox": [
+        108.4,
+        436.0,
+        482.9,
+        445.8
+      ]
+    },
+    {
+      "text": "A.",
+      "bbox": [
+        108.4,
+        445.7,
+        119.0,
+        455.5
+      ]
+    },
+    {
+      "text": "Shall have the AICTE prescribed qualifications and experience.",
+      "bbox": [
+        126.4,
+        445.7,
+        384.1,
+        455.5
+      ]
+    },
+    {
+      "text": "B.",
+      "bbox": [
+        108.4,
+        455.5,
+        119.0,
+        465.2
+      ]
+    },
+    {
+      "text": "Shall be appointed on full time basis and worked for consecutive two semesters with or without break between the 2 semesters during the particular",
+      "bbox": [
+        126.4,
+        455.5,
+        736.6,
+        465.2
+      ]
+    },
+    {
+      "text": "academic year under consideration.",
+      "bbox": [
+        126.4,
+        465.2,
+        275.8,
+        474.9
+      ]
+    },
+    {
+      "text": "C.",
+      "bbox": [
+        108.4,
+        474.9,
+        119.1,
+        484.7
+      ]
+    },
+    {
+      "text": "Should have gone through an appropriate process of selection and the records of the same shall be made available to the visiting team during NBA",
+      "bbox": [
+        126.4,
+        474.9,
+        736.6,
+        484.6
+      ]
+    },
+    {
+      "text": "visit.",
+      "bbox": [
+        126.4,
+        484.6,
+        148.5,
+        494.4
+      ]
+    },
+    {
+      "text": "Note 3:",
+      "bbox": [
+        63.4,
+        494.3,
+        99.0,
+        504.1
+      ]
+    },
+    {
+      "text": "A.",
+      "bbox": [
+        108.4,
+        504.1,
+        119.0,
+        513.8
+      ]
+    },
+    {
+      "text": "Faculty members in the Department who do not have teaching, or practical loads, will not be counted.",
+      "bbox": [
+        126.4,
+        504.1,
+        541.8,
+        513.8
+      ]
+    },
+    {
+      "text": "B.",
+      "bbox": [
+        108.4,
+        513.8,
+        119.0,
+        523.6
+      ]
+    },
+    {
+      "text": "Director/ Principal/ Dean/ other academic/administrative posts, who has teaching/ practical load in the Department will be counted.",
+      "bbox": [
+        126.4,
+        513.8,
+        664.1,
+        523.5
+      ]
+    },
+    {
+      "text": "C.",
+      "bbox": [
+        108.4,
+        523.5,
+        119.1,
+        533.3
+      ]
+    },
+    {
+      "text": "Visiting faculty/adjunct faculty, who are working on hourly based faculty will not be counted",
+      "bbox": [
+        126.4,
+        523.5,
+        500.9,
+        533.3
+      ]
+    },
+    {
+      "text": "29",
+      "bbox": [
+        392.9,
+        551.4,
+        406.6,
+        562.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No. 5A: Faculty details"
+  ],
+  "tables": [
+    {
+      "page": 29,
+      "bbox": [
+        24.0,
+        80.7,
+        768.0,
+        357.8
+      ],
+      "caption": "Table No. 5A: Faculty details",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

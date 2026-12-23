@@ -14,11 +14,14 @@ from src.perception.pdf_cache import PerceptionStore
 NodeKind = Literal["FILLABLE_SECTION", "PART_HEADER", "UNIT_HEADER", "REFERENCE_ANNEXURE"]
 
 _PART_RE = re.compile(r"^PART\s+([A-Z0-9]+)\s*[:\-–.]?\s*(.*)$", re.IGNORECASE)
-_ANNEXURE_RE = re.compile(r"^Annexure[\s\-–]*([IVX0-9A-Z]+)\s*[:\-–.]?\s*(.*)$", re.IGNORECASE)
-_UNIT_RE = re.compile(r"^(?:Criterion|Criteria|Chapter|Pillar|Indicator)\s+(\d+)\s*[:\-–.]?\s*(.*)$", re.IGNORECASE)
+_ANNEXURE_RE = re.compile(r"^(?:Annexure|Appendix|Glossary|Schedule)[\s\-–]*([IVX0-9A-Z]*)\s*[:\-–.]?\s*(.*)$", re.IGNORECASE)
+_DECLARATION_RE = re.compile(r"^(?:Declaration|Undertaking|Certificate\s+by\s+(?:the\s+)?Head)\s*[:\-–.]?\s*(.*)$", re.IGNORECASE)
+_UNIT_RE = re.compile(r"^(?:Criterion|Criteria|Chapter|Pillar|Indicator|Parameter)\s+(\d+)\s*[:\-–.]?\s*(.*)$", re.IGNORECASE)
 _DOTTED_SEC_RE = re.compile(r"^(\d+(?:\s*\.\s*\d+){1,4})\.?\s+([A-Za-z].*)$")
 _PART_ITEM_RE = re.compile(r"^(\d{1,2})\.\s+([A-Za-z].*)$")
 _MARKS_SUFFIX_RE = re.compile(r"^(.*?)\s*\((\d{1,4})\)\s*$")
+_MARKS_INLINE_RE = re.compile(r"^(?:Marks|Weightage|Max\.?\s*Marks)\s*[:\-]?\s*(\d{1,4})\b", re.IGNORECASE)
+_MARKS_PAREN_ONLY_RE = re.compile(r"^\((\d{1,4})\)$")
 _CONTENTS_RE = re.compile(r"\b(?:contents|table of contents)\b", re.IGNORECASE)
 _ELIGIBILITY_HINT_RE = re.compile(
     r"\b(?:pre[\s-]?qualifier|eligib|apply\s+for|minimum|shall\s+have|zero\s+for|not\s+exceed)\b",
@@ -39,6 +42,7 @@ class SectionWindow(BaseModel):
     table_captions_seen: list[str] = Field(default_factory=list)
     has_worked_examples: bool = False
     is_eligibility_candidate: bool = False
+    is_container_parent: bool = False
 
 
 class _ScoutEnrichmentWire(BaseModel):
@@ -110,6 +114,11 @@ def build_deterministic_section_windows(
             active.is_eligibility_candidate = bool(
                 active.section_code.startswith("A.") or _ELIGIBILITY_HINT_RE.search(joined)
             )
+            # Promote top-level Criterion/Unit intros that contain real fillable tables (e.g. Table 4A/5A, NAAC Extended Profile).
+            if active.node_kind == "UNIT_HEADER" and any(
+                not c.lower().startswith("example") for c in active.table_captions_seen
+            ):
+                active.node_kind = "FILLABLE_SECTION"
             windows.append(active)
         active = None
         buf_lines = []
@@ -140,26 +149,44 @@ def build_deterministic_section_windows(
             merged_lines.append(cur)
             i += 1
 
-        for ln in merged_lines:
+        for ln_idx, ln in enumerate(merged_lines):
             txt = ln["text"].strip()
             if not txt or txt.isdigit() or txt.upper() == "NATIONAL BOARD OF ACCREDITATION":
                 continue
 
             m_annex = _ANNEXURE_RE.match(txt)
+            m_decl = _DECLARATION_RE.match(txt)
             m_part = _PART_RE.match(txt)
             m_unit = _UNIT_RE.match(txt)
             m_dotted = _DOTTED_SEC_RE.match(txt)
             m_pitem = _PART_ITEM_RE.match(txt) if (current_part and not current_unit) else None
 
-            if m_annex:
+            if m_annex and len(txt) <= 85 and ". " not in txt:
                 flush_active()
-                code = f"ANNEXURE_{m_annex.group(1).upper()}"
+                suffix = m_annex.group(1).upper() or str(pno)
+                code = f"ANNEXURE_{suffix}"
+                if code in known_codes:
+                    code = f"{code}_P{pno}"
                 known_codes.add(code)
                 active = SectionWindow(
                     section_code=code,
                     parent_code=None,
-                    title=m_annex.group(2).strip() or code,
+                    title=m_annex.group(2).strip() or txt,
                     node_kind="REFERENCE_ANNEXURE",
+                    start_page=pno,
+                    end_page=pno,
+                    heading_bbox=ln["bbox"],
+                )
+                buf_lines.append(txt)
+            elif m_decl and len(txt) <= 80:
+                flush_active()
+                code = "DECLARATION" if "DECLARATION" not in known_codes else f"DECLARATION_P{pno}"
+                known_codes.add(code)
+                active = SectionWindow(
+                    section_code=code,
+                    parent_code=None,
+                    title=m_decl.group(1).strip() or txt,
+                    node_kind="FILLABLE_SECTION",
                     start_page=pno,
                     end_page=pno,
                     heading_bbox=ln["bbox"],
@@ -199,13 +226,35 @@ def build_deterministic_section_windows(
                 buf_lines.append(txt)
             elif m_dotted:
                 raw_code = re.sub(r"\s+", "", m_dotted.group(1))
+                major_num = int(raw_code.split(".")[0])
                 clean_title, s_marks = _split_marks(m_dotted.group(2))
-                # Ignore worked-example numbered rows, prose lines, or already-extracted duplicate section codes.
-                if len(clean_title) < 3 or clean_title[0].islower() or raw_code in known_codes:
+                # Ignore decimal calculation outputs (e.g. "96.67 Average ER = ..."), prose lines, or duplicates.
+                if (
+                    major_num < 1
+                    or major_num > 25
+                    or "=" in clean_title
+                    or len(clean_title) < 3
+                    or clean_title[0].islower()
+                    or raw_code in known_codes
+                ):
                     if active is not None:
                         active.end_page = max(active.end_page, pno)
                         buf_lines.append(txt)
                     continue
+                # Multiline marks lookahead when "(10)" / "Weightage: 20" wraps onto the next 1-2 lines.
+                if s_marks is None:
+                    for probe_ln in merged_lines[ln_idx + 1 : ln_idx + 3]:
+                        ptxt = probe_ln["text"].strip()
+                        if _DOTTED_SEC_RE.match(ptxt) or _UNIT_RE.match(ptxt) or _PART_RE.match(ptxt):
+                            break
+                        _, pm = _split_marks(ptxt)
+                        m_in = _MARKS_INLINE_RE.match(ptxt) or _MARKS_PAREN_ONLY_RE.match(ptxt)
+                        if pm is not None:
+                            s_marks = pm
+                            break
+                        if m_in:
+                            s_marks = float(m_in.group(1))
+                            break
                 flush_active()
                 parent = _nearest_parent_code(raw_code, known_codes, current_unit, current_part)
                 known_codes.add(raw_code)
@@ -243,8 +292,10 @@ def build_deterministic_section_windows(
                 )
                 buf_lines.append(txt)
             else:
-                # If a sliced page starts mid-section before any heading on that page, create a page-scoped window.
+                # Only synthesize a PAGE_N fallback when user explicitly sliced mid-document pages; skip cover front-matter on full PDFs.
                 if active is None:
+                    if pages is None:
+                        continue
                     code = f"PAGE_{pno}"
                     active = SectionWindow(
                         section_code=code,
@@ -260,6 +311,18 @@ def build_deterministic_section_windows(
                     active.table_captions_seen.append(txt)
 
     flush_active()
+    parent_codes_with_children = {
+        w.parent_code for w in windows if w.node_kind == "FILLABLE_SECTION" and w.parent_code
+    }
+    for w in windows:
+        non_ex_caps = [c for c in w.table_captions_seen if not c.lower().startswith("example")]
+        if (
+            w.node_kind == "FILLABLE_SECTION"
+            and w.section_code in parent_codes_with_children
+            and not non_ex_caps
+            and len(w.initial_text) < 400
+        ):
+            w.is_container_parent = True
     return windows, marks_summary
 
 
@@ -280,7 +343,7 @@ async def run_document_scout(
         ReferenceKnowledgeBlock(
             block_code=w.section_code,
             title=w.title,
-            content=w.initial_text[:6000],
+            content=w.initial_text[:20000],
             pages=list(range(w.start_page, w.end_page + 1)),
         )
         for w in windows

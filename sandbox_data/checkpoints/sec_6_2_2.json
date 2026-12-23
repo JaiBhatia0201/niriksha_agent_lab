@@ -1,0 +1,223 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.2.2",
+      "parent_code": "6.2",
+      "title": "Ph.D. Student Details",
+      "scope": "DEPARTMENT",
+      "marks": 5.0,
+      "source_pages": [
+        43
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Report number of Ph.D. students enrolled and graduated in the Department during the assessment period (CAYm1 to CAYm3).",
+        "expected_evidence_artifacts": [
+          "Department Ph.D. enrollment register / admission list for CAYm1, CAYm2, CAYm3",
+          "Ph.D. graduation / degree award list for CAYm1, CAYm2, CAYm3"
+        ],
+        "mandatory_dimensions": [
+          "No. of students enrolled for Ph.D. in the Department",
+          "No. of Ph.D. students graduated in the Department"
+        ],
+        "entity_grain": "DEPARTMENT",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Counts are for the Department only, not institution-wide or other departments"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.2.2.1",
+          "caption": "Table No. 6.2.2.1: Ph.D. details.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            43
+          ],
+          "bbox": [
+            72.2,
+            259.5,
+            539.9,
+            327.0
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Item",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Item",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "CAYm1",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "CAYm2",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "CAYm3",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "No. of students enrolled for Ph.D. in the Department",
+            "No. of Ph.D. students graduated in the Department"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.2.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 43
+              },
+              "result_summary": "Detected 6 table candidate(s) on page 43:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 82.6, 539.9, 173.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Item\", \"CAYm1\", \"CAYm2\", \"CAYm3\"], [\"1\", \"No. of peer reviewed journal p",
+              "duration_ms": 1.7,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Report number of Ph.D. students enrolled and graduated in the Department during the assessment period (CAYm1 to CAYm3).",
+                    "expected_evidence_artifacts": [
+                      "Department Ph.D. enrollment register / admission list for CAYm1, CAYm2, CAYm3",
+                      "Ph.D. graduation / degree award list for CAYm1, CAYm2, CAYm3"
+                    ],
+                    "mandatory_dimensions": [
+                      "No. of students enrolled for Ph.D. in the Department",
+                      "No. of Ph.D. students graduated in the Department"
+                    ],
+                    "entity_grain": "DEPARTMENT",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Counts are for the Department only, not institution-wide or other departments"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.2.2.1",
+                      "caption": "Table No. 6.2.2.1: Ph.D. details.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        43
+                      ],
+                      "bbox": [
+                        72.2,
+                        259.5,
+                        539.9,
+                        327.0
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Item",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "No. of students enrolled for Ph.D. in the Department",
+                        "No. of Ph.D. students graduated in the Department"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 10931.47,
+          "prompt_tokens": 8301,
+          "completion_tokens": 736
+        }
+      ],
+      "llm_calls_made": 3,
+      "total_prompt_tokens": 8301,
+      "total_completion_tokens": 736,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

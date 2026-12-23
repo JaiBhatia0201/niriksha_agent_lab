@@ -12,6 +12,7 @@ from src.contracts.eligibility import EligibilityGateRule
 from src.contracts.section import (
     CompiledFormulaSpec,
     MetaTableSpec,
+    ReferenceExample,
     ScoringBracket,
     SectionRequirementContract,
     SemanticEvidenceSpec,
@@ -34,11 +35,13 @@ AUTONOMOUS TOOL-SELECTION RULES:
    - Do NOT waste calls on image/table/math tools. Extract deep `semantic_evidence` directly from the pre-attached text (concrete real-world source artifacts needed from a college's single source pool, mandatory rubric dimensions, entity_grain, required_time_window, and exclusions) and call `submit_section_contract` immediately!
 2. Sections with ANY table (ruled OR borderless 'Table No. ...') or 2D math/fractions:
    - Call `detect_tables_docling` and/or `view_pdf_region_image` on the section's pages so you capture exact multi-row merged headers (`header_rows`), borderless columns, and 2D stacked fractions (e.g. numerators above division bars like AF1/RF1).
+   - Merged-header rule: ONLY repeat a spanning parent header over the exact child columns it visually covers (never repeat year sub-columns like CAYm1/CAYm2/CAYm3 onto unrelated columns such as S.N. or Course Name).
    - If a table or note might continue onto the next page, call `read_page_layout(end_page + 1)`.
-   - Never treat 'Example for Table...' blocks as fillable tables — extract their numbers as `worked_example_tests` instead!
+   - Never treat 'Example for Table...' / 'Sample...' blocks as fillable tables — extract their numbers into `worked_example_tests` and preserve illustrative sample formatting in `reference_examples`!
 3. Sections with formulas, caps, floors (e.g. `max(FS, N + N2)`), or step-brackets:
    - Compile formulas into clean Python expressions using only `min`, `max`, `round`, `abs`, `sum`, `avg`, arithmetic, and `a if cond else b`.
-   - Call `test_formula_python` against any printed worked examples / cases BEFORE submitting!
+   - Preserve exact printed inequality bounds (`>=` vs `>` and `<=` vs `<`, e.g. `≥ 20` MUST be `>= 20`).
+   - When a section has multiple formulas, set `formula_target` on each `worked_example_tests` item to the matching formula's `target_symbol`, and call `test_formula_python` BEFORE submitting!
 4. Eligibility / Pre-Qualifier gates:
    - Only emit `eligibility_rules` if an explicit mandatory eligibility threshold/condition is printed on these pages, and verify the quote with `verify_verbatim_quote` first. NEVER invent rules from memory.
 
@@ -46,6 +49,7 @@ SCHEMA REQUIRED INSIDE `submit_section_contract`:
 {
   "section_contract": {
     "scope": "INSTITUTION" | "DEPARTMENT" | "PROGRAM" | "ALLIED_CLUSTER",
+    "marks": null or number (if printed in heading/text and not already given),
     "printed_caption_note": null or string (if official caption has a typo like Table 1.3.3.1 under 1.2.3),
     "semantic_evidence": {
       "intent_summary": "plain-English goal of section",
@@ -69,6 +73,9 @@ SCHEMA REQUIRED INSIDE `submit_section_contract`:
         "meta_table": {"dynamic_columns_from": null, "dynamic_row_groups_from": null, "repeat_table_instances_for": null}
       }
     ],
+    "reference_examples": [
+      {"label": "Example for Table ...", "kind": "table_sample" | "narrative_sample" | "calculation_sample", "sample_text": "concise sample layout/row for format reference only", "source_pages": [33]}
+    ],
     "math": {
       "exports_variables": ["N", "S", ...],
       "imports_variables": [{"symbol": "RF", "provider_section_code": "5.1", "hint": "RF = S/20"}],
@@ -80,7 +87,7 @@ SCHEMA REQUIRED INSIDE `submit_section_contract`:
         }
       ],
       "worked_example_tests": [
-        {"label": "Case 1", "inputs": {"AF1": 1, "RF1": 1}, "expected_output": 25.0}
+        {"label": "Case 1", "formula_target": "cadre_marks", "inputs": {"AF1": 1, "RF1": 1}, "expected_output": 25.0}
       ]
     }
   },
@@ -209,10 +216,31 @@ def _coerce_submission(
             examples.append(
                 WorkedExampleTest(
                     label=str(ex.get("label") or "Worked Example"),
+                    formula_target=str(ex["formula_target"]) if ex.get("formula_target") else None,
                     inputs=clean_inputs,
                     expected_output=expected,
                 )
             )
+
+    ref_examples: list[ReferenceExample] = []
+    for rex in sec_raw.get("reference_examples") or []:
+        if not isinstance(rex, dict) or not str(rex.get("sample_text") or "").strip():
+            continue
+        kind_val = str(rex.get("kind") or "table_sample")
+        if kind_val not in ("table_sample", "narrative_sample", "calculation_sample"):
+            kind_val = "table_sample"
+        ref_examples.append(
+            ReferenceExample(
+                label=str(rex.get("label") or "Reference Example"),
+                kind=kind_val,  # type: ignore[arg-type]
+                sample_text=str(rex["sample_text"]).strip()[:2000],
+                source_pages=[int(p) for p in (rex.get("source_pages") or [window.start_page]) if isinstance(p, (int, float))],
+            )
+        )
+
+    marks_val = window.marks
+    if marks_val is None and isinstance(sec_raw.get("marks"), (int, float)):
+        marks_val = float(sec_raw["marks"])
 
     scope_val = str(sec_raw.get("scope") or ("INSTITUTION" if window.section_code.startswith("A.") else "PROGRAM"))
     if scope_val not in ("INSTITUTION", "DEPARTMENT", "PROGRAM", "ALLIED_CLUSTER"):
@@ -223,11 +251,12 @@ def _coerce_submission(
         parent_code=window.parent_code,
         title=window.title,
         scope=scope_val,  # type: ignore[arg-type]
-        marks=window.marks,
+        marks=marks_val,
         source_pages=list(range(window.start_page, window.end_page + 1)),
         printed_caption_note=sec_raw.get("printed_caption_note"),
         semantic_evidence=evidence,
         tables=blueprints,
+        reference_examples=ref_examples,
         math=VariableAndMathContract(
             exports_variables=[str(v) for v in (math_raw.get("exports_variables") or [])],
             imports_variables=imports,
@@ -284,12 +313,18 @@ async def run_inner_react_round(
             + f"\nSuggested tools to inspect before re-submitting: {prior_feedback.suggested_next_tools}\n"
         )
 
+    container_note = (
+        "\nNOTE: This is a parent summary heading — its child sub-sections own their own tables and formulas; "
+        "extract high-level summary intent here and do NOT duplicate child tables or child formulas.\n"
+        if window.is_container_parent
+        else ""
+    )
     user_brief = (
         f"Section Code: {window.section_code} | Title: {window.title} | Marks: {window.marks}\n"
         f"Pages: {window.start_page}..{window.end_page} | "
         f"Table Captions Spotted: {window.table_captions_seen or 'none'} | "
         f"Has Worked Examples: {window.has_worked_examples} | "
-        f"Eligibility Candidate: {window.is_eligibility_candidate}\n\n"
+        f"Eligibility Candidate: {window.is_eligibility_candidate}{container_note}\n\n"
         f"--- PRE-ATTACHED SECTION TEXT ---\n{window.initial_text[:18000]}"
         f"{feedback_block}"
     )

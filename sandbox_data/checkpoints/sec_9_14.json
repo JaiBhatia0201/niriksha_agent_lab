@@ -1,0 +1,122 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.14",
+      "parent_code": "9",
+      "title": "Outreach Activities",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        54
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of outreach activities undertaken by students and their achievements, including community service, Unnat Bharat Abhiyan, social internship and society connect activities.",
+        "expected_evidence_artifacts": [
+          "Outreach activity records/reports listing student activities, dates and achievements",
+          "Unnat Bharat Abhiyan activity documentation",
+          "Social internship records",
+          "Society connect / community service activity reports"
+        ],
+        "mandatory_dimensions": [
+          "Community service activities",
+          "Unnat Bharat Abhiyan activities",
+          "Social internship activities",
+          "Society connect activities",
+          "Student achievements from outreach activities"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Only outreach activities undertaken by students",
+          "Focus on activities and their achievements"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.14",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of outreach activities undertaken by students and their achievements, including community service, Unnat Bharat Abhiyan, social internship and society connect activities.",
+                    "expected_evidence_artifacts": [
+                      "Outreach activity records/reports listing student activities, dates and achievements",
+                      "Unnat Bharat Abhiyan activity documentation",
+                      "Social internship records",
+                      "Society connect / community service activity reports"
+                    ],
+                    "mandatory_dimensions": [
+                      "Community service activities",
+                      "Unnat Bharat Abhiyan activities",
+                      "Social internship activities",
+                      "Society connect activities",
+                      "Student achievements from outreach activities"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Only outreach activities undertaken by students",
+                      "Focus on activities and their achievements"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 6031.95,
+          "prompt_tokens": 2714,
+          "completion_tokens": 324
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2714,
+      "total_completion_tokens": 324,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

@@ -1,0 +1,917 @@
+{
+  "page_number": 49,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n49 \n \nNATIONAL BOARD OF ACCREDITATION \nCriterion 9: Student Support System and Governance (120)    \n    \n9.1. \nFirst Year Student-Faculty Ratio (FYSFR) (05) \n \n \n \n \n \n \n \n(Data for first year courses to calculate the FYSFR)  \nTable No. 9.1.1: FYSFR details. \nYear \n \n \n \n \n \n \n \n \n \n \nSanctioned \nintake of all \nUG \nprograms \n(S4) \n \n \n \n \n \n \nNo. of \nrequired \nfaculty \n(RF4= \nS4/20) \nNo. of faculty \nmembers in \nBasic Science \nCourses & \nHumanities \nand Social \nSciences \nincluding \nManagement \ncourses \n(NS1) \nNo. of \nfaculty \nmembers in \nEngineering \nScience \nCourses \n(NS2) \nPercentage= \nNo. of   faculty members \n((NS1*0.8) +(NS2*0.2))/(No. \nof required faculty (RF4)); \n \nPercentage=((NS1*0.8) \n+(NS2*0.2))/RF \n \n \n \n \nCAY \n \n300 \n15 \n18 \n3 \n((18*0.8) +(3*0.2))/15 \n=(14.4+0.6)/15=15/15=100% \nCAYm1 \n \n300 \n15 \n16 \n2 \n((16*0.8) +(2*0.2))/15 \n=(12.8+0.4)/15=13.2/15=86% \nCAYm2 \n \n240 \n12 \n10 \n2 \n((10*0.8) +(2*0.3))/12 \n=(8+0.6)/12=8.6/12=71.67% \nAverage Percentage  \n \nNote:   \nEx: If S4=240, the Institute needs a minimum of 2 faculty members in Physics, 2 in \nChemistry, and 4 in Mathematics. \n \nEx: If S4=420, the Institute needs a minimum of 4 faculty members in Physics, 4 in \nChemistry, and 5 in Mathematics. \n \nEx: If S4=720, the Institute needs a minimum of 6 faculty members in Physics, 6 in \nChemistry, and 8 in Mathematics. \n \nFor intake(S4) is more than 720, an FYSFR of 1:20 shall be maintained \napproximately.  \n \n> 90% of faculty members; 05 marks. \n> 80% to < 90 of faculty members; 04 marks. \n> 70% to < 80 of faculty members; 03 marks. \n> 60% to < 70 of faculty members; 02 marks. \n> 50% to < 60 of faculty members; 01 mark. \n< 50% of faculty members; 00 mark. \n \n9.2. \nMentoring System (05) \n \n(Type of mentoring: Professional guidance/career advancement/course work specific/ \nlaboratory specific/all-round development. Number of faculty mentors: Number of \nstudents per mentor: Frequency of meeting: \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Criterion 9: Student Support System and Governance (120)",
+      "bbox": [
+        72.0,
+        70.0,
+        489.1,
+        84.6
+      ]
+    },
+    {
+      "text": "9.1.",
+      "bbox": [
+        72.0,
+        96.8,
+        96.3,
+        108.9
+      ]
+    },
+    {
+      "text": "First Year Student-Faculty Ratio (FYSFR) (05)",
+      "bbox": [
+        108.0,
+        96.8,
+        369.8,
+        108.9
+      ]
+    },
+    {
+      "text": "(Data for first year courses to calculate the FYSFR)",
+      "bbox": [
+        108.0,
+        121.2,
+        371.7,
+        133.2
+      ]
+    },
+    {
+      "text": "Table No. 9.1.1: FYSFR details.",
+      "bbox": [
+        241.9,
+        139.3,
+        409.8,
+        151.4
+      ]
+    },
+    {
+      "text": "Year",
+      "bbox": [
+        58.1,
+        160.1,
+        87.2,
+        172.1
+      ]
+    },
+    {
+      "text": "Sanctioned",
+      "bbox": [
+        98.5,
+        160.1,
+        164.2,
+        172.1
+      ]
+    },
+    {
+      "text": "No. of",
+      "bbox": [
+        169.5,
+        160.1,
+        206.2,
+        172.1
+      ]
+    },
+    {
+      "text": "No. of faculty",
+      "bbox": [
+        224.6,
+        160.1,
+        303.2,
+        172.1
+      ]
+    },
+    {
+      "text": "No. of",
+      "bbox": [
+        305.4,
+        160.1,
+        342.1,
+        172.1
+      ]
+    },
+    {
+      "text": "Percentage=",
+      "bbox": [
+        376.8,
+        160.1,
+        452.3,
+        172.1
+      ]
+    },
+    {
+      "text": "intake of all",
+      "bbox": [
+        98.5,
+        172.2,
+        168.4,
+        184.2
+      ]
+    },
+    {
+      "text": "required",
+      "bbox": [
+        169.5,
+        172.2,
+        220.5,
+        184.2
+      ]
+    },
+    {
+      "text": "members in",
+      "bbox": [
+        224.6,
+        172.2,
+        294.2,
+        184.2
+      ]
+    },
+    {
+      "text": "faculty",
+      "bbox": [
+        305.4,
+        172.2,
+        347.0,
+        184.2
+      ]
+    },
+    {
+      "text": "No. of   faculty members",
+      "bbox": [
+        376.8,
+        172.2,
+        518.1,
+        184.2
+      ]
+    },
+    {
+      "text": "UG",
+      "bbox": [
+        98.5,
+        184.3,
+        118.1,
+        196.4
+      ]
+    },
+    {
+      "text": "faculty",
+      "bbox": [
+        169.5,
+        184.3,
+        211.1,
+        196.4
+      ]
+    },
+    {
+      "text": "Basic Science",
+      "bbox": [
+        224.6,
+        184.3,
+        303.5,
+        196.4
+      ]
+    },
+    {
+      "text": "members in",
+      "bbox": [
+        305.4,
+        184.3,
+        375.0,
+        196.4
+      ]
+    },
+    {
+      "text": "((NS1*0.8) +(NS2*0.2))/(No.",
+      "bbox": [
+        376.8,
+        184.3,
+        551.3,
+        196.4
+      ]
+    },
+    {
+      "text": "programs",
+      "bbox": [
+        98.5,
+        196.5,
+        155.8,
+        208.6
+      ]
+    },
+    {
+      "text": "(RF4=",
+      "bbox": [
+        169.5,
+        196.5,
+        208.4,
+        208.6
+      ]
+    },
+    {
+      "text": "Courses &",
+      "bbox": [
+        224.6,
+        196.5,
+        284.6,
+        208.6
+      ]
+    },
+    {
+      "text": "Engineering",
+      "bbox": [
+        305.4,
+        196.5,
+        375.9,
+        208.6
+      ]
+    },
+    {
+      "text": "of required faculty (RF4));",
+      "bbox": [
+        376.8,
+        196.5,
+        529.5,
+        208.6
+      ]
+    },
+    {
+      "text": "(S4)",
+      "bbox": [
+        98.5,
+        208.7,
+        127.0,
+        220.7
+      ]
+    },
+    {
+      "text": "S4/20)",
+      "bbox": [
+        169.5,
+        208.7,
+        213.7,
+        220.7
+      ]
+    },
+    {
+      "text": "Humanities",
+      "bbox": [
+        224.6,
+        208.7,
+        291.8,
+        220.7
+      ]
+    },
+    {
+      "text": "Science",
+      "bbox": [
+        305.4,
+        208.7,
+        351.3,
+        220.7
+      ]
+    },
+    {
+      "text": "and Social",
+      "bbox": [
+        224.6,
+        220.8,
+        285.4,
+        232.8
+      ]
+    },
+    {
+      "text": "Courses",
+      "bbox": [
+        305.4,
+        220.8,
+        353.4,
+        232.8
+      ]
+    },
+    {
+      "text": "Percentage=((NS1*0.8)",
+      "bbox": [
+        376.8,
+        220.8,
+        516.1,
+        232.8
+      ]
+    },
+    {
+      "text": "Sciences",
+      "bbox": [
+        224.6,
+        233.0,
+        276.5,
+        245.1
+      ]
+    },
+    {
+      "text": "(NS2)",
+      "bbox": [
+        305.4,
+        233.0,
+        342.4,
+        245.1
+      ]
+    },
+    {
+      "text": "+(NS2*0.2))/RF",
+      "bbox": [
+        376.8,
+        233.0,
+        474.0,
+        245.1
+      ]
+    },
+    {
+      "text": "including",
+      "bbox": [
+        224.6,
+        245.2,
+        279.4,
+        257.2
+      ]
+    },
+    {
+      "text": "Management",
+      "bbox": [
+        224.6,
+        257.3,
+        300.4,
+        269.4
+      ]
+    },
+    {
+      "text": "courses",
+      "bbox": [
+        224.6,
+        269.4,
+        271.3,
+        281.5
+      ]
+    },
+    {
+      "text": "(NS1)",
+      "bbox": [
+        224.6,
+        281.6,
+        261.6,
+        293.7
+      ]
+    },
+    {
+      "text": "300",
+      "bbox": [
+        122.4,
+        297.7,
+        145.0,
+        309.8
+      ]
+    },
+    {
+      "text": "15",
+      "bbox": [
+        188.7,
+        297.7,
+        204.9,
+        309.8
+      ]
+    },
+    {
+      "text": "18",
+      "bbox": [
+        256.6,
+        297.7,
+        272.8,
+        309.8
+      ]
+    },
+    {
+      "text": "3",
+      "bbox": [
+        335.8,
+        297.7,
+        345.7,
+        309.8
+      ]
+    },
+    {
+      "text": "((18*0.8) +(3*0.2))/15",
+      "bbox": [
+        384.0,
+        297.7,
+        508.1,
+        309.8
+      ]
+    },
+    {
+      "text": "CAY",
+      "bbox": [
+        58.1,
+        298.3,
+        81.5,
+        310.4
+      ]
+    },
+    {
+      "text": "=(14.4+0.6)/15=15/15=100%",
+      "bbox": [
+        384.0,
+        310.0,
+        545.4,
+        322.0
+      ]
+    },
+    {
+      "text": "CAYm1",
+      "bbox": [
+        58.2,
+        327.2,
+        97.8,
+        339.3
+      ]
+    },
+    {
+      "text": "300",
+      "bbox": [
+        122.4,
+        327.2,
+        145.0,
+        339.3
+      ]
+    },
+    {
+      "text": "15",
+      "bbox": [
+        188.7,
+        327.2,
+        204.9,
+        339.3
+      ]
+    },
+    {
+      "text": "16",
+      "bbox": [
+        256.6,
+        327.2,
+        272.8,
+        339.3
+      ]
+    },
+    {
+      "text": "2",
+      "bbox": [
+        335.8,
+        327.2,
+        345.7,
+        339.3
+      ]
+    },
+    {
+      "text": "((16*0.8) +(2*0.2))/15",
+      "bbox": [
+        384.0,
+        327.2,
+        508.2,
+        339.3
+      ]
+    },
+    {
+      "text": "=(12.8+0.4)/15=13.2/15=86%",
+      "bbox": [
+        384.0,
+        339.4,
+        549.1,
+        351.4
+      ]
+    },
+    {
+      "text": "CAYm2",
+      "bbox": [
+        58.2,
+        355.6,
+        97.7,
+        367.6
+      ]
+    },
+    {
+      "text": "240",
+      "bbox": [
+        122.4,
+        355.6,
+        145.0,
+        367.6
+      ]
+    },
+    {
+      "text": "12",
+      "bbox": [
+        188.7,
+        355.6,
+        204.9,
+        367.6
+      ]
+    },
+    {
+      "text": "10",
+      "bbox": [
+        256.6,
+        355.6,
+        272.8,
+        367.6
+      ]
+    },
+    {
+      "text": "2",
+      "bbox": [
+        335.8,
+        355.6,
+        345.7,
+        367.6
+      ]
+    },
+    {
+      "text": "((10*0.8) +(2*0.3))/12",
+      "bbox": [
+        384.0,
+        355.6,
+        508.2,
+        367.6
+      ]
+    },
+    {
+      "text": "=(8+0.6)/12=8.6/12=71.67%",
+      "bbox": [
+        384.0,
+        367.7,
+        542.8,
+        379.8
+      ]
+    },
+    {
+      "text": "Average Percentage",
+      "bbox": [
+        259.6,
+        383.8,
+        380.3,
+        399.9
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        108.0,
+        418.7,
+        148.9,
+        430.8
+      ]
+    },
+    {
+      "text": "Ex: If S4=240, the Institute needs a minimum of 2 faculty members in Physics, 2 in",
+      "bbox": [
+        117.0,
+        430.9,
+        543.3,
+        443.0
+      ]
+    },
+    {
+      "text": "Chemistry, and 4 in Mathematics.",
+      "bbox": [
+        117.0,
+        443.1,
+        290.5,
+        455.1
+      ]
+    },
+    {
+      "text": "Ex: If S4=420, the Institute needs a minimum of 4 faculty members in Physics, 4 in",
+      "bbox": [
+        117.0,
+        460.1,
+        543.6,
+        472.2
+      ]
+    },
+    {
+      "text": "Chemistry, and 5 in Mathematics.",
+      "bbox": [
+        117.0,
+        472.2,
+        290.5,
+        484.3
+      ]
+    },
+    {
+      "text": "Ex: If S4=720, the Institute needs a minimum of 6 faculty members in Physics, 6 in",
+      "bbox": [
+        117.0,
+        489.3,
+        543.5,
+        501.3
+      ]
+    },
+    {
+      "text": "Chemistry, and 8 in Mathematics.",
+      "bbox": [
+        117.0,
+        501.4,
+        290.5,
+        513.5
+      ]
+    },
+    {
+      "text": "For intake(S4) is more than 720, an FYSFR of 1:20 shall be maintained",
+      "bbox": [
+        117.0,
+        518.4,
+        543.4,
+        530.5
+      ]
+    },
+    {
+      "text": "approximately.",
+      "bbox": [
+        117.0,
+        530.5,
+        199.5,
+        542.6
+      ]
+    },
+    {
+      "text": "> 90% of faculty members; 05 marks.",
+      "bbox": [
+        117.0,
+        554.9,
+        315.7,
+        567.0
+      ]
+    },
+    {
+      "text": "> 80% to < 90 of faculty members; 04 marks.",
+      "bbox": [
+        117.0,
+        567.0,
+        357.1,
+        579.1
+      ]
+    },
+    {
+      "text": "> 70% to < 80 of faculty members; 03 marks.",
+      "bbox": [
+        117.0,
+        579.2,
+        357.1,
+        591.2
+      ]
+    },
+    {
+      "text": "> 60% to < 70 of faculty members; 02 marks.",
+      "bbox": [
+        117.0,
+        591.3,
+        357.1,
+        603.4
+      ]
+    },
+    {
+      "text": "> 50% to < 60 of faculty members; 01 mark.",
+      "bbox": [
+        117.0,
+        603.5,
+        351.9,
+        615.6
+      ]
+    },
+    {
+      "text": "< 50% of faculty members; 00 mark.",
+      "bbox": [
+        117.0,
+        615.7,
+        310.4,
+        627.7
+      ]
+    },
+    {
+      "text": "9.2.",
+      "bbox": [
+        72.0,
+        640.0,
+        96.3,
+        652.1
+      ]
+    },
+    {
+      "text": "Mentoring System (05)",
+      "bbox": [
+        108.0,
+        640.0,
+        241.9,
+        652.1
+      ]
+    },
+    {
+      "text": "(Type of mentoring: Professional guidance/career advancement/course work specific/",
+      "bbox": [
+        108.0,
+        659.5,
+        543.6,
+        671.5
+      ]
+    },
+    {
+      "text": "laboratory specific/all-round development. Number of faculty mentors: Number of",
+      "bbox": [
+        108.0,
+        671.6,
+        543.2,
+        683.6
+      ]
+    },
+    {
+      "text": "students per mentor: Frequency of meeting:",
+      "bbox": [
+        108.0,
+        683.7,
+        336.5,
+        695.8
+      ]
+    },
+    {
+      "text": "49",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No. 9.1.1: FYSFR details."
+  ],
+  "tables": [
+    {
+      "page": 49,
+      "bbox": [
+        57.1,
+        158.7,
+        554.8,
+        406.1
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Year",
+          "Sanctioned",
+          "No. of",
+          "No. of faculty",
+          "No. of",
+          "Percentage="
+        ],
+        [
+          "",
+          "intake of all",
+          "required",
+          "members in",
+          "faculty",
+          "No. of faculty members"
+        ],
+        [
+          "",
+          "UG",
+          "faculty",
+          "Basic Science",
+          "members in",
+          "((NS1*0.8) +(NS2*0.2))/(No."
+        ],
+        [
+          "",
+          "programs",
+          "(RF4=",
+          "Courses &",
+          "Engineering",
+          "of required faculty (RF4));"
+        ],
+        [
+          "",
+          "(S4)",
+          "S4/20)",
+          "Humanities",
+          "Science",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "and Social",
+          "Courses",
+          "Percentage=((NS1*0.8)"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Sciences",
+          "(NS2)",
+          "+(NS2*0.2))/RF"
+        ],
+        [
+          "",
+          "",
+          "",
+          "including",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Management",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "courses",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "(NS1)",
+          "",
+          ""
+        ],
+        [
+          "CAY",
+          "300",
+          "15",
+          "18",
+          "3",
+          "((18*0.8) +(3*0.2))/15 =(14.4+0.6)/15=15/15=100%"
+        ],
+        [
+          "CAYm1",
+          "300",
+          "15",
+          "16",
+          "2",
+          "((16*0.8) +(2*0.2))/15 =(12.8+0.4)/15=13.2/15=86%"
+        ],
+        [
+          "CAYm2",
+          "240",
+          "12",
+          "10",
+          "2",
+          "((10*0.8) +(2*0.3))/12 =(8+0.6)/12=8.6/12=71.67%"
+        ],
+        [
+          "Average Percentage",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 49,
+      "bbox": [
+        24.0,
+        133.3,
+        588.0,
+        414.7
+      ],
+      "caption": "Table No. 9.1.1: FYSFR details.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

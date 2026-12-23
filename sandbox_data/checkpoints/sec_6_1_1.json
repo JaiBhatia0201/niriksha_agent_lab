@@ -1,0 +1,238 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1.1",
+      "parent_code": "6.1",
+      "title": "Memberships in Profession Societies at National/International Levels",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        39
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of faculty members who have active recognized professional memberships and their positions and contributions to professional societies during the assessment period.",
+        "expected_evidence_artifacts": [
+          "Faculty membership certificates / membership cards for professional societies at national and international levels",
+          "List of faculty members with society name, grade/level and position held",
+          "Evidence of active membership and contributions to professional societies during assessment period"
+        ],
+        "mandatory_dimensions": [
+          "Name of the faculty member",
+          "Name of the professional society/body at national and international level",
+          "Grade/level/position held in the society",
+          "Active recognized professional membership status",
+          "Contributions to professional societies during assessment period"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "assessment period (CAYm1-CAYm3 / CAY)",
+        "scope_and_exclusion_rules": [
+          "Only faculty members with active recognized professional memberships",
+          "Only professional societies/bodies at national and international levels",
+          "Only memberships, positions and contributions during the assessment period"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.1.1.1",
+          "caption": "Table No. 6.1.1.1: List of faculty members and their memberships.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            39
+          ],
+          "bbox": [
+            72.3,
+            196.8,
+            539.8,
+            280.1
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Faculty",
+              "Name of the Professional Society /Body at National and International Level",
+              "Name of the Grade/ Level/Position"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Faculty",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Name of the Professional Society /Body at National and International Level",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Name of the Grade/ Level/Position",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "each faculty member with active recognized professional membership"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.1.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 39
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 39:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.3, 196.8, 539.8, 280.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Name of the Faculty\", \"\", \"Name of the Professional\", \"\", \"Name of the ",
+              "duration_ms": 3.25,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 39,
+                "bbox": [
+                  60.0,
+                  170.0,
+                  550.0,
+                  290.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 39 (bbox=[60.0, 170.0, 550.0, 290.0], 28440 bytes). Inspect visually.",
+              "duration_ms": 47.67,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of faculty members who have active recognized professional memberships and their positions and contributions to professional societies during the assessment period.",
+                    "expected_evidence_artifacts": [
+                      "Faculty membership certificates / membership cards for professional societies at national and international levels",
+                      "List of faculty members with society name, grade/level and position held",
+                      "Evidence of active membership and contributions to professional societies during assessment period"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the faculty member",
+                      "Name of the professional society/body at national and international level",
+                      "Grade/level/position held in the society",
+                      "Active recognized professional membership status",
+                      "Contributions to professional societies during assessment period"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "assessment period (CAYm1-CAYm3 / CAY)",
+                    "scope_and_exclusion_rules": [
+                      "Only faculty members with active recognized professional memberships",
+                      "Only professional societies/bodies at national and international levels",
+                      "Only memberships, positions and contributions during the assessment period"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.1.1.1",
+                      "caption": "Table No. 6.1.1.1: List of faculty members and their memberships.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        39
+                      ],
+                      "bbox": [
+                        72.3,
+                        196.8,
+                        539.8,
+                        280.1
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Faculty",
+                          "Name of the Professional Society /Body at National and International Level",
+                          "Name of the Grade/ Level/Position"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "each faculty member with active recognized professional membership"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 16164.68,
+          "prompt_tokens": 12301,
+          "completion_tokens": 902
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 12301,
+      "total_completion_tokens": 902,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

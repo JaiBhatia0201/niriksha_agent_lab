@@ -1,0 +1,483 @@
+{
+  "page_number": 3,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n3 \n \nNATIONAL BOARD OF ACCREDITATION \nPART A: Institutional Information \n \n1. \nName and Address of the Institution: \n \n2. \nType of the Institution: (Tick the applicable choice) \n \nInstitute of National Importance  \n \nDeemed to be University \n \nUniversity \n \nAutonomous \n \nNon-Autonomous (Affiliated) \n \nAny Other (Please specify*) \n \n*Provide Details: ___________________________________________ \n \n \n \nNote:  \n❖ In case of Autonomous Institute/Deemed University, mention the year of \ngrant of status by the authority. In case of autonomous institution, mention \nalso the duration of status.   \n❖ In case of University Constituent Institution, please indicate the academic \nautonomy status of the Institution as defined in 12th Plan guidelines of UGC. \nInstitute should apply for Tier 1 only when fully academically autonomous. \n \n \n3. \nYear of Establishment of the Institution: \n \n4. \nOwnership Status: (Tick the applicable choice) \n \nCentral Government   \n \nState Government  \n \nGrant-in-Aid \n \nSelf-financing Trust \n \nAny Other (Please specify*) \n \n*Provide Details: ____________________________________________ \n \n5. \nName and Address of the Affiliating University (if any):  \n \n6. \nOther Academic Institutions Run by Trust/Society/etc., if any: \n \nTable No. A6: List of all Institutions running under the same trust/society. \nS. N. Name of the Institution(s) Year of Establishment \nPrograms of \nStudy \nLocation \n 1 \n.. \n.. \n.. \n.. \n… \n \n \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "PART A: Institutional Information",
+      "bbox": [
+        183.2,
+        70.0,
+        414.7,
+        84.6
+      ]
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        72.0,
+        98.3,
+        85.1,
+        110.4
+      ]
+    },
+    {
+      "text": "Name and Address of the Institution:",
+      "bbox": [
+        108.0,
+        98.3,
+        320.2,
+        110.3
+      ]
+    },
+    {
+      "text": "2.",
+      "bbox": [
+        72.0,
+        122.6,
+        85.1,
+        134.7
+      ]
+    },
+    {
+      "text": "Type of the Institution: (Tick the applicable choice)",
+      "bbox": [
+        108.0,
+        122.6,
+        400.8,
+        134.7
+      ]
+    },
+    {
+      "text": "Institute of National Importance",
+      "bbox": [
+        131.8,
+        146.9,
+        295.7,
+        158.9
+      ]
+    },
+    {
+      "text": "Deemed to be University",
+      "bbox": [
+        131.8,
+        171.2,
+        258.6,
+        183.3
+      ]
+    },
+    {
+      "text": "University",
+      "bbox": [
+        131.8,
+        195.5,
+        184.6,
+        207.5
+      ]
+    },
+    {
+      "text": "Autonomous",
+      "bbox": [
+        131.8,
+        219.8,
+        198.2,
+        231.9
+      ]
+    },
+    {
+      "text": "Non-Autonomous (Affiliated)",
+      "bbox": [
+        131.8,
+        244.1,
+        279.4,
+        256.2
+      ]
+    },
+    {
+      "text": "Any Other (Please specify*)",
+      "bbox": [
+        131.8,
+        268.4,
+        275.4,
+        280.5
+      ]
+    },
+    {
+      "text": "*Provide Details: ___________________________________________",
+      "bbox": [
+        132.0,
+        292.8,
+        530.3,
+        304.9
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        112.6,
+        312.2,
+        150.6,
+        324.3
+      ]
+    },
+    {
+      "text": "❖ In case of Autonomous Institute/Deemed University, mention the year of",
+      "bbox": [
+        135.0,
+        324.4,
+        543.3,
+        336.5
+      ]
+    },
+    {
+      "text": "grant of status by the authority. In case of autonomous institution, mention",
+      "bbox": [
+        153.0,
+        336.5,
+        543.3,
+        348.6
+      ]
+    },
+    {
+      "text": "also the duration of status.",
+      "bbox": [
+        153.0,
+        348.6,
+        299.7,
+        360.7
+      ]
+    },
+    {
+      "text": "❖ In case of University Constituent Institution, please indicate the academic",
+      "bbox": [
+        135.0,
+        360.8,
+        543.2,
+        372.9
+      ]
+    },
+    {
+      "text": "autonomy status of the Institution as defined in 12th Plan guidelines of UGC.",
+      "bbox": [
+        153.0,
+        373.0,
+        543.5,
+        385.0
+      ]
+    },
+    {
+      "text": "Institute should apply for Tier 1 only when fully academically autonomous.",
+      "bbox": [
+        153.0,
+        385.1,
+        533.1,
+        397.2
+      ]
+    },
+    {
+      "text": "3.",
+      "bbox": [
+        72.0,
+        404.5,
+        85.1,
+        416.6
+      ]
+    },
+    {
+      "text": "Year of Establishment of the Institution:",
+      "bbox": [
+        108.0,
+        404.5,
+        338.3,
+        416.6
+      ]
+    },
+    {
+      "text": "4.",
+      "bbox": [
+        72.0,
+        421.6,
+        85.1,
+        433.7
+      ]
+    },
+    {
+      "text": "Ownership Status: (Tick the applicable choice)",
+      "bbox": [
+        108.0,
+        421.6,
+        373.8,
+        433.7
+      ]
+    },
+    {
+      "text": "Central Government",
+      "bbox": [
+        131.8,
+        445.9,
+        244.4,
+        458.0
+      ]
+    },
+    {
+      "text": "State Government",
+      "bbox": [
+        132.0,
+        470.2,
+        231.6,
+        482.3
+      ]
+    },
+    {
+      "text": "Grant-in-Aid",
+      "bbox": [
+        132.0,
+        494.5,
+        197.8,
+        506.6
+      ]
+    },
+    {
+      "text": "Self-financing Trust",
+      "bbox": [
+        132.0,
+        518.8,
+        231.0,
+        530.9
+      ]
+    },
+    {
+      "text": "Any Other (Please specify*)",
+      "bbox": [
+        132.0,
+        543.1,
+        275.4,
+        555.2
+      ]
+    },
+    {
+      "text": "*Provide Details: ____________________________________________",
+      "bbox": [
+        131.3,
+        567.4,
+        536.9,
+        579.5
+      ]
+    },
+    {
+      "text": "5.",
+      "bbox": [
+        72.0,
+        591.8,
+        85.1,
+        603.9
+      ]
+    },
+    {
+      "text": "Name and Address of the Affiliating University (if any):",
+      "bbox": [
+        108.0,
+        591.8,
+        424.6,
+        603.8
+      ]
+    },
+    {
+      "text": "6.",
+      "bbox": [
+        72.0,
+        611.2,
+        85.1,
+        623.3
+      ]
+    },
+    {
+      "text": "Other Academic Institutions Run by Trust/Society/etc., if any:",
+      "bbox": [
+        108.0,
+        611.2,
+        462.3,
+        623.3
+      ]
+    },
+    {
+      "text": "Table No. A6: List of all Institutions running under the same trust/society.",
+      "bbox": [
+        116.9,
+        635.0,
+        498.6,
+        647.0
+      ]
+    },
+    {
+      "text": "S. N. Name of the Institution(s) Year of Establishment",
+      "bbox": [
+        72.5,
+        647.7,
+        390.4,
+        659.8
+      ]
+    },
+    {
+      "text": "Programs of",
+      "bbox": [
+        400.3,
+        647.7,
+        472.2,
+        659.8
+      ]
+    },
+    {
+      "text": "Location",
+      "bbox": [
+        481.3,
+        647.7,
+        532.5,
+        659.8
+      ]
+    },
+    {
+      "text": "Study",
+      "bbox": [
+        400.3,
+        659.8,
+        436.0,
+        671.9
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        75.9,
+        672.4,
+        89.8,
+        684.5
+      ]
+    },
+    {
+      "text": "..",
+      "bbox": [
+        182.4,
+        672.4,
+        193.3,
+        684.5
+      ]
+    },
+    {
+      "text": "..",
+      "bbox": [
+        326.0,
+        672.4,
+        336.8,
+        684.5
+      ]
+    },
+    {
+      "text": "..",
+      "bbox": [
+        433.7,
+        672.4,
+        444.5,
+        684.5
+      ]
+    },
+    {
+      "text": "..",
+      "bbox": [
+        505.5,
+        672.4,
+        516.4,
+        684.5
+      ]
+    },
+    {
+      "text": "…",
+      "bbox": [
+        75.9,
+        692.7,
+        89.8,
+        704.8
+      ]
+    },
+    {
+      "text": "3",
+      "bbox": [
+        303.3,
+        731.4,
+        311.3,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No. A6: List of all Institutions running under the same trust/society."
+  ],
+  "tables": [
+    {
+      "page": 3,
+      "bbox": [
+        72.2,
+        647.5,
+        539.9,
+        710.9
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "S. N.",
+          "Name of the Institution(s)",
+          "Year of Establishment",
+          "Programs of",
+          "Location"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Study",
+          ""
+        ],
+        [
+          "1",
+          "..",
+          "..",
+          "..",
+          ".."
+        ],
+        [
+          "…",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 3,
+      "bbox": [
+        24.0,
+        629.0,
+        588.0,
+        768.0
+      ],
+      "caption": "Table No. A6: List of all Institutions running under the same trust/society.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

@@ -1,0 +1,118 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.5",
+      "parent_code": "9",
+      "title": "Start-up and Entrepreneurship Activities",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        50
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Describe initiatives, facilities created/utilization and their effectiveness in encouraging students for innovation, entrepreneurship, incubation and start-up, and provide list of beneficiaries.",
+        "expected_evidence_artifacts": [
+          "Institutional narrative describing start-up and entrepreneurship initiatives",
+          "Records of facilities created for innovation, entrepreneurship, incubation and start-up",
+          "Utilization records for incubation/start-up facilities",
+          "Evidence of effectiveness in encouraging students",
+          "List of beneficiaries of start-up and entrepreneurship activities"
+        ],
+        "mandatory_dimensions": [
+          "Initiatives for innovation, entrepreneurship, incubation and start-up",
+          "Facilities created",
+          "Utilization of facilities",
+          "Effectiveness in encouraging students for innovation, entrepreneurship, incubation and start-up",
+          "List of beneficiaries"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Describe initiatives, facilities created/utilization and their effectiveness in encouraging students for innovation, entrepreneurship, incubation and start-up, and provide list of beneficiaries.",
+                    "expected_evidence_artifacts": [
+                      "Institutional narrative describing start-up and entrepreneurship initiatives",
+                      "Records of facilities created for innovation, entrepreneurship, incubation and start-up",
+                      "Utilization records for incubation/start-up facilities",
+                      "Evidence of effectiveness in encouraging students",
+                      "List of beneficiaries of start-up and entrepreneurship activities"
+                    ],
+                    "mandatory_dimensions": [
+                      "Initiatives for innovation, entrepreneurship, incubation and start-up",
+                      "Facilities created",
+                      "Utilization of facilities",
+                      "Effectiveness in encouraging students for innovation, entrepreneurship, incubation and start-up",
+                      "List of beneficiaries"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 11163.6,
+          "prompt_tokens": 2720,
+          "completion_tokens": 414
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2720,
+      "total_completion_tokens": 414,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

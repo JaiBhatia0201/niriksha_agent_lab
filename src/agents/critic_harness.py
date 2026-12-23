@@ -1,13 +1,14 @@
 """Outer Loop (2. OBSERVE & 3. DECIDE): Deterministic Python Invariants + Independent Multimodal Critic."""
 from __future__ import annotations
 
+import ast
 import json
 import re
 from pydantic import BaseModel, Field
 
 from src.agents.scout import SectionWindow
 from src.contracts.eligibility import EligibilityGateRule
-from src.contracts.section import SectionRequirementContract
+from src.contracts.section import CompiledFormulaSpec, SectionRequirementContract, WorkedExampleTest
 from src.contracts.traces import OuterLoopFeedback, SectionExecutionTrace
 from src.gateway.runpod_client import AgentLLMProtocol
 from src.tools.math_sandbox import MathEvalError, run_worked_example, validate_formula_ast
@@ -15,6 +16,39 @@ from src.tools.quote_verifier import verify_quote_on_pages
 from src.tools.workbench import AgentToolWorkbench
 
 _DUMMY_EVIDENCE_RE = re.compile(r"^sec_[a-z0-9_]+_evidence$|^academic_audit_record$", re.IGNORECASE)
+_BUILTIN_NAMES = {"min", "max", "round", "abs", "sum", "avg", "True", "False"}
+
+
+def _formula_variables(expression: str) -> set[str]:
+    try:
+        tree = ast.parse(expression, mode="eval")
+    except SyntaxError:
+        return set()
+    return {node.id for node in ast.walk(tree) if isinstance(node, ast.Name) and node.id not in _BUILTIN_NAMES}
+
+
+def _evaluate_example_against_formulas(
+    formulas: list[CompiledFormulaSpec],
+    ex: WorkedExampleTest,
+) -> tuple[CompiledFormulaSpec, WorkedExampleTest]:
+    """Match each worked example to its own formula (by target_symbol or matching input variables)."""
+    if ex.formula_target:
+        for f in formulas:
+            if f.target_symbol == ex.formula_target:
+                return f, run_worked_example(f, ex)
+
+    input_keys = set(ex.inputs.keys())
+    compatible = [f for f in formulas if (vars_ := _formula_variables(f.expression)) and vars_.issubset(input_keys)]
+    candidates = compatible or formulas
+
+    best_pair: tuple[CompiledFormulaSpec, WorkedExampleTest] | None = None
+    for f in candidates:
+        tested = run_worked_example(f, ex)
+        if tested.passed:
+            return f, tested
+        if best_pair is None:
+            best_pair = (f, tested)
+    return best_pair or (formulas[-1], run_worked_example(formulas[-1], ex))
 
 
 class _CriticReviewWire(BaseModel):
@@ -87,14 +121,13 @@ def run_deterministic_goal_checks(
             suggest("test_formula_python")
 
     if candidate.math.worked_example_tests and candidate.math.formulas:
-        primary_formula = candidate.math.formulas[-1]
         updated_examples = []
         for ex in candidate.math.worked_example_tests:
-            tested = run_worked_example(primary_formula, ex)
+            matched_formula, tested = _evaluate_example_against_formulas(candidate.math.formulas, ex)
             updated_examples.append(tested)
             if not tested.passed:
                 errors.append(
-                    f"Worked example '{ex.label}' FAILED against formula '{primary_formula.expression}': "
+                    f"Worked example '{ex.label}' FAILED against formula '{matched_formula.target_symbol} = {matched_formula.expression}': "
                     f"computed={tested.computed_output} vs expected={ex.expected_output}. "
                     "Inspect visual 2D fractions, caps, or floor overrides!"
                 )

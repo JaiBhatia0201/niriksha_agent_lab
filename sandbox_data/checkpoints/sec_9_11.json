@@ -1,0 +1,140 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.11",
+      "parent_code": "9",
+      "title": "Initiatives and Implementation of Sustainable Development Goals (SDGs)",
+      "scope": "INSTITUTION",
+      "marks": 10.0,
+      "source_pages": [
+        53
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Document initiatives taken and implemented towards SDG implementation, specifically green energy, waste management, water preservation, net zero, quality education, reuse, recycle and less use of renewables, with evidence of implementation.",
+        "expected_evidence_artifacts": [
+          "SDG initiative/project documentation for green energy, waste management, water preservation, net zero, quality education, reuse and recycle",
+          "Records of projects assigned for SDG implementation",
+          "R&D activity reports linked to SDGs",
+          "Entrepreneurial activity records linked to SDGs",
+          "Outreach program records linked to SDGs",
+          "Implementation evidence (photos, reports, outcomes) for each initiative"
+        ],
+        "mandatory_dimensions": [
+          "Green energy initiatives",
+          "Waste management initiatives",
+          "Water preservation initiatives",
+          "Net zero initiatives",
+          "Quality education initiatives",
+          "Reuse initiatives",
+          "Recycle initiatives",
+          "Less use of renewables / reduced use initiatives",
+          "Projects assigned",
+          "R&D activities",
+          "Entrepreneurial activities",
+          "Outreach programs"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Evidence must show implementation, not only plans or intentions",
+          "Initiatives must be specifically towards SDG implementation in the listed thematic areas"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.11",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Document initiatives taken and implemented towards SDG implementation, specifically green energy, waste management, water preservation, net zero, quality education, reuse, recycle and less use of renewables, with evidence of implementation.",
+                    "expected_evidence_artifacts": [
+                      "SDG initiative/project documentation for green energy, waste management, water preservation, net zero, quality education, reuse and recycle",
+                      "Records of projects assigned for SDG implementation",
+                      "R&D activity reports linked to SDGs",
+                      "Entrepreneurial activity records linked to SDGs",
+                      "Outreach program records linked to SDGs",
+                      "Implementation evidence (photos, reports, outcomes) for each initiative"
+                    ],
+                    "mandatory_dimensions": [
+                      "Green energy initiatives",
+                      "Waste management initiatives",
+                      "Water preservation initiatives",
+                      "Net zero initiatives",
+                      "Quality education initiatives",
+                      "Reuse initiatives",
+                      "Recycle initiatives",
+                      "Less use of renewables / reduced use initiatives",
+                      "Projects assigned",
+                      "R&D activities",
+                      "Entrepreneurial activities",
+                      "Outreach programs"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Evidence must show implementation, not only plans or intentions",
+                      "Initiatives must be specifically towards SDG implementation in the listed thematic areas"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 7873.83,
+          "prompt_tokens": 2760,
+          "completion_tokens": 419
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2760,
+      "total_completion_tokens": 419,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

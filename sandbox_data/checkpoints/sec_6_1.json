@@ -1,0 +1,106 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1",
+      "parent_code": "6",
+      "title": "Professional Development Activities",
+      "scope": "INSTITUTION",
+      "marks": 60.0,
+      "source_pages": [
+        39
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Parent summary heading for Professional Development Activities worth 60 marks; child sub-sections own their own tables, formulas and evidence, so this section provides only high-level summary intent and does not duplicate child requirements.",
+        "expected_evidence_artifacts": [
+          "Child sub-section evidence for professional development activities under 6.1 (as specified in those sub-sections)"
+        ],
+        "mandatory_dimensions": [
+          "Professional development activities as detailed in child sub-sections of 6.1"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Do not duplicate child sub-section tables or formulas at this parent level"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 60.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Parent summary heading for Professional Development Activities worth 60 marks; child sub-sections own their own tables, formulas and evidence, so this section provides only high-level summary intent and does not duplicate child requirements.",
+                    "expected_evidence_artifacts": [
+                      "Child sub-section evidence for professional development activities under 6.1 (as specified in those sub-sections)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Professional development activities as detailed in child sub-sections of 6.1"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Do not duplicate child sub-section tables or formulas at this parent level"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 5416.61,
+          "prompt_tokens": 2716,
+          "completion_tokens": 309
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2716,
+      "total_completion_tokens": 309,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

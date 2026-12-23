@@ -1,0 +1,333 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "A.1",
+      "parent_code": "PART_A",
+      "title": "Name and Address of the Institution",
+      "scope": "INSTITUTION",
+      "marks": null,
+      "source_pages": [
+        3
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Identify the institution by name, address, type, establishment year, ownership, affiliating university and other institutions run by the same trust/society.",
+        "expected_evidence_artifacts": [
+          "Institution name and postal address as printed on official letterhead / affiliation records",
+          "Trust/society registration and list of institutions under it for Table A6",
+          "Affiliating university name and address document if affiliated",
+          "Grant of autonomous / deemed university status document with year and duration where applicable"
+        ],
+        "mandatory_dimensions": [
+          "Name and Address of the Institution",
+          "Type of the Institution (Institute of National Importance / Deemed to be University / University / Autonomous / Non-Autonomous (Affiliated) / Any Other with details)",
+          "Year of Establishment",
+          "Ownership Status (Central Government / State Government / Grant-in-Aid / Self-financing Trust / Any Other with details)",
+          "Name and Address of the Affiliating University (if any)",
+          "Other Academic Institutions Run by Trust/Society - Table No. A6: Name, Year of Establishment, Programs of Study, Location"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "In case of Autonomous Institute/Deemed University, mention the year of grant of status by the authority; in case of autonomous institution, mention also the duration of status",
+          "In case of University Constituent Institution, indicate academic autonomy status as defined in 12th Plan guidelines of UGC; Institute should apply for Tier 1 only when fully academically autonomous",
+          "Affiliating University details only if any (affiliated institution)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "A6",
+          "caption": "Table No. A6: List of all Institutions running under the same trust/society.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            3
+          ],
+          "bbox": [
+            72.2,
+            647.5,
+            539.9,
+            710.9
+          ],
+          "header_rows": [
+            [
+              "S. N.",
+              "Name of the Institution(s)",
+              "Year of Establishment",
+              "Programs of Study",
+              "Location"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S. N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Institution(s)",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Year of Establishment",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "Programs of Study",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Location",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "Each institution running under the same trust/society"
+          }
+        },
+        {
+          "table_id": "A1_FORM",
+          "caption": "Part A: Institutional Information - Items 1 to 5 (structured form fields)",
+          "archetype": "structured_form_fields",
+          "page_span": [
+            3
+          ],
+          "bbox": null,
+          "header_rows": [
+            [
+              "Field",
+              "Response"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Field",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Response",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [
+            "1. Name and Address of the Institution",
+            "2. Type of the Institution",
+            "3. Year of Establishment of the Institution",
+            "4. Ownership Status",
+            "5. Name and Address of the Affiliating University (if any)"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "A.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 3
+              },
+              "result_summary": "Page 3 (612x792pt) | Captions: Table No. A6: List of all Institutions running under the same trust/society. | Math signal: True\n \n \n3 \n \nNATIONAL BOARD OF ACCREDITATION \nPART A: Institutional Information \n \n1. \nName and Address of the Insti",
+              "duration_ms": 1.28,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 3
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 3:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 647.5, 539.9, 710.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S. N.\", \"Name of the Institution(s)\", \"Year of Establishment\", \"Programs of\", \"L",
+              "duration_ms": 3.23,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 3,
+                "bbox": [
+                  24.0,
+                  629.0,
+                  588.0,
+                  768.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 3 (bbox=[24.0, 629.0, 588.0, 768.0], 70997 bytes). Inspect visually.",
+              "duration_ms": 205.44,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Identify the institution by name, address, type, establishment year, ownership, affiliating university and other institutions run by the same trust/society.",
+                    "expected_evidence_artifacts": [
+                      "Institution name and postal address as printed on official letterhead / affiliation records",
+                      "Trust/society registration and list of institutions under it for Table A6",
+                      "Affiliating university name and address document if affiliated",
+                      "Grant of autonomous / deemed university status document with year and duration where applicable"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name and Address of the Institution",
+                      "Type of the Institution (Institute of National Importance / Deemed to be University / University / Autonomous / Non-Autonomous (Affiliated) / Any Other with details)",
+                      "Year of Establishment",
+                      "Ownership Status (Central Government / State Government / Grant-in-Aid / Self-financing Trust / Any Other with details)",
+                      "Name and Address of the Affiliating University (if any)",
+                      "Other Academic Institutions Run by Trust/Society - Table No. A6: Name, Year of Establishment, Programs of Study, Location"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "In case of Autonomous Institute/Deemed University, mention the year of grant of status by the authority; in case of autonomous institution, mention also the duration of status",
+                      "In case of University Constituent Institution, indicate academic autonomy status as defined in 12th Plan guidelines of UGC; Institute should apply for Tier 1 only when fully academically autonomous",
+                      "Affiliating University details only if any (affiliated institution)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "A6",
+                      "caption": "Table No. A6: List of all Institutions running under the same trust/society.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        3
+                      ],
+                      "bbox": [
+                        72.2,
+                        647.5,
+                        539.9,
+                        710.9
+                      ],
+                      "header_rows": [
+                        [
+                          "S. N.",
+                          "Name of the Institution(s)",
+                          "Year of Establishment",
+                          "Programs of Study",
+                          "Location"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "int",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "Each institution running under the same trust/society"
+                      }
+                    },
+                    {
+                      "table_id": "A1_FORM",
+                      "caption": "Part A: Institutional Information - Items 1 to 5 (structured form fields)",
+                      "archetype": "structured_form_fields",
+                      "page_span": [
+                        3
+                      ],
+                      "bbox": null,
+                      "header_rows": [
+                        [
+                          "Field",
+                          "Response"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [
+                        "1. Name and Address of the Institution",
+                        "2. Type of the Institution",
+                        "3. Year of Establishment of the Institution",
+                        "4. Ownership Status",
+                        "5. Name and Address of the Affiliating University (if any)"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 34335.1,
+          "prompt_tokens": 15280,
+          "completion_tokens": 1573
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 15280,
+      "total_completion_tokens": 1573,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

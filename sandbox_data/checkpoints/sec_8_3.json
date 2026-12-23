@@ -1,0 +1,221 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "8.3",
+      "parent_code": "8",
+      "title": "Improvement in Faculty Qualification/Contribution",
+      "scope": "DEPARTMENT",
+      "marks": 15.0,
+      "source_pages": [
+        48
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Assess improvement in faculty qualification and publications with respect to the Department over the three years preceding CAY.",
+        "expected_evidence_artifacts": [
+          "Department faculty list with Ph.D. degree status for CAYm1, CAYm2 and CAYm3",
+          "List/records of publications in peer-reviewed journals by department faculty for CAYm1, CAYm2 and CAYm3",
+          "List/records of conference publications by department faculty for CAYm1, CAYm2 and CAYm3"
+        ],
+        "mandatory_dimensions": [
+          "No. of faculty members with Ph.D. degree",
+          "No. of publications in peer reviewed journals",
+          "No. of publications in conferences"
+        ],
+        "entity_grain": "DEPARTMENT",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Assessment is based on improvement in qualification and publications with respect to the Department"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "8.3.1",
+          "caption": "Table No.8.3.1: Improvement in qualification and publications",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            48
+          ],
+          "bbox": [
+            103.6,
+            431.4,
+            539.9,
+            529.9
+          ],
+          "header_rows": [
+            [
+              "Item",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAYm1",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "CAYm2",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "CAYm3",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "No. of faculty members with Ph.D. degree",
+            "No. of publications in peer reviewed journals",
+            "No. of publications in conferences"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "8.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 48
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 48:\n[{\"detector\": \"pymupdf\", \"bbox\": [103.6, 431.4, 539.9, 529.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Item\", \"CAYm1\", \"CAYm2\", \"CAYm3\"], [\"No. of faculty members with Ph.D. degree\"",
+              "duration_ms": 1.99,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Assess improvement in faculty qualification and publications with respect to the Department over the three years preceding CAY.",
+                    "expected_evidence_artifacts": [
+                      "Department faculty list with Ph.D. degree status for CAYm1, CAYm2 and CAYm3",
+                      "List/records of publications in peer-reviewed journals by department faculty for CAYm1, CAYm2 and CAYm3",
+                      "List/records of conference publications by department faculty for CAYm1, CAYm2 and CAYm3"
+                    ],
+                    "mandatory_dimensions": [
+                      "No. of faculty members with Ph.D. degree",
+                      "No. of publications in peer reviewed journals",
+                      "No. of publications in conferences"
+                    ],
+                    "entity_grain": "DEPARTMENT",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Assessment is based on improvement in qualification and publications with respect to the Department"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "8.3.1",
+                      "caption": "Table No.8.3.1: Improvement in qualification and publications",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        48
+                      ],
+                      "bbox": [
+                        103.6,
+                        431.4,
+                        539.9,
+                        529.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Item",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "No. of faculty members with Ph.D. degree",
+                        "No. of publications in peer reviewed journals",
+                        "No. of publications in conferences"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.04,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 15858.47,
+          "prompt_tokens": 8035,
+          "completion_tokens": 813
+        }
+      ],
+      "llm_calls_made": 3,
+      "total_prompt_tokens": 8035,
+      "total_completion_tokens": 813,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

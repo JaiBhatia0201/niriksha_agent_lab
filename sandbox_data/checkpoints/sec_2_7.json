@@ -1,0 +1,124 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "2.7",
+      "parent_code": "2",
+      "title": "Solving Complex Engineering Problems Incorporating Sustainability Goals",
+      "scope": "PROGRAM",
+      "marks": 20.0,
+      "source_pages": [
+        14
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of core courses, mini projects, integrated design projects, capstone projects, hackathons and other activity-based learning towards solving complex engineering problems targeting relevant SDGs, incorporating sustainability goals.",
+        "expected_evidence_artifacts": [
+          "Course syllabi / course files for core courses with Project-based learning and problem-based learning",
+          "Records of mini projects, integrated design projects and capstone projects",
+          "Records of hackathons and other activity-based learning activities",
+          "Documentation mapping activities/projects to relevant SDGs and sustainability goals"
+        ],
+        "mandatory_dimensions": [
+          "Core courses (Project based learning, problem-based learning)",
+          "Mini projects",
+          "Integrated design projects",
+          "Capstone projects",
+          "Hackathon or any other activity-based learning",
+          "Solving complex engineering problems",
+          "Targeting relevant SDGs / sustainability goals"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Only activities towards solving complex engineering problems targeting relevant SDGs / sustainability goals"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "2.7",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 20.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of core courses, mini projects, integrated design projects, capstone projects, hackathons and other activity-based learning towards solving complex engineering problems targeting relevant SDGs, incorporating sustainability goals.",
+                    "expected_evidence_artifacts": [
+                      "Course syllabi / course files for core courses with Project-based learning and problem-based learning",
+                      "Records of mini projects, integrated design projects and capstone projects",
+                      "Records of hackathons and other activity-based learning activities",
+                      "Documentation mapping activities/projects to relevant SDGs and sustainability goals"
+                    ],
+                    "mandatory_dimensions": [
+                      "Core courses (Project based learning, problem-based learning)",
+                      "Mini projects",
+                      "Integrated design projects",
+                      "Capstone projects",
+                      "Hackathon or any other activity-based learning",
+                      "Solving complex engineering problems",
+                      "Targeting relevant SDGs / sustainability goals"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Only activities towards solving complex engineering problems targeting relevant SDGs / sustainability goals"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 4286.93,
+          "prompt_tokens": 2738,
+          "completion_tokens": 369
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2738,
+      "total_completion_tokens": 369,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

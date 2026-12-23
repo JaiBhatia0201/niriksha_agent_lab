@@ -1,0 +1,120 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.2.4",
+      "parent_code": "1.2",
+      "title": "Strategies for Education Reforms",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        11
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Brief explanation of plans to implement and map activities in curriculum design with multidisciplinary and interdisciplinary programs, establishment of academic bank of credits system, APAAR etc.",
+        "expected_evidence_artifacts": [
+          "Institutional plan / document mapping curriculum design activities for multidisciplinary and interdisciplinary programs",
+          "Academic Bank of Credits (ABC) implementation plan / enrolment and credit transfer records",
+          "APAAR (Academic Performance and Achievement Record) implementation plan / student record linkage documentation",
+          "Mapped activities / timeline linking reforms to curriculum design"
+        ],
+        "mandatory_dimensions": [
+          "Plans to implement curriculum design with multidisciplinary programs",
+          "Plans to implement curriculum design with interdisciplinary programs",
+          "Establishment of Academic Bank of Credits (ABC) system",
+          "APAAR implementation",
+          "Mapping of activities to curriculum design"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Brief explanation only - plans and mapped activities, not outcome data or outcome tables"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.2.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Brief explanation of plans to implement and map activities in curriculum design with multidisciplinary and interdisciplinary programs, establishment of academic bank of credits system, APAAR etc.",
+                    "expected_evidence_artifacts": [
+                      "Institutional plan / document mapping curriculum design activities for multidisciplinary and interdisciplinary programs",
+                      "Academic Bank of Credits (ABC) implementation plan / enrolment and credit transfer records",
+                      "APAAR (Academic Performance and Achievement Record) implementation plan / student record linkage documentation",
+                      "Mapped activities / timeline linking reforms to curriculum design"
+                    ],
+                    "mandatory_dimensions": [
+                      "Plans to implement curriculum design with multidisciplinary programs",
+                      "Plans to implement curriculum design with interdisciplinary programs",
+                      "Establishment of Academic Bank of Credits (ABC) system",
+                      "APAAR implementation",
+                      "Mapping of activities to curriculum design"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Brief explanation only - plans and mapped activities, not outcome data or outcome tables"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.07,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 12022.2,
+          "prompt_tokens": 2724,
+          "completion_tokens": 535
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2724,
+      "total_completion_tokens": 535,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

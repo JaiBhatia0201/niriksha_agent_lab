@@ -1,0 +1,452 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.7",
+      "parent_code": "9",
+      "title": "Budget Allocation, Utilization, and Public Accounting at Institute Level",
+      "scope": "INSTITUTION",
+      "marks": 12.0,
+      "source_pages": [
+        51,
+        52
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide summary of financial year's budget and actual expenditure incurred exclusively for the institution for CFYm1, CFYm2 and CFYm3, with public accounting via audited records on the Institute website and BoG/GB/GC-approved budgets.",
+        "expected_evidence_artifacts": [
+          "Audited financial statements / audited records exclusively for the Institute for CFYm1, CFYm2 and CFYm3",
+          "Approved budget documents signed by Institute BoG/GB/GC before start of financial year",
+          "Institute website uploads of audited statements for CFYm2 and CFYm3",
+          "Table 9.7.1 summary sheets for CFYm1, CFYm2 and CFYm3 showing income sources, actual expenditure, total students and expenditure per student",
+          "Table 9.7.2 budget vs actual expenditure breakdown by head for CFY, CFYm1, CFYm2 and CFYm3"
+        ],
+        "mandatory_dimensions": [
+          "Total Income in CFYm1 by Fee, Govt. Grant(s) and Other Sources (specify)",
+          "Actual expenditure in the CFYm1",
+          "Total Students in the institute",
+          "Expenditure per student in CFYm1",
+          "Budgeted vs Actual expenses by item: Infrastructure Built-Up, Library, Laboratory equipment, Teaching and non-teaching staff salary, Outreach Programs, R&D, Training Placement and Industry linkage, SDGs, Entrepreneurship, Others (specify), Total amount",
+          "Exclusive audited records per Institute where management oversees multiple Institutions"
+        ],
+        "entity_grain": "FINANCIAL_HEAD",
+        "required_time_window": "CFYm1, CFYm2, CFYm3 (and CFY budget / actual till date for Table 9.7.2)",
+        "scope_and_exclusion_rules": [
+          "Exclusively for the institution - exclusive audited records for each Institute must be provided if management oversees multiple Institutions",
+          "Budget should be approved by Institute BoG/GB/GC before start of financial year",
+          "Similar Table 9.7.1 tables to be prepared for CFYm2 and CFYm3",
+          "Audited statements for CFYm2 and CFYm3 to be uploaded on website",
+          "Others* items to be mentioned / specified"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "9.7.1",
+          "caption": "Table No. 9.7.1: Summary of budget and actual expenditure incurred at Institute level for CFY m1.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            51
+          ],
+          "bbox": [
+            79.3,
+            321.6,
+            539.4,
+            430.3
+          ],
+          "header_rows": [
+            [
+              "Total Income in the CFYm1",
+              "Total Income in the CFYm1",
+              "Total Income in the CFYm1",
+              "Total Income in the CFYm1",
+              "Actual expenditure in the CFYm1",
+              "Total Students in the institute",
+              "Expenditure per student in CFYm1:"
+            ],
+            [
+              "Fee",
+              "Govt.",
+              "Grant(s)",
+              "Other Sources (specify)",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Total Income in the CFYm1 - Fee",
+              "data_type": "float"
+            },
+            {
+              "index": 1,
+              "label": "Total Income in the CFYm1 - Govt.",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "Total Income in the CFYm1 - Grant(s)",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "Total Income in the CFYm1 - Other Sources (specify)",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "Actual expenditure in the CFYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "Total Students in the institute",
+              "data_type": "int"
+            },
+            {
+              "index": 6,
+              "label": "Expenditure per student in CFYm1:",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "CFYm1, CFYm2, CFYm3"
+          }
+        },
+        {
+          "table_id": "9.7.2",
+          "caption": "Table No. 9.7.2: Budget and actual expenditure incurred at Institute level.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            51,
+            52
+          ],
+          "bbox": [
+            72.6,
+            492.4,
+            539.4,
+            701.8
+          ],
+          "header_rows": [
+            [
+              "Items",
+              "Budgeted in CFY",
+              "Actual expenses in CFY (till ...)",
+              "Budgeted in CFYm1",
+              "Actual Expenses in CFYm1",
+              "Budgeted in CFYm2",
+              "Actual Expenses in CFYm2",
+              "Budgeted in CFYm3",
+              "Actual Expenses in CFYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Items",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Budgeted in CFY",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "Actual expenses in CFY (till ...)",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "Budgeted in CFYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "Actual Expenses in CFYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "Budgeted in CFYm2",
+              "data_type": "float"
+            },
+            {
+              "index": 6,
+              "label": "Actual Expenses in CFYm2",
+              "data_type": "float"
+            },
+            {
+              "index": 7,
+              "label": "Budgeted in CFYm3",
+              "data_type": "float"
+            },
+            {
+              "index": 8,
+              "label": "Actual Expenses in CFYm3",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "Infrastructure Built-Up",
+            "Library",
+            "Laboratory equipment",
+            "Teaching and non-teaching staff salary",
+            "Outreach Programs",
+            "R&D",
+            "Training, Placement and Industry linkage",
+            "SDGs",
+            "Entrepreneurship",
+            "Others*, pl. specify",
+            "Total amount"
+          ],
+          "footer_rows": [
+            "Total amount"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.7",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 51
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 51:\n[{\"detector\": \"pymupdf\", \"bbox\": [79.3, 321.6, 539.4, 430.3], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Total Income in the CFYm1\", \"\", \"\", \"\", \"Actual\", \"Total\", \"Expenditure per stu",
+              "duration_ms": 3.86,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 51
+              },
+              "result_summary": "Rendered PNG crop of page 51 (bbox=full_page, 423748 bytes). Inspect visually.",
+              "duration_ms": 636.41,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 52
+              },
+              "result_summary": "Page 52 (612x792pt) | Captions: Table No. 9.8.1:  Summary of budget and actual expenditure incurred at program level.; Table No. 9.8.2: Budget and actual expenditure incurred at program level. | Math signal: True\n \n \n52 \n \nNATIONAL BOARD OF",
+              "duration_ms": 4.26,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 12.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide summary of financial year's budget and actual expenditure incurred exclusively for the institution for CFYm1, CFYm2 and CFYm3, with public accounting via audited records on the Institute website and BoG/GB/GC-approved budgets.",
+                    "expected_evidence_artifacts": [
+                      "Audited financial statements / audited records exclusively for the Institute for CFYm1, CFYm2 and CFYm3",
+                      "Approved budget documents signed by Institute BoG/GB/GC before start of financial year",
+                      "Institute website uploads of audited statements for CFYm2 and CFYm3",
+                      "Table 9.7.1 summary sheets for CFYm1, CFYm2 and CFYm3 showing income sources, actual expenditure, total students and expenditure per student",
+                      "Table 9.7.2 budget vs actual expenditure breakdown by head for CFY, CFYm1, CFYm2 and CFYm3"
+                    ],
+                    "mandatory_dimensions": [
+                      "Total Income in CFYm1 by Fee, Govt. Grant(s) and Other Sources (specify)",
+                      "Actual expenditure in the CFYm1",
+                      "Total Students in the institute",
+                      "Expenditure per student in CFYm1",
+                      "Budgeted vs Actual expenses by item: Infrastructure Built-Up, Library, Laboratory equipment, Teaching and non-teaching staff salary, Outreach Programs, R&D, Training Placement and Industry linkage, SDGs, Entrepreneurship, Others (specify), Total amount",
+                      "Exclusive audited records per Institute where management oversees multiple Institutions"
+                    ],
+                    "entity_grain": "FINANCIAL_HEAD",
+                    "required_time_window": "CFYm1, CFYm2, CFYm3 (and CFY budget / actual till date for Table 9.7.2)",
+                    "scope_and_exclusion_rules": [
+                      "Exclusively for the institution - exclusive audited records for each Institute must be provided if management oversees multiple Institutions",
+                      "Budget should be approved by Institute BoG/GB/GC before start of financial year",
+                      "Similar Table 9.7.1 tables to be prepared for CFYm2 and CFYm3",
+                      "Audited statements for CFYm2 and CFYm3 to be uploaded on website",
+                      "Others* items to be mentioned / specified"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "9.7.1",
+                      "caption": "Table No. 9.7.1: Summary of budget and actual expenditure incurred at Institute level for CFY m1.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        51
+                      ],
+                      "bbox": [
+                        79.3,
+                        321.6,
+                        539.4,
+                        430.3
+                      ],
+                      "header_rows": [
+                        [
+                          "Total Income in the CFYm1",
+                          "Total Income in the CFYm1",
+                          "Total Income in the CFYm1",
+                          "Total Income in the CFYm1",
+                          "Actual expenditure in the CFYm1",
+                          "Total Students in the institute",
+                          "Expenditure per student in CFYm1:"
+                        ],
+                        [
+                          "Fee",
+                          "Govt.",
+                          "Grant(s)",
+                          "Other Sources (specify)",
+                          "",
+                          "",
+                          ""
+                        ]
+                      ],
+                      "col_types": [
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "int",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "CFYm1, CFYm2, CFYm3"
+                      }
+                    },
+                    {
+                      "table_id": "9.7.2",
+                      "caption": "Table No. 9.7.2: Budget and actual expenditure incurred at Institute level.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        51,
+                        52
+                      ],
+                      "bbox": [
+                        72.6,
+                        492.4,
+                        539.4,
+                        701.8
+                      ],
+                      "header_rows": [
+                        [
+                          "Items",
+                          "Budgeted in CFY",
+                          "Actual expenses in CFY (till ...)",
+                          "Budgeted in CFYm1",
+                          "Actual Expenses in CFYm1",
+                          "Budgeted in CFYm2",
+                          "Actual Expenses in CFYm2",
+                          "Budgeted in CFYm3",
+                          "Actual Expenses in CFYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "Infrastructure Built-Up",
+                        "Library",
+                        "Laboratory equipment",
+                        "Teaching and non-teaching staff salary",
+                        "Outreach Programs",
+                        "R&D",
+                        "Training, Placement and Industry linkage",
+                        "SDGs",
+                        "Entrepreneurship",
+                        "Others*, pl. specify",
+                        "Total amount"
+                      ],
+                      "footer_rows": [
+                        "Total amount"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 55551.69,
+          "prompt_tokens": 20415,
+          "completion_tokens": 2309
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 20415,
+      "total_completion_tokens": 2309,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

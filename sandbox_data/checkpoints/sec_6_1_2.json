@@ -1,0 +1,114 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1.2",
+      "parent_code": "6.1",
+      "title": "Faculty as Resource Persons or Participants in STTPs/FDPs",
+      "scope": "INSTITUTION",
+      "marks": 10.0,
+      "source_pages": [
+        39
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Recognise faculty participation as resource persons or participants in Short Term Training Programmes (STTPs) / Faculty Development Programmes (FDPs), summarised at parent level with detailed scoring owned by child sub-sections.",
+        "expected_evidence_artifacts": [
+          "STTP/FDP participation certificates and programme schedules",
+          "Resource person invitations, programme reports and session details",
+          "Faculty-wise participation records for the relevant assessment period"
+        ],
+        "mandatory_dimensions": [
+          "Faculty as resource persons in STTPs/FDPs",
+          "Faculty as participants in STTPs/FDPs"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Parent summary only - do not duplicate child sub-section tables or formulas",
+          "Count only STTP/FDP resource-person and participant roles as specified in child sub-sections"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.1.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Recognise faculty participation as resource persons or participants in Short Term Training Programmes (STTPs) / Faculty Development Programmes (FDPs), summarised at parent level with detailed scoring owned by child sub-sections.",
+                    "expected_evidence_artifacts": [
+                      "STTP/FDP participation certificates and programme schedules",
+                      "Resource person invitations, programme reports and session details",
+                      "Faculty-wise participation records for the relevant assessment period"
+                    ],
+                    "mandatory_dimensions": [
+                      "Faculty as resource persons in STTPs/FDPs",
+                      "Faculty as participants in STTPs/FDPs"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Parent summary only - do not duplicate child sub-section tables or formulas",
+                      "Count only STTP/FDP resource-person and participant roles as specified in child sub-sections"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 11329.41,
+          "prompt_tokens": 2740,
+          "completion_tokens": 502
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2740,
+      "total_completion_tokens": 502,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

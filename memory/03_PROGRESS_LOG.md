@@ -17,6 +17,13 @@
 - [x] Switched live runtime stores (`src/api.py`, `src/cli.py`, `src/pipeline.py`) from `deterministic_hash_embedding` to real `BAAI/bge-base-en-v1.5` (`fastembed` 768-dim) while keeping offline unit tests fast on hash fallback.
 - [x] Added `python -m src.cli reindex --framework <FW_CODE>` (0 LLM calls) and re-embedded all 114 NBA GAPC V4.0 sections + 3 pre-qualifier gates into Docker Qdrant (`agent_lab_template_vectors`, `agent_lab_prequal_vectors`) & Docker Postgres (`agent_lab_db`).
 - [x] Verified live semantic search in `agent_lab_template_vectors` using synonym-only queries (`"course exit survey..."` -> `#1 9.3.1`, `"final year major engineering project..."` -> `#1 2.2 Capstone Project`).
+- [x] Audited full 62-page NBA GAPC V4.0 extraction and applied framework-agnostic Pillar 1 fixes:
+  - `src/contracts/section.py`: Added `ReferenceExample` (`reference_examples` on `SectionRequirementContract`) + `formula_target` on `WorkedExampleTest`.
+  - `src/agents/critic_harness.py`: Fixed multi-formula worked-example validator to match each example to its own formula (by `formula_target` or AST variable subset).
+  - `src/agents/loop_graph.py`: Added best-attempt retention so a failed Round 3 never overwrites a better Round 1/2 extraction; bumped `CHECKPOINT_SCHEMA_VERSION` to `"2.2"`.
+  - `src/agents/scout.py`: Rejected decimal-output bogus codes (`96.67`) & full-PDF `PAGE_1`; promoted Criterion/Unit intro tables (`4` Tables 4A–4C, `5` Table 5A) to `FILLABLE_SECTION`; generalized Annexures/Appendix/Glossary/Schedule (`ANNEXURE_I`, `ANNEXURE_II`, `ANNEXURE_III`, 20K char limit) + fillable `DECLARATION`; added multiline marks lookahead (reduced missing marks from 13 -> 1) and `is_container_parent` flag.
+  - `src/agents/section_react_agent.py`: Coerced `reference_examples` + LLM `marks` fallback + added merged-header, exact `>=`/`>` operator, and container-parent rules.
+  - Full regression suite: **24 passed** (`tests/test_loop_engineering_graph.py` + all suites).
 
 ## In Progress
 - [ ] User reviewing Pillar 1 outputs & Qdrant semantic vectors before starting Pillar 2 & 3 architecture design.

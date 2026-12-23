@@ -1,0 +1,208 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "7.5",
+      "parent_code": "7",
+      "title": "Project Laboratory/Research Laboratory /Centre of Excellence",
+      "scope": "INSTITUTION",
+      "marks": 20.0,
+      "source_pages": [
+        47
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of laboratories supporting projects, research, Centre of Excellence, innovation, and startups.",
+        "expected_evidence_artifacts": [
+          "List of project laboratory/research laboratory/Centre of Excellence names in Table 7.5.1",
+          "Supporting documentation for each listed project/research laboratory or Centre of Excellence"
+        ],
+        "mandatory_dimensions": [
+          "Name of the Laboratory for each project laboratory/research laboratory/Centre of Excellence"
+        ],
+        "entity_grain": "LAB",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Do not give duplicate data from sections 7.1 and 7.2"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "7.5.1",
+          "caption": "Table No. 7.5.1: List of project laboratory/research laboratory /Centre of Excellence.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            47
+          ],
+          "bbox": [
+            78.1,
+            263.0,
+            400.8,
+            331.1
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Laboratory"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Laboratory",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "7.5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 47
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 47:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.7, 83.2, 539.4, 165.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"\", \"Name of the Laboratory\", \"\", \"Safety measures\"], [\"\", \"\", \"\", \"\", \"\"",
+              "duration_ms": 1.92,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 47,
+                "bbox": [
+                  24.0,
+                  241.0,
+                  588.0,
+                  768.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 47 (bbox=[24.0, 241.0, 588.0, 768.0], 54353 bytes). Inspect visually.",
+              "duration_ms": 516.98,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 20.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of laboratories supporting projects, research, Centre of Excellence, innovation, and startups.",
+                    "expected_evidence_artifacts": [
+                      "List of project laboratory/research laboratory/Centre of Excellence names in Table 7.5.1",
+                      "Supporting documentation for each listed project/research laboratory or Centre of Excellence"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the Laboratory for each project laboratory/research laboratory/Centre of Excellence"
+                    ],
+                    "entity_grain": "LAB",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Do not give duplicate data from sections 7.1 and 7.2"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "7.5.1",
+                      "caption": "Table No. 7.5.1: List of project laboratory/research laboratory /Centre of Excellence.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        47
+                      ],
+                      "bbox": [
+                        78.1,
+                        263.0,
+                        400.8,
+                        331.1
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Laboratory"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 21026.21,
+          "prompt_tokens": 12064,
+          "completion_tokens": 771
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 12064,
+      "total_completion_tokens": 771,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

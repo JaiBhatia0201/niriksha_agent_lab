@@ -1,0 +1,989 @@
+{
+  "page_number": 10,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n10 \n \nNATIONAL BOARD OF ACCREDITATION \n1.2. \nCurriculum Structure and Features (30) \n \n1.2.1. State the Process for Developing/Revising the Program Curriculum (10) \n \nDescribe the process that periodically documents and demonstrates how the program \ncurriculum has evolved, considering the Washington Accord Knowledge and Attitude \nProfile (WKs) and the Program Outcomes (POs) defined by the NBA, as listed in \nAnnexure-II. Describe the process involving both internal and external stakeholders in \nframing the curriculum.) \n \n1.2.2. Curriculum Structure (10) \n \n(Provide details of courses in terms of teaching and learning scheme and number of \ncredits in the Program curriculum.) \n \nTable No.1.2.2.1: Details of various courses presented in terms of teaching and learning \nscheme. \nCourse   \nCode  \n \n \n \n \n \nCourse \nTitles \n \nTeaching & Learning Scheme  \nClassroom \nInstruction \n(CI) \n(in hours per \nsemester) \nLab \nInstruction \n(LI) \n(in hours \nper \nsemester) \nTerm Work \n(TW) and Self \nLearning (SL) \n(TW+ SL) \n(in hours per \nsemester) \nTotal no. \nof Hours \nper \nsemester \nTotal \nCredits \n(C)* \n(Total \nHours/30\n) \nL \nT \nP \nSL \n 101 \nC++ \n42 \n14 \n28 \n36 \n  120 \n120/30=4 \n 102 \nChemistry \nLaboratory \n \n \n42 \n18 \n    60 \n60/30=2 \n … \n \n \n \n \n  \n \n*This is as per the new National Credit Framework, which accounts for 30 hrs. of learning as \nequivalent to 1 credit. Those universities which are still following the LTP will transform them \ninto no. of hours and fill in the above table. \n \nLegend: \nCI: Classroom Instruction (Includes different instructional/implementation strategies i.e. \nLecture (L), Tutorial (T), Case method, Demonstrations, Video demonstration, \nProblem based learning etc. to deliver theoretical concepts) \nLI: \nLaboratory Instruction (Includes experiments/practical performances /problem-\nbased experiences in laboratory, workshop, field or other locations using different \ninstructional/Implementation strategies) \nTW: Term work (includes assignments, seminars, micro projects, industrial visits, any \nother student activities etc.)  \nSL: Self Learning, MOOCs, spoken tutorials, online educational resources etc. (If Provided \nin curriculum structure.) \n \n \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "1.2.",
+      "bbox": [
+        72.0,
+        70.0,
+        96.9,
+        82.1
+      ]
+    },
+    {
+      "text": "Curriculum Structure and Features (30)",
+      "bbox": [
+        108.0,
+        70.0,
+        334.9,
+        82.1
+      ]
+    },
+    {
+      "text": "1.2.1. State the Process for Developing/Revising the Program Curriculum (10)",
+      "bbox": [
+        72.0,
+        94.4,
+        515.7,
+        106.5
+      ]
+    },
+    {
+      "text": "Describe the process that periodically documents and demonstrates how the program",
+      "bbox": [
+        108.0,
+        118.8,
+        543.2,
+        130.8
+      ]
+    },
+    {
+      "text": "curriculum has evolved, considering the Washington Accord Knowledge and Attitude",
+      "bbox": [
+        108.0,
+        130.9,
+        543.1,
+        143.0
+      ]
+    },
+    {
+      "text": "Profile (WKs) and the Program Outcomes (POs) defined by the NBA, as listed in",
+      "bbox": [
+        108.0,
+        143.0,
+        543.1,
+        155.1
+      ]
+    },
+    {
+      "text": "Annexure-II. Describe the process involving both internal and external stakeholders in",
+      "bbox": [
+        108.0,
+        155.1,
+        543.2,
+        167.2
+      ]
+    },
+    {
+      "text": "framing the curriculum.)",
+      "bbox": [
+        108.0,
+        167.4,
+        235.0,
+        179.4
+      ]
+    },
+    {
+      "text": "1.2.2. Curriculum Structure (10)",
+      "bbox": [
+        72.0,
+        191.6,
+        258.0,
+        203.7
+      ]
+    },
+    {
+      "text": "(Provide details of courses in terms of teaching and learning scheme and number of",
+      "bbox": [
+        108.0,
+        216.0,
+        543.6,
+        228.0
+      ]
+    },
+    {
+      "text": "credits in the Program curriculum.)",
+      "bbox": [
+        108.0,
+        228.1,
+        288.4,
+        240.2
+      ]
+    },
+    {
+      "text": "Table No.1.2.2.1: Details of various courses presented in terms of teaching and learning",
+      "bbox": [
+        86.9,
+        252.5,
+        543.6,
+        264.6
+      ]
+    },
+    {
+      "text": "scheme.",
+      "bbox": [
+        303.3,
+        264.6,
+        348.8,
+        276.7
+      ]
+    },
+    {
+      "text": "Teaching & Learning Scheme",
+      "bbox": [
+        274.0,
+        277.2,
+        443.8,
+        289.3
+      ]
+    },
+    {
+      "text": "Course",
+      "bbox": [
+        78.7,
+        282.8,
+        123.4,
+        294.9
+      ]
+    },
+    {
+      "text": "Course",
+      "bbox": [
+        120.7,
+        282.8,
+        162.9,
+        294.9
+      ]
+    },
+    {
+      "text": "Code",
+      "bbox": [
+        84.3,
+        295.0,
+        118.9,
+        307.0
+      ]
+    },
+    {
+      "text": "Titles",
+      "bbox": [
+        120.7,
+        295.0,
+        155.0,
+        307.0
+      ]
+    },
+    {
+      "text": "Classroom",
+      "bbox": [
+        193.6,
+        295.2,
+        255.5,
+        307.3
+      ]
+    },
+    {
+      "text": "Lab",
+      "bbox": [
+        294.2,
+        295.2,
+        317.6,
+        307.3
+      ]
+    },
+    {
+      "text": "Term Work",
+      "bbox": [
+        348.3,
+        295.2,
+        413.9,
+        307.3
+      ]
+    },
+    {
+      "text": "Total no.",
+      "bbox": [
+        425.5,
+        295.2,
+        478.2,
+        307.3
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        493.5,
+        304.0,
+        525.3,
+        316.0
+      ]
+    },
+    {
+      "text": "Instruction",
+      "bbox": [
+        191.3,
+        307.4,
+        257.7,
+        319.5
+      ]
+    },
+    {
+      "text": "Instruction",
+      "bbox": [
+        272.7,
+        307.4,
+        339.1,
+        319.5
+      ]
+    },
+    {
+      "text": "(TW) and Self",
+      "bbox": [
+        340.5,
+        307.4,
+        421.8,
+        319.5
+      ]
+    },
+    {
+      "text": "of Hours",
+      "bbox": [
+        426.3,
+        307.4,
+        477.5,
+        319.5
+      ]
+    },
+    {
+      "text": "Credits",
+      "bbox": [
+        487.8,
+        316.2,
+        530.9,
+        328.3
+      ]
+    },
+    {
+      "text": "(CI)",
+      "bbox": [
+        211.0,
+        319.6,
+        237.9,
+        331.6
+      ]
+    },
+    {
+      "text": "(LI)",
+      "bbox": [
+        292.9,
+        319.6,
+        319.0,
+        331.6
+      ]
+    },
+    {
+      "text": "Learning (SL)",
+      "bbox": [
+        340.9,
+        319.6,
+        421.3,
+        331.6
+      ]
+    },
+    {
+      "text": "per",
+      "bbox": [
+        440.9,
+        319.6,
+        462.9,
+        331.6
+      ]
+    },
+    {
+      "text": "(C)*",
+      "bbox": [
+        495.1,
+        328.3,
+        523.7,
+        340.4
+      ]
+    },
+    {
+      "text": "(in hours per",
+      "bbox": [
+        186.2,
+        331.7,
+        262.9,
+        343.8
+      ]
+    },
+    {
+      "text": "(in hours",
+      "bbox": [
+        278.5,
+        331.7,
+        333.2,
+        343.8
+      ]
+    },
+    {
+      "text": "(TW+ SL)",
+      "bbox": [
+        352.4,
+        331.7,
+        409.9,
+        343.8
+      ]
+    },
+    {
+      "text": "semester",
+      "bbox": [
+        424.3,
+        331.7,
+        479.5,
+        343.8
+      ]
+    },
+    {
+      "text": "(Total",
+      "bbox": [
+        490.8,
+        340.4,
+        527.9,
+        352.5
+      ]
+    },
+    {
+      "text": "semester)",
+      "bbox": [
+        194.1,
+        343.8,
+        254.9,
+        355.9
+      ]
+    },
+    {
+      "text": "per",
+      "bbox": [
+        294.9,
+        343.8,
+        316.9,
+        355.9
+      ]
+    },
+    {
+      "text": "(in hours per",
+      "bbox": [
+        342.8,
+        343.8,
+        419.5,
+        355.9
+      ]
+    },
+    {
+      "text": "Hours/30",
+      "bbox": [
+        480.5,
+        352.7,
+        534.7,
+        364.8
+      ]
+    },
+    {
+      "text": "semester)",
+      "bbox": [
+        275.5,
+        356.0,
+        336.2,
+        368.1
+      ]
+    },
+    {
+      "text": "semester)",
+      "bbox": [
+        350.7,
+        356.0,
+        411.5,
+        368.1
+      ]
+    },
+    {
+      "text": ")",
+      "bbox": [
+        504.9,
+        364.8,
+        513.7,
+        376.9
+      ]
+    },
+    {
+      "text": "L",
+      "bbox": [
+        196.1,
+        368.6,
+        206.0,
+        380.7
+      ]
+    },
+    {
+      "text": "T",
+      "bbox": [
+        244.2,
+        368.6,
+        254.5,
+        380.7
+      ]
+    },
+    {
+      "text": "P",
+      "bbox": [
+        300.5,
+        368.6,
+        311.3,
+        380.7
+      ]
+    },
+    {
+      "text": "SL",
+      "bbox": [
+        372.7,
+        368.6,
+        389.5,
+        380.7
+      ]
+    },
+    {
+      "text": "101",
+      "bbox": [
+        79.3,
+        386.2,
+        107.6,
+        398.2
+      ]
+    },
+    {
+      "text": "C++",
+      "bbox": [
+        120.7,
+        386.2,
+        147.6,
+        398.2
+      ]
+    },
+    {
+      "text": "42",
+      "bbox": [
+        192.9,
+        386.2,
+        209.2,
+        398.2
+      ]
+    },
+    {
+      "text": "14",
+      "bbox": [
+        241.2,
+        386.2,
+        257.6,
+        398.2
+      ]
+    },
+    {
+      "text": "28",
+      "bbox": [
+        297.8,
+        386.2,
+        314.0,
+        398.2
+      ]
+    },
+    {
+      "text": "36",
+      "bbox": [
+        373.0,
+        386.2,
+        389.3,
+        398.2
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        425.1,
+        386.2,
+        454.8,
+        398.2
+      ]
+    },
+    {
+      "text": "120/30=4",
+      "bbox": [
+        482.7,
+        386.2,
+        537.1,
+        398.2
+      ]
+    },
+    {
+      "text": "102",
+      "bbox": [
+        79.3,
+        409.6,
+        107.6,
+        421.6
+      ]
+    },
+    {
+      "text": "42",
+      "bbox": [
+        297.8,
+        409.6,
+        314.0,
+        421.6
+      ]
+    },
+    {
+      "text": "18",
+      "bbox": [
+        373.0,
+        409.6,
+        389.3,
+        421.6
+      ]
+    },
+    {
+      "text": "60",
+      "bbox": [
+        425.1,
+        409.6,
+        455.4,
+        421.6
+      ]
+    },
+    {
+      "text": "60/30=2",
+      "bbox": [
+        482.7,
+        409.6,
+        530.8,
+        421.6
+      ]
+    },
+    {
+      "text": "Chemistry",
+      "bbox": [
+        120.7,
+        411.6,
+        168.6,
+        422.7
+      ]
+    },
+    {
+      "text": "Laboratory",
+      "bbox": [
+        120.7,
+        423.4,
+        173.1,
+        436.2
+      ]
+    },
+    {
+      "text": "…",
+      "bbox": [
+        79.3,
+        436.9,
+        96.7,
+        449.0
+      ]
+    },
+    {
+      "text": "*This is as per the new National Credit Framework, which accounts for 30 hrs. of learning as",
+      "bbox": [
+        72.0,
+        472.6,
+        543.4,
+        484.7
+      ]
+    },
+    {
+      "text": "equivalent to 1 credit. Those universities which are still following the LTP will transform them",
+      "bbox": [
+        72.0,
+        484.7,
+        543.2,
+        496.8
+      ]
+    },
+    {
+      "text": "into no. of hours and fill in the above table.",
+      "bbox": [
+        72.0,
+        496.8,
+        294.5,
+        508.9
+      ]
+    },
+    {
+      "text": "Legend:",
+      "bbox": [
+        72.0,
+        521.2,
+        116.3,
+        533.3
+      ]
+    },
+    {
+      "text": "CI: Classroom Instruction (Includes different instructional/implementation strategies i.e.",
+      "bbox": [
+        86.7,
+        533.3,
+        543.6,
+        545.4
+      ]
+    },
+    {
+      "text": "Lecture (L), Tutorial (T), Case method, Demonstrations, Video demonstration,",
+      "bbox": [
+        112.6,
+        545.4,
+        543.6,
+        557.5
+      ]
+    },
+    {
+      "text": "Problem based learning etc. to deliver theoretical concepts)",
+      "bbox": [
+        112.6,
+        557.7,
+        416.1,
+        569.7
+      ]
+    },
+    {
+      "text": "LI:",
+      "bbox": [
+        86.7,
+        569.8,
+        104.4,
+        581.9
+      ]
+    },
+    {
+      "text": "Laboratory Instruction (Includes experiments/practical performances /problem-",
+      "bbox": [
+        112.6,
+        569.8,
+        540.1,
+        581.9
+      ]
+    },
+    {
+      "text": "based experiences in laboratory, workshop, field or other locations using different",
+      "bbox": [
+        112.6,
+        581.9,
+        543.6,
+        594.0
+      ]
+    },
+    {
+      "text": "instructional/Implementation strategies)",
+      "bbox": [
+        112.6,
+        594.1,
+        319.6,
+        606.1
+      ]
+    },
+    {
+      "text": "TW: Term work (includes assignments, seminars, micro projects, industrial visits, any",
+      "bbox": [
+        86.7,
+        606.3,
+        543.1,
+        618.4
+      ]
+    },
+    {
+      "text": "other student activities etc.)",
+      "bbox": [
+        112.6,
+        618.4,
+        262.4,
+        630.5
+      ]
+    },
+    {
+      "text": "SL: Self Learning, MOOCs, spoken tutorials, online educational resources etc. (If Provided",
+      "bbox": [
+        86.7,
+        630.5,
+        543.2,
+        642.6
+      ]
+    },
+    {
+      "text": "in curriculum structure.)",
+      "bbox": [
+        112.6,
+        642.8,
+        239.0,
+        654.8
+      ]
+    },
+    {
+      "text": "10",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No.1.2.2.1: Details of various courses presented in terms of teaching and learning"
+  ],
+  "tables": [
+    {
+      "page": 10,
+      "bbox": [
+        75.9,
+        277.0,
+        536.3,
+        460.1
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "",
+          "",
+          "Teaching & Learning Scheme",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Course",
+          "Course",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Code",
+          "Titles",
+          "Classroom",
+          "",
+          "Lab",
+          "Term Work",
+          "Total no.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Total"
+        ],
+        [
+          "",
+          "",
+          "Instruction",
+          "",
+          "Instruction",
+          "(TW) and Self",
+          "of Hours",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Credits"
+        ],
+        [
+          "",
+          "",
+          "(CI)",
+          "",
+          "(LI)",
+          "Learning (SL)",
+          "per",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "(C)*"
+        ],
+        [
+          "",
+          "",
+          "(in hours per",
+          "",
+          "(in hours",
+          "(TW+ SL)",
+          "semester",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "(Total"
+        ],
+        [
+          "",
+          "",
+          "semester)",
+          "",
+          "per",
+          "(in hours per",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Hours/30"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "semester)",
+          "semester)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ")"
+        ],
+        [
+          "",
+          "",
+          "L",
+          "T",
+          "P",
+          "SL",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "101",
+          "C++",
+          "42",
+          "14",
+          "28",
+          "36",
+          "120",
+          "120/30=4"
+        ],
+        [
+          "102",
+          "Chemistry Laboratory",
+          "",
+          "",
+          "42",
+          "18",
+          "60",
+          "60/30=2"
+        ],
+        [
+          "…",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 10,
+      "bbox": [
+        24.0,
+        246.5,
+        588.0,
+        768.0
+      ],
+      "caption": "Table No.1.2.2.1: Details of various courses presented in terms of teaching and learning",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

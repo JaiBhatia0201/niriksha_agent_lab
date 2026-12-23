@@ -1,0 +1,121 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "3.7.2",
+      "parent_code": "3.7",
+      "title": "Record the Attainment of Course Outcomes of all Courses with Respect to Set",
+      "scope": "PROGRAM",
+      "marks": 20.0,
+      "source_pages": [
+        15,
+        16
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Record attainment of Course Outcomes (COs) for all courses against program-set attainment levels, detailing measurement through Continuous Internal Examinations (CIE) and Semester End Examination (SEE).",
+        "expected_evidence_artifacts": [
+          "Program-set CO attainment levels for each course",
+          "CIE records (midterm tests, assignments, mini projects, reports, presentations etc. mapped with COs)",
+          "SEE records mapped to COs",
+          "CO attainment calculation / attainment levels report for all courses"
+        ],
+        "mandatory_dimensions": [
+          "CO attainment levels set for each course",
+          "Measurement through Continuous Internal Examinations (CIE)",
+          "Measurement through Semester End Examination (SEE)",
+          "Target definition (e.g. percentage of students getting more than class average marks or program-set target per associated CO in assessment instruments)"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Attainment must be recorded for all courses",
+          "Assessment instruments must be mapped with the COs"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "3.7.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 20.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Record attainment of Course Outcomes (COs) for all courses against program-set attainment levels, detailing measurement through Continuous Internal Examinations (CIE) and Semester End Examination (SEE).",
+                    "expected_evidence_artifacts": [
+                      "Program-set CO attainment levels for each course",
+                      "CIE records (midterm tests, assignments, mini projects, reports, presentations etc. mapped with COs)",
+                      "SEE records mapped to COs",
+                      "CO attainment calculation / attainment levels report for all courses"
+                    ],
+                    "mandatory_dimensions": [
+                      "CO attainment levels set for each course",
+                      "Measurement through Continuous Internal Examinations (CIE)",
+                      "Measurement through Semester End Examination (SEE)",
+                      "Target definition (e.g. percentage of students getting more than class average marks or program-set target per associated CO in assessment instruments)"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Attainment must be recorded for all courses",
+                      "Assessment instruments must be mapped with the COs"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 4473.0,
+          "prompt_tokens": 2808,
+          "completion_tokens": 371
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2808,
+      "total_completion_tokens": 371,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

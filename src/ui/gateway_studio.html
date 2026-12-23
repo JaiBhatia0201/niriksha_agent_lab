@@ -64,6 +64,7 @@
       </select>
       <button id="run-btn">Run Ingestion</button>
       <button id="eval-btn" class="sec">Run Eval Scorecard</button>
+      <button id="clear-db-btn" class="sec" style="border-color:#7f1d1d;color:#fca5a5" title="Clear all rows from sandbox Postgres DB (agent_lab_db)">Clear DB</button>
     </div>
   </header>
 
@@ -307,6 +308,20 @@
       const useJudge = $("mode-select").value === "agentic";
       const data = await fetch(`/api/bundles/${encodeURIComponent(state.fw)}/eval?use_llm_judge=${useJudge}`, { method: "POST" }).then(r => r.json());
       $("status-msg").innerHTML = `Eval: <b>${data.report.passed_cases}/${data.report.total_cases}</b> passed (${(data.report.pass_rate*100).toFixed(1)}%). <a href="${data.scorecard_url}" target="_blank" style="color:#6ee7b7;text-decoration:underline">Open Human Scorecard &rarr;</a>`;
+    };
+
+    $("clear-db-btn").onclick = async () => {
+      if (!confirm("Clear all rows in sandbox Postgres DB (agent_lab_db)? Your main Niriksha DBs are untouched.")) return;
+      const btn = $("clear-db-btn");
+      btn.disabled = true;
+      try {
+        const res = await fetch("/api/admin/clear-db", { method: "POST" });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || "Failed");
+        $("status-msg").textContent = `Postgres DB cleared (removed ${data.deleted_bundles} bundle(s), ${data.deleted_sections} section(s)).`;
+      } catch (e) {
+        $("status-msg").textContent = `Clear DB error: ${e.message}`;
+      } finally { btn.disabled = false; }
     };
 
     $("bundle-picker").onchange = (e) => loadBundle(e.target.value);

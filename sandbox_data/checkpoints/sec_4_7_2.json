@@ -1,0 +1,254 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4.7.2",
+      "parent_code": "4.7",
+      "title": "Student’s Participations in Professional Events",
+      "scope": "PROGRAM",
+      "marks": 10.0,
+      "source_pages": [
+        27
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of students who participated at other institutes in various professional events such as hackathons, codeathons, ideathons, etc., over the past 3 years.",
+        "expected_evidence_artifacts": [
+          "List of students participated in professional events (Table No. 4.7.2.1) with student name, event name, level and date",
+          "Participation certificates / award certificates from other institutes for each listed event",
+          "Event participation records for CAYm1, CAYm2 and CAYm3"
+        ],
+        "mandatory_dimensions": [
+          "Name of the student",
+          "Name of the event",
+          "State / National / International level",
+          "Date of event",
+          "Name of the award if any",
+          "Year grouping for CAYm1, CAYm2 and CAYm3"
+        ],
+        "entity_grain": "STUDENT_BATCH",
+        "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years)",
+        "scope_and_exclusion_rules": [
+          "Only students who participated at other institutes in professional events such as hackathons, codeathons, ideathons, etc.",
+          "Events organized by the institution itself are not the focus of this table (participation at other institutes)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4.7.2.1",
+          "caption": "Table No. 4.7.2.1: List of students participated in professional events.",
+          "archetype": "banded_repeating_table",
+          "page_span": [
+            27
+          ],
+          "bbox": [
+            24.0,
+            462.1,
+            588.0,
+            768.0
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Student",
+              "Name of the Event",
+              "State /National/ International level",
+              "Date of Event",
+              "Name of the award if any"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Student",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Name of the Event",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "State /National/ International level",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Date of Event",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Name of the award if any",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+            "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4.7.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 27
+              },
+              "result_summary": "Detected 3 table candidate(s) on page 27:\n[{\"detector\": \"caption_region\", \"bbox\": [24.0, 64.0, 588.0, 146.3], \"caption\": \"Table No. 4.7.1.1: List of active professional societies/bodies/chapters/clubs.\", \"is_example\": false, \"rows_preview\":",
+              "duration_ms": 1.75,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 27,
+                "bbox": [
+                  24.0,
+                  462.1,
+                  588.0,
+                  768.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 27 (bbox=[24.0, 462.1, 588.0, 768.0], 104473 bytes). Inspect visually.",
+              "duration_ms": 491.98,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of students who participated at other institutes in various professional events such as hackathons, codeathons, ideathons, etc., over the past 3 years.",
+                    "expected_evidence_artifacts": [
+                      "List of students participated in professional events (Table No. 4.7.2.1) with student name, event name, level and date",
+                      "Participation certificates / award certificates from other institutes for each listed event",
+                      "Event participation records for CAYm1, CAYm2 and CAYm3"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the student",
+                      "Name of the event",
+                      "State / National / International level",
+                      "Date of event",
+                      "Name of the award if any",
+                      "Year grouping for CAYm1, CAYm2 and CAYm3"
+                    ],
+                    "entity_grain": "STUDENT_BATCH",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3 (past 3 years)",
+                    "scope_and_exclusion_rules": [
+                      "Only students who participated at other institutes in professional events such as hackathons, codeathons, ideathons, etc.",
+                      "Events organized by the institution itself are not the focus of this table (participation at other institutes)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4.7.2.1",
+                      "caption": "Table No. 4.7.2.1: List of students participated in professional events.",
+                      "archetype": "banded_repeating_table",
+                      "page_span": [
+                        27
+                      ],
+                      "bbox": [
+                        24.0,
+                        462.1,
+                        588.0,
+                        768.0
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Student",
+                          "Name of the Event",
+                          "State /National/ International level",
+                          "Date of Event",
+                          "Name of the award if any"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+                        "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 29061.55,
+          "prompt_tokens": 12285,
+          "completion_tokens": 1154
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 12285,
+      "total_completion_tokens": 1154,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

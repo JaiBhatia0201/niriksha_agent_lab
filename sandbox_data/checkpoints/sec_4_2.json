@@ -1,0 +1,444 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4.2",
+      "parent_code": "4",
+      "title": "Success Rate of the Students in the Stipulated Period of the Program",
+      "scope": "PROGRAM",
+      "marks": 15.0,
+      "source_pages": [
+        24
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Measure success rate of students graduating within stipulated program duration for past three batches and convert average SR to marks.",
+        "expected_evidence_artifacts": [
+          "Admission register for 1st year and lateral entry (2nd year) for LYG, LYGm1, LYGm2 batches",
+          "Multiple entry / separate division admission and exit records",
+          "Graduation / degree award list within stipulated duration per batch",
+          "Sanctioned intake N and lateral entry including leftover seats N2 records"
+        ],
+        "mandatory_dimensions": [
+          "A* denominator: 1st-year admissions + actual 2nd-year lateral entry + multiple entry/separate division admissions - multiple entry exits",
+          "B numerator: students graduated in stipulated course duration",
+          "SR per batch (SR_1, SR_2, SR_3) = (B/A)*100",
+          "Average SR of three batches",
+          "SR Points = 1.5 * Average SR / 10",
+          "Floor rule: if A < N + N2 then A = N + N2"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "LYG, LYGm1, LYGm2 (past three batches)",
+        "scope_and_exclusion_rules": [
+          "A must not be less than sanctioned intake N plus lateral entry including leftover seats N2; if less, use N+N2",
+          "Only graduations in stipulated course duration count in B",
+          "Multiple entry exits are subtracted from A"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4.2.1",
+          "caption": "Table No.4.2.1: The success rate in the stipulated period of a program.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            24
+          ],
+          "bbox": [
+            72.4,
+            228.9,
+            539.7,
+            422.9
+          ],
+          "header_rows": [
+            [
+              "Item",
+              "LYG",
+              "LYGm1",
+              "LYGm2"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "LYG",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "LYGm1",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "LYGm2",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "A* = (No. of students admitted in the 1st year of that batch and those actually admitted in the 2nd year via lateral entry, plus the number of students admitted through multiple entry (if any) and separate division if applicable, minus the number of students who exited through multiple entry (if any).",
+            "B = No. of students who graduated from the program in the stipulated course duration",
+            "Success Rate (SR) = (B/A) * 100",
+            "Average SR of three batches ((SR_1 + SR_2 + SR_3)/3)"
+          ],
+          "footer_rows": [
+            "Average SR of three batches ((SR_1+ SR_2+ SR_3)/3)"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "SR",
+          "SR_1",
+          "SR_2",
+          "SR_3",
+          "Average_SR",
+          "SR_Points"
+        ],
+        "imports_variables": [
+          {
+            "symbol": "N",
+            "provider_section_code": "4.1",
+            "hint": "sanctioned intake"
+          },
+          {
+            "symbol": "N2",
+            "provider_section_code": "4.1",
+            "hint": "lateral entry including leftover seats"
+          }
+        ],
+        "formulas": [
+          {
+            "target_symbol": "SR",
+            "expression": "(B / A) * 100",
+            "brackets": []
+          },
+          {
+            "target_symbol": "Average_SR",
+            "expression": "(SR_1 + SR_2 + SR_3) / 3",
+            "brackets": []
+          },
+          {
+            "target_symbol": "SR_Points",
+            "expression": "1.5 * Average_SR / 10",
+            "brackets": []
+          },
+          {
+            "target_symbol": "A",
+            "expression": "max(A_raw, N + N2)",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "SR calculation",
+            "formula_target": "SR",
+            "inputs": {
+              "B": 90,
+              "A": 100
+            },
+            "expected_output": 90.0,
+            "computed_output": 90.0,
+            "passed": true
+          },
+          {
+            "label": "Average SR",
+            "formula_target": "Average_SR",
+            "inputs": {
+              "SR_1": 90.0,
+              "SR_2": 80.0,
+              "SR_3": 70.0
+            },
+            "expected_output": 80.0,
+            "computed_output": 80.0,
+            "passed": true
+          },
+          {
+            "label": "SR Points",
+            "formula_target": "SR_Points",
+            "inputs": {
+              "Average_SR": 80.0
+            },
+            "expected_output": 12.0,
+            "computed_output": 12.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 24
+              },
+              "result_summary": "Detected 5 table candidate(s) on page 24:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 228.9, 539.7, 422.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"\", \"\", \"\", \"\"], [\"Item\", \"LYG\", \"LYGm1\", \"LYGm2\"], [\"\", \"\", \"\", \"\"], [\"A*= (No.",
+              "duration_ms": 1.16,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 24,
+                "bbox": [
+                  72.4,
+                  210.0,
+                  539.7,
+                  422.9
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 24 (bbox=[72.4, 210.0, 539.7, 422.9], 81043 bytes). Inspect visually.",
+              "duration_ms": 175.7,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "(B/A) * 100",
+                "inputs": {
+                  "B": 90,
+                  "A": 100
+                },
+                "expected_output": 90.0
+              },
+              "result_summary": "PASS: computed=90.0, expected=90.0 for expr='(B/A) * 100'",
+              "duration_ms": 0.28,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "(SR_1 + SR_2 + SR_3) / 3",
+                "inputs": {
+                  "SR_1": 90.0,
+                  "SR_2": 80.0,
+                  "SR_3": 70.0
+                },
+                "expected_output": 80.0
+              },
+              "result_summary": "PASS: computed=80.0, expected=80.0 for expr='(SR_1 + SR_2 + SR_3) / 3'",
+              "duration_ms": 0.91,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "1.5 * Average_SR / 10",
+                "inputs": {
+                  "Average_SR": 80.0
+                },
+                "expected_output": 12.0
+              },
+              "result_summary": "PASS: computed=12.0, expected=12.0 for expr='1.5 * Average_SR / 10'",
+              "duration_ms": 0.73,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Measure success rate of students graduating within stipulated program duration for past three batches and convert average SR to marks.",
+                    "expected_evidence_artifacts": [
+                      "Admission register for 1st year and lateral entry (2nd year) for LYG, LYGm1, LYGm2 batches",
+                      "Multiple entry / separate division admission and exit records",
+                      "Graduation / degree award list within stipulated duration per batch",
+                      "Sanctioned intake N and lateral entry including leftover seats N2 records"
+                    ],
+                    "mandatory_dimensions": [
+                      "A* denominator: 1st-year admissions + actual 2nd-year lateral entry + multiple entry/separate division admissions - multiple entry exits",
+                      "B numerator: students graduated in stipulated course duration",
+                      "SR per batch (SR_1, SR_2, SR_3) = (B/A)*100",
+                      "Average SR of three batches",
+                      "SR Points = 1.5 * Average SR / 10",
+                      "Floor rule: if A < N + N2 then A = N + N2"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "LYG, LYGm1, LYGm2 (past three batches)",
+                    "scope_and_exclusion_rules": [
+                      "A must not be less than sanctioned intake N plus lateral entry including leftover seats N2; if less, use N+N2",
+                      "Only graduations in stipulated course duration count in B",
+                      "Multiple entry exits are subtracted from A"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4.2.1",
+                      "caption": "Table No.4.2.1: The success rate in the stipulated period of a program.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        24
+                      ],
+                      "bbox": [
+                        72.4,
+                        228.9,
+                        539.7,
+                        422.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Item",
+                          "LYG",
+                          "LYGm1",
+                          "LYGm2"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "A* = (No. of students admitted in the 1st year of that batch and those actually admitted in the 2nd year via lateral entry, plus the number of students admitted through multiple entry (if any) and separate division if applicable, minus the number of students who exited through multiple entry (if any).",
+                        "B = No. of students who graduated from the program in the stipulated course duration",
+                        "Success Rate (SR) = (B/A) * 100",
+                        "Average SR of three batches ((SR_1 + SR_2 + SR_3)/3)"
+                      ],
+                      "footer_rows": [
+                        "Average SR of three batches ((SR_1+ SR_2+ SR_3)/3)"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "SR",
+                      "SR_1",
+                      "SR_2",
+                      "SR_3",
+                      "Average_SR",
+                      "SR_Points"
+                    ],
+                    "imports_variables": [
+                      {
+                        "symbol": "N",
+                        "provider_section_code": "4.1",
+                        "hint": "sanctioned intake"
+                      },
+                      {
+                        "symbol": "N2",
+                        "provider_section_code": "4.1",
+                        "hint": "lateral entry including leftover seats"
+                      }
+                    ],
+                    "formulas": [
+                      {
+                        "target_symbol": "SR",
+                        "expression": "(B / A) * 100",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Average_SR",
+                        "expression": "(SR_1 + SR_2 + SR_3) / 3",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "SR_Points",
+                        "expression": "1.5 * Average_SR / 10",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "A",
+                        "expression": "max(A_raw, N + N2)",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "SR calculation",
+                        "formula_target": "SR",
+                        "inputs": {
+                          "B": 90,
+                          "A": 100
+                        },
+                        "expected_output": 90.0
+                      },
+                      {
+                        "label": "Average SR",
+                        "formula_target": "Average_SR",
+                        "inputs": {
+                          "SR_1": 90.0,
+                          "SR_2": 80.0,
+                          "SR_3": 70.0
+                        },
+                        "expected_output": 80.0
+                      },
+                      {
+                        "label": "SR Points",
+                        "formula_target": "SR_Points",
+                        "inputs": {
+                          "Average_SR": 80.0
+                        },
+                        "expected_output": 12.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.05,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 44498.24,
+          "prompt_tokens": 28733,
+          "completion_tokens": 2661
+        }
+      ],
+      "llm_calls_made": 7,
+      "total_prompt_tokens": 28733,
+      "total_completion_tokens": 2661,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

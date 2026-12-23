@@ -1,0 +1,770 @@
+{
+  "page_number": 18,
+  "width": 792.0,
+  "height": 612.0,
+  "raw_text": " \n \n18 \n \nNATIONAL BOARD OF ACCREDITATION \nCriterion 4: Students’ Performance (120) \n \nTable No. 4A: Admission details for the program excluding those admitted through multiple entry and exit points. \nItem (Information is to be \nprovided cumulatively for all \nthe \nshifts \nwith \nexplicit \nheadings, wherever applicable) \nCAY \n \n \n \nCAYm1 \n \n \n \nCAYm2 \n \n \n \nCAYm3 \nCAYm4 \n(LYG) \nCAYm5 \n(LYGm1) \nCAYm6 \n(LYGm2) \nN= \nSanctioned \nintake \nof \nthe \nprogram \n(as \nper \nAICTE \n/Competent authority) \n \n \n \n \n \n \n \nN1=   Total no. of students admitted \nin the 1st year minus the no. \nof students, who migrated to \nother programs/ institutions \nplus no. of students, who \nmigrated to this program \n \n \n \n \n \n \n \nN2= Number of students admitted \nin 2nd year in the same batch \nvia lateral entry including \nleftover seats  \n \n \n \n \n \n \n \nN3= Separate division if any \n \n \n \n \n \n \n \nN4= Total no. of students admitted \nin \nthe \n1st \nyear \nvia \nall \nsupernumerary quotas \n \n \n \n \n \n \n \nTotal number of students admitted \nin the program (N1 + N2 + \nN3 + N4) - excluding those \nadmitted through multiple \nentry and exit points. \n \n \n \n \n \n \n \n \nCAY= Current Academic Year. \nCAYm1= Current Academic Year Minus 1= Current Assessment Year. \nCAYm2= Current Academic Year Minus 2= Current Assessment Year Minus 1. \nLYG= Last Year Graduate. \nLYGm1= Last Year Graduate Minus 1. \nLYGm2= Last Year Graduate Minus 2. \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        405.5,
+        31.8,
+        627.4,
+        44.5
+      ]
+    },
+    {
+      "text": "Criterion 4: Students’ Performance (120)",
+      "bbox": [
+        63.4,
+        72.1,
+        345.3,
+        86.6
+      ]
+    },
+    {
+      "text": "Table No. 4A: Admission details for the program excluding those admitted through multiple entry and exit points.",
+      "bbox": [
+        127.1,
+        98.9,
+        709.4,
+        110.9
+      ]
+    },
+    {
+      "text": "Item (Information is to be",
+      "bbox": [
+        69.0,
+        111.5,
+        250.2,
+        123.5
+      ]
+    },
+    {
+      "text": "CAY",
+      "bbox": [
+        269.1,
+        111.5,
+        294.8,
+        123.5
+      ]
+    },
+    {
+      "text": "CAYm1",
+      "bbox": [
+        318.8,
+        111.5,
+        362.3,
+        123.5
+      ]
+    },
+    {
+      "text": "CAYm2",
+      "bbox": [
+        379.5,
+        111.5,
+        423.0,
+        123.5
+      ]
+    },
+    {
+      "text": "CAYm3",
+      "bbox": [
+        437.7,
+        111.5,
+        481.2,
+        123.5
+      ]
+    },
+    {
+      "text": "CAYm4",
+      "bbox": [
+        511.3,
+        111.5,
+        554.8,
+        123.5
+      ]
+    },
+    {
+      "text": "CAYm5",
+      "bbox": [
+        591.0,
+        111.5,
+        634.5,
+        123.5
+      ]
+    },
+    {
+      "text": "CAYm6",
+      "bbox": [
+        671.7,
+        111.5,
+        715.2,
+        123.5
+      ]
+    },
+    {
+      "text": "provided cumulatively for all",
+      "bbox": [
+        69.0,
+        123.7,
+        250.2,
+        135.8
+      ]
+    },
+    {
+      "text": "(LYG)",
+      "bbox": [
+        513.7,
+        123.7,
+        549.8,
+        135.8
+      ]
+    },
+    {
+      "text": "(LYGm1)",
+      "bbox": [
+        584.5,
+        123.7,
+        638.3,
+        135.8
+      ]
+    },
+    {
+      "text": "(LYGm2)",
+      "bbox": [
+        666.6,
+        123.7,
+        720.4,
+        135.8
+      ]
+    },
+    {
+      "text": "the",
+      "bbox": [
+        69.0,
+        135.8,
+        90.8,
+        147.9
+      ]
+    },
+    {
+      "text": "shifts",
+      "bbox": [
+        108.1,
+        135.8,
+        142.7,
+        147.9
+      ]
+    },
+    {
+      "text": "with",
+      "bbox": [
+        160.1,
+        135.8,
+        188.5,
+        147.9
+      ]
+    },
+    {
+      "text": "explicit",
+      "bbox": [
+        205.8,
+        135.8,
+        250.2,
+        147.9
+      ]
+    },
+    {
+      "text": "headings, wherever applicable)",
+      "bbox": [
+        69.0,
+        147.9,
+        249.7,
+        160.0
+      ]
+    },
+    {
+      "text": "N=",
+      "bbox": [
+        67.9,
+        160.7,
+        87.0,
+        172.7
+      ]
+    },
+    {
+      "text": "Sanctioned",
+      "bbox": [
+        96.2,
+        160.7,
+        155.4,
+        172.7
+      ]
+    },
+    {
+      "text": "intake",
+      "bbox": [
+        164.6,
+        160.7,
+        199.0,
+        172.7
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        208.3,
+        160.7,
+        221.3,
+        172.7
+      ]
+    },
+    {
+      "text": "the",
+      "bbox": [
+        230.5,
+        160.7,
+        250.3,
+        172.7
+      ]
+    },
+    {
+      "text": "program",
+      "bbox": [
+        99.5,
+        172.8,
+        145.7,
+        184.9
+      ]
+    },
+    {
+      "text": "(as",
+      "bbox": [
+        156.1,
+        174.8,
+        175.5,
+        186.9
+      ]
+    },
+    {
+      "text": "per",
+      "bbox": [
+        185.9,
+        174.8,
+        205.9,
+        186.9
+      ]
+    },
+    {
+      "text": "AICTE",
+      "bbox": [
+        216.4,
+        174.8,
+        250.4,
+        186.9
+      ]
+    },
+    {
+      "text": "/Competent authority)",
+      "bbox": [
+        99.5,
+        184.9,
+        216.3,
+        199.0
+      ]
+    },
+    {
+      "text": "N1=   Total no. of students admitted",
+      "bbox": [
+        67.9,
+        199.6,
+        250.4,
+        211.6
+      ]
+    },
+    {
+      "text": "in the 1st year minus the no.",
+      "bbox": [
+        99.5,
+        211.7,
+        250.4,
+        223.8
+      ]
+    },
+    {
+      "text": "of students, who migrated to",
+      "bbox": [
+        99.5,
+        223.9,
+        250.4,
+        236.0
+      ]
+    },
+    {
+      "text": "other programs/ institutions",
+      "bbox": [
+        99.5,
+        236.0,
+        250.4,
+        248.1
+      ]
+    },
+    {
+      "text": "plus no. of students, who",
+      "bbox": [
+        99.5,
+        248.2,
+        250.4,
+        260.2
+      ]
+    },
+    {
+      "text": "migrated to this program",
+      "bbox": [
+        99.5,
+        260.4,
+        229.7,
+        272.5
+      ]
+    },
+    {
+      "text": "N2= Number of students admitted",
+      "bbox": [
+        67.9,
+        273.0,
+        250.3,
+        285.1
+      ]
+    },
+    {
+      "text": "in 2nd year in the same batch",
+      "bbox": [
+        99.5,
+        285.1,
+        250.4,
+        297.2
+      ]
+    },
+    {
+      "text": "via lateral entry including",
+      "bbox": [
+        99.5,
+        297.4,
+        250.3,
+        309.5
+      ]
+    },
+    {
+      "text": "leftover seats",
+      "bbox": [
+        99.5,
+        309.5,
+        174.8,
+        321.6
+      ]
+    },
+    {
+      "text": "N3= Separate division if any",
+      "bbox": [
+        67.9,
+        322.1,
+        215.2,
+        334.2
+      ]
+    },
+    {
+      "text": "N4= Total no. of students admitted",
+      "bbox": [
+        67.9,
+        343.7,
+        250.3,
+        355.8
+      ]
+    },
+    {
+      "text": "in",
+      "bbox": [
+        99.5,
+        355.9,
+        112.1,
+        368.0
+      ]
+    },
+    {
+      "text": "the",
+      "bbox": [
+        120.8,
+        355.9,
+        140.5,
+        368.0
+      ]
+    },
+    {
+      "text": "1st",
+      "bbox": [
+        149.3,
+        355.9,
+        165.3,
+        368.0
+      ]
+    },
+    {
+      "text": "year",
+      "bbox": [
+        174.0,
+        355.9,
+        199.7,
+        368.0
+      ]
+    },
+    {
+      "text": "via",
+      "bbox": [
+        208.4,
+        355.9,
+        226.7,
+        368.0
+      ]
+    },
+    {
+      "text": "all",
+      "bbox": [
+        235.4,
+        355.9,
+        250.4,
+        368.0
+      ]
+    },
+    {
+      "text": "supernumerary quotas",
+      "bbox": [
+        99.5,
+        368.1,
+        217.1,
+        380.1
+      ]
+    },
+    {
+      "text": "Total number of students admitted",
+      "bbox": [
+        67.9,
+        380.7,
+        250.3,
+        392.7
+      ]
+    },
+    {
+      "text": "in the program (N1 + N2 +",
+      "bbox": [
+        99.5,
+        392.9,
+        250.5,
+        405.0
+      ]
+    },
+    {
+      "text": "N3 + N4) - excluding those",
+      "bbox": [
+        99.5,
+        405.1,
+        250.4,
+        417.1
+      ]
+    },
+    {
+      "text": "admitted through multiple",
+      "bbox": [
+        99.5,
+        417.2,
+        250.3,
+        429.2
+      ]
+    },
+    {
+      "text": "entry and exit points.",
+      "bbox": [
+        99.5,
+        429.3,
+        211.2,
+        441.4
+      ]
+    },
+    {
+      "text": "CAY= Current Academic Year.",
+      "bbox": [
+        63.4,
+        454.1,
+        217.6,
+        466.2
+      ]
+    },
+    {
+      "text": "CAYm1= Current Academic Year Minus 1= Current Assessment Year.",
+      "bbox": [
+        63.4,
+        466.3,
+        414.9,
+        478.3
+      ]
+    },
+    {
+      "text": "CAYm2= Current Academic Year Minus 2= Current Assessment Year Minus 1.",
+      "bbox": [
+        63.4,
+        478.5,
+        457.3,
+        490.6
+      ]
+    },
+    {
+      "text": "LYG= Last Year Graduate.",
+      "bbox": [
+        63.4,
+        490.6,
+        198.3,
+        502.7
+      ]
+    },
+    {
+      "text": "LYGm1= Last Year Graduate Minus 1.",
+      "bbox": [
+        63.4,
+        502.7,
+        256.9,
+        514.8
+      ]
+    },
+    {
+      "text": "LYGm2= Last Year Graduate Minus 2.",
+      "bbox": [
+        63.4,
+        515.0,
+        256.9,
+        527.1
+      ]
+    },
+    {
+      "text": "18",
+      "bbox": [
+        392.9,
+        551.4,
+        406.6,
+        562.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No. 4A: Admission details for the program excluding those admitted through multiple entry and exit points."
+  ],
+  "tables": [
+    {
+      "page": 18,
+      "bbox": [
+        63.6,
+        111.3,
+        733.5,
+        441.7
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "",
+          "Item (Information is to be",
+          "",
+          "",
+          "CAY",
+          "",
+          "",
+          "CAYm1",
+          "",
+          "",
+          "CAYm2",
+          "",
+          "CAYm3",
+          "CAYm4 (LYG)",
+          "CAYm5 (LYGm1)",
+          "CAYm6 (LYGm2)"
+        ],
+        [
+          "",
+          "provided cumulatively for all",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "the shifts with explicit",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "headings, wherever applicable)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N= Sanctioned intake of the program (as per AICTE /Competent authority)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/ institutions plus no. of students, who migrated to this program",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N2= Number of students admitted in 2nd year in the same batch via lateral entry including leftover seats",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N3= Separate division if any",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N4= Total no. of students admitted in the 1st year via all supernumerary quotas",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Total number of students admitted in the program (N1 + N2 + N3 + N4) - excluding those admitted through multiple entry and exit points.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 18,
+      "bbox": [
+        24.0,
+        92.9,
+        768.0,
+        588.0
+      ],
+      "caption": "Table No. 4A: Admission details for the program excluding those admitted through multiple entry and exit points.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

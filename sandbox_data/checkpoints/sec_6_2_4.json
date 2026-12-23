@@ -1,0 +1,695 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.2.4",
+      "parent_code": "6.2",
+      "title": "Sponsored Research Project",
+      "scope": "DEPARTMENT",
+      "marks": 15.0,
+      "source_pages": [
+        43,
+        44
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "List funded sponsored research projects from external sources including CSR, with PI/Co-PI, department, title, funding agency, sanctioned amount/duration/year and cumulative funding received in CAYm1, CAYm2, CAYm3, scored by amount bands.",
+        "expected_evidence_artifacts": [
+          "Sanction letters / funding agency award documents for sponsored research projects",
+          "Project-wise funding receipt / disbursement records for CAYm1, CAYm2, CAYm3",
+          "Department-wise list of sponsored projects with PI, Co-PI, title, duration and sanctioned amount"
+        ],
+        "mandatory_dimensions": [
+          "PI name",
+          "Co-PI names if any",
+          "Name of Dept. where project is sanctioned",
+          "Project title",
+          "Name of Funding agency",
+          "Duration of the project",
+          "Amount (Lacs) sanctioned",
+          "Amount received (Rs.) in CAYm1",
+          "Amount received (Rs.) in CAYm2",
+          "Amount received (Rs.) in CAYm3",
+          "Total Amount (Lacs) Received for the Past 3 Years"
+        ],
+        "entity_grain": "PROJECT",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Only sponsored research projects will be considered. Infrastructure-based projects will not be considered here.",
+          "Do not give duplicate data from sections 6.2.5 and 6.2.6."
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.2.4.1",
+          "caption": "Table No. 6.2.4.1: List of sponsored research projects received from external agencies.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            43,
+            44
+          ],
+          "bbox": null,
+          "header_rows": [
+            [
+              "S.N.",
+              "PI name",
+              "Co-PI names if any",
+              "Name of the Dept., where project is sanctioned",
+              "Project title*",
+              "Name of the Funding agency",
+              "Duration of the project",
+              "Amount (Lacs)",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3",
+              "Total Amount (Lacs) Received for the Past 3 Years"
+            ],
+            [
+              "S.N.",
+              "PI name",
+              "Co-PI names if any",
+              "Name of the Dept., where project is sanctioned",
+              "Project title*",
+              "Name of the Funding agency",
+              "Duration of the project",
+              "Amount (Lacs)",
+              "Amount received (Rs.)",
+              "Amount received (Rs.)",
+              "Amount received (Rs.)",
+              "Total Amount (Lacs) Received for the Past 3 Years"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "PI name",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Co-PI names if any",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Name of the Dept., where project is sanctioned",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Project title*",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Name of the Funding agency",
+              "data_type": "str"
+            },
+            {
+              "index": 6,
+              "label": "Duration of the project",
+              "data_type": "str"
+            },
+            {
+              "index": 7,
+              "label": "Amount (Lacs)",
+              "data_type": "float"
+            },
+            {
+              "index": 8,
+              "label": "CAYm1 - Amount received (Rs.)",
+              "data_type": "float"
+            },
+            {
+              "index": 9,
+              "label": "CAYm2 - Amount received (Rs.)",
+              "data_type": "float"
+            },
+            {
+              "index": 10,
+              "label": "CAYm3 - Amount received (Rs.)",
+              "data_type": "float"
+            },
+            {
+              "index": 11,
+              "label": "Total Amount (Lacs) Received for the Past 3 Years",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "PROJECT"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "amount_lacs",
+          "marks"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "marks",
+            "expression": "15.0 if amount_lacs >= 20 else 12.0 if amount_lacs >= 16 else 9.0 if amount_lacs >= 12 else 6.0 if amount_lacs >= 8 else 3.0 if amount_lacs >= 4 else 1.0 if amount_lacs >= 1 else 0.0",
+            "brackets": [
+              {
+                "label": ">= 20 Lacs",
+                "condition": "amount_lacs >= 20",
+                "score": 15.0
+              },
+              {
+                "label": ">= 16 Lacs and < 20 Lacs",
+                "condition": "amount_lacs >= 16 and amount_lacs < 20",
+                "score": 12.0
+              },
+              {
+                "label": ">= 12 Lacs and < 16 Lacs",
+                "condition": "amount_lacs >= 12 and amount_lacs < 16",
+                "score": 9.0
+              },
+              {
+                "label": ">= 8 Lacs and < 12 Lacs",
+                "condition": "amount_lacs >= 8 and amount_lacs < 12",
+                "score": 6.0
+              },
+              {
+                "label": ">= 4 Lacs and < 8 Lacs",
+                "condition": "amount_lacs >= 4 and amount_lacs < 8",
+                "score": 3.0
+              },
+              {
+                "label": ">= 1 Lacs and < 4 Lacs",
+                "condition": "amount_lacs >= 1 and amount_lacs < 4",
+                "score": 1.0
+              },
+              {
+                "label": "< 1 Lac",
+                "condition": "amount_lacs < 1",
+                "score": 0.0
+              }
+            ]
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "Boundary >=20 Lacs",
+            "formula_target": "marks",
+            "inputs": {
+              "amount_lacs": 20
+            },
+            "expected_output": 15.0,
+            "computed_output": 15.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 2,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.2.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 43
+              },
+              "result_summary": "Detected 6 table candidate(s) on page 43:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 82.6, 539.9, 173.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Item\", \"CAYm1\", \"CAYm2\", \"CAYm3\"], [\"1\", \"No. of peer reviewed journal p",
+              "duration_ms": 1.39,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 43,
+                "bbox": [
+                  60.0,
+                  570.0,
+                  550.0,
+                  780.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 43 (bbox=[60.0, 570.0, 550.0, 780.0], 43444 bytes). Inspect visually.",
+              "duration_ms": 75.16,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 44
+              },
+              "result_summary": "Page 44 (612x792pt) | Captions: Table No. 6.2.5.1: List of consultancy projects received from external agencies. | Math signal: True\n \n \n44 \n \nNATIONAL BOARD OF ACCREDITATION \nAmount received (Rs.)   \nCAYm2 \n1 \n \n \n \n \n \n \n \n… \n \n \n \n \n \n \n",
+              "duration_ms": 1.21,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 44,
+                "bbox": [
+                  60.0,
+                  40.0,
+                  550.0,
+                  300.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 44 (bbox=[60.0, 40.0, 550.0, 300.0], 39857 bytes). Inspect visually.",
+              "duration_ms": 84.09,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "15.0 if amount > 20 else (12.0 if amount > 16 and amount < 20 else (9.0 if amount > 12 and amount < 16 else (6.0 if amount > 8 and amount < 12 else (3.0 if amount > 4 and amount < 8 else (1.0 if amount > 1 and amount < 4 else (0.0 if amount < 1 else 0.0))))))",
+                "inputs": {
+                  "amount": 21
+                },
+                "expected_output": 15.0
+              },
+              "result_summary": "PASS: computed=15.0, expected=15.0 for expr='15.0 if amount > 20 else (12.0 if amount > 16 and amount < 20 else (9.0 if amount > 12 and amount < 16 else (6.0 if amount > 8 and amount < 12 else (3.0 if amount > 4 and amount < 8 else (1.0 if ",
+              "duration_ms": 1.49,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "List funded sponsored research projects from external sources including CSR, with PI/Co-PI, department, title, funding agency, sanctioned amount/duration/year and cumulative amounts received in CAYm1-CAYm3, scored by total amount bands.",
+                    "expected_evidence_artifacts": [
+                      "Sanction letters / funding approval documents from external agencies for each sponsored research project",
+                      "Project agreements showing PI, Co-PI, sanctioned department, title, funding agency, sanctioned amount and duration",
+                      "Bank / finance records of amounts received in CAYm1, CAYm2 and CAYm3"
+                    ],
+                    "mandatory_dimensions": [
+                      "PI name",
+                      "Co-PI names if any",
+                      "Name of Dept. where project is sanctioned",
+                      "Project title",
+                      "Name of Funding agency",
+                      "Duration of the project",
+                      "Amount (Lacs) sanctioned",
+                      "Amount received (Rs.) in CAYm1",
+                      "Amount received (Rs.) in CAYm2",
+                      "Amount received (Rs.) in CAYm3",
+                      "Total Amount (Lacs) Received for the Past 3 Years"
+                    ],
+                    "entity_grain": "PROJECT",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Do not give duplicate data from sections 6.2.5 and 6.2.6",
+                      "Only sponsored research projects will be considered. Infrastructure-based projects will not be considered here"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.2.4.1",
+                      "caption": "Table No. 6.2.4.1: List of sponsored research projects received from external agencies.",
+                      "archetype": "banded_repeating_table",
+                      "page_span": [
+                        43,
+                        44
+                      ],
+                      "bbox": [
+                        72.2,
+                        595.0,
+                        539.9,
+                        705.1
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "PI name",
+                          "Co-PI names if any",
+                          "Name of the Dept., where project is sanctioned",
+                          "Project title*",
+                          "Name of the Funding agency",
+                          "Duration of the project",
+                          "Amount (Lacs)"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [
+                        "Total Amount (Lacs) Received for the Past 3 Years"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+                        "repeat_table_instances_for": "each sponsored research project per year group (CAYm1, CAYm2, CAYm3)"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "amount",
+                      "marks"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "marks",
+                        "expression": "15.0 if amount > 20 else (12.0 if amount > 16 and amount < 20 else (9.0 if amount > 12 and amount < 16 else (6.0 if amount > 8 and amount < 12 else (3.0 if amount > 4 and amount < 8 else (1.0 if amount > 1 and amount < 4 else (0.0 if amount < 1 else 0.0))))))",
+                        "brackets": [
+                          {
+                            "label": ">20 Lacs",
+                            "condition": "amount > 20",
+                            "score": 15.0
+                          },
+                          {
+                            "label": ">16 Lacs and < 20 lacs",
+                            "condition": "amount > 16 and amount < 20",
+                            "score": 12.0
+                          },
+                          {
+                            "label": ">12 Lacs and < 16 lacs",
+                            "condition": "amount > 12 and amount < 16",
+                            "score": 9.0
+                          },
+                          {
+                            "label": "> 8 Lacs and < 12 lacs",
+                            "condition": "amount > 8 and amount < 12",
+                            "score": 6.0
+                          },
+                          {
+                            "label": "> 4 Lacs and < 8 lacs",
+                            "condition": "amount > 4 and amount < 8",
+                            "score": 3.0
+                          },
+                          {
+                            "label": "> 1 Lacs and < 4 lacs",
+                            "condition": "amount > 1 and amount < 4",
+                            "score": 1.0
+                          },
+                          {
+                            "label": "< 1 Lac",
+                            "condition": "amount < 1",
+                            "score": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Amount >20 Lacs",
+                        "formula_target": "marks",
+                        "inputs": {
+                          "amount": 21
+                        },
+                        "expected_output": 15.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Table 6.2.4.1 leaf_columns missing the three 'Amount received (Rs.)' columns under the merged parent headers CAYm1, CAYm2 and CAYm3 - only 8 columns extracted, original has 11 leaf columns",
+              "Broken merged parent->child header structure: header_rows does not include the CAYm1 / CAYm2 / CAYm3 parent row spanning the Amount received columns",
+              "'Total Amount (Lacs) Received for the Past 3 Years' incorrectly placed in footer_rows instead of as a leaf column in the table header",
+              "Scoring brackets use strict '>' instead of the image's '≥' thresholds (e.g. '≥20 Lacs – 15 Marks', '≥16 Lacs and < 20 lacs – 12 Marks', etc.), changing boundary handling in math formula"
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 58411.82,
+          "prompt_tokens": 32628,
+          "completion_tokens": 2819
+        },
+        {
+          "round_index": 2,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 43
+              },
+              "result_summary": "Rendered PNG crop of page 43 (bbox=full_page, 408709 bytes). Inspect visually.",
+              "duration_ms": 1001.37,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 44
+              },
+              "result_summary": "Rendered PNG crop of page 44 (bbox=full_page, 313552 bytes). Inspect visually.",
+              "duration_ms": 503.48,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "15.0 if amount_lacs >= 20 else 12.0 if amount_lacs >= 16 else 9.0 if amount_lacs >= 12 else 6.0 if amount_lacs >= 8 else 3.0 if amount_lacs >= 4 else 1.0 if amount_lacs >= 1 else 0.0",
+                "inputs": {
+                  "amount_lacs": 20
+                },
+                "expected_output": 15.0
+              },
+              "result_summary": "PASS: computed=15.0, expected=15.0 for expr='15.0 if amount_lacs >= 20 else 12.0 if amount_lacs >= 16 else 9.0 if amount_lacs >= 12 else 6.0 if amount_lacs >= 8 else 3.0 if amount_lacs >= 4 else 1.0 if amount_lacs >= 1 else 0.0'",
+              "duration_ms": 0.73,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "List funded sponsored research projects from external sources including CSR, with PI/Co-PI, department, title, funding agency, sanctioned amount/duration/year and cumulative funding received in CAYm1, CAYm2, CAYm3, scored by amount bands.",
+                    "expected_evidence_artifacts": [
+                      "Sanction letters / funding agency award documents for sponsored research projects",
+                      "Project-wise funding receipt / disbursement records for CAYm1, CAYm2, CAYm3",
+                      "Department-wise list of sponsored projects with PI, Co-PI, title, duration and sanctioned amount"
+                    ],
+                    "mandatory_dimensions": [
+                      "PI name",
+                      "Co-PI names if any",
+                      "Name of Dept. where project is sanctioned",
+                      "Project title",
+                      "Name of Funding agency",
+                      "Duration of the project",
+                      "Amount (Lacs) sanctioned",
+                      "Amount received (Rs.) in CAYm1",
+                      "Amount received (Rs.) in CAYm2",
+                      "Amount received (Rs.) in CAYm3",
+                      "Total Amount (Lacs) Received for the Past 3 Years"
+                    ],
+                    "entity_grain": "PROJECT",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Only sponsored research projects will be considered. Infrastructure-based projects will not be considered here.",
+                      "Do not give duplicate data from sections 6.2.5 and 6.2.6."
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.2.4.1",
+                      "caption": "Table No. 6.2.4.1: List of sponsored research projects received from external agencies.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        43,
+                        44
+                      ],
+                      "bbox": null,
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "PI name",
+                          "Co-PI names if any",
+                          "Name of the Dept., where project is sanctioned",
+                          "Project title*",
+                          "Name of the Funding agency",
+                          "Duration of the project",
+                          "Amount (Lacs)",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3",
+                          "Total Amount (Lacs) Received for the Past 3 Years"
+                        ],
+                        [
+                          "S.N.",
+                          "PI name",
+                          "Co-PI names if any",
+                          "Name of the Dept., where project is sanctioned",
+                          "Project title*",
+                          "Name of the Funding agency",
+                          "Duration of the project",
+                          "Amount (Lacs)",
+                          "Amount received (Rs.)",
+                          "Amount received (Rs.)",
+                          "Amount received (Rs.)",
+                          "Total Amount (Lacs) Received for the Past 3 Years"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "PROJECT"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "amount_lacs",
+                      "marks"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "marks",
+                        "expression": "15.0 if amount_lacs >= 20 else 12.0 if amount_lacs >= 16 else 9.0 if amount_lacs >= 12 else 6.0 if amount_lacs >= 8 else 3.0 if amount_lacs >= 4 else 1.0 if amount_lacs >= 1 else 0.0",
+                        "brackets": [
+                          {
+                            "label": ">= 20 Lacs",
+                            "condition": "amount_lacs >= 20",
+                            "score": 15.0
+                          },
+                          {
+                            "label": ">= 16 Lacs and < 20 Lacs",
+                            "condition": "amount_lacs >= 16 and amount_lacs < 20",
+                            "score": 12.0
+                          },
+                          {
+                            "label": ">= 12 Lacs and < 16 Lacs",
+                            "condition": "amount_lacs >= 12 and amount_lacs < 16",
+                            "score": 9.0
+                          },
+                          {
+                            "label": ">= 8 Lacs and < 12 Lacs",
+                            "condition": "amount_lacs >= 8 and amount_lacs < 12",
+                            "score": 6.0
+                          },
+                          {
+                            "label": ">= 4 Lacs and < 8 Lacs",
+                            "condition": "amount_lacs >= 4 and amount_lacs < 8",
+                            "score": 3.0
+                          },
+                          {
+                            "label": ">= 1 Lacs and < 4 Lacs",
+                            "condition": "amount_lacs >= 1 and amount_lacs < 4",
+                            "score": 1.0
+                          },
+                          {
+                            "label": "< 1 Lac",
+                            "condition": "amount_lacs < 1",
+                            "score": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Boundary >=20 Lacs",
+                        "formula_target": "marks",
+                        "inputs": {
+                          "amount_lacs": 20
+                        },
+                        "expected_output": 15.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.07,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 2,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 62348.13,
+          "prompt_tokens": 21881,
+          "completion_tokens": 3062
+        }
+      ],
+      "llm_calls_made": 12,
+      "total_prompt_tokens": 54509,
+      "total_completion_tokens": 5881,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

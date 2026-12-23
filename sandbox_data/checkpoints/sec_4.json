@@ -1,0 +1,1320 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4",
+      "parent_code": "PART_B",
+      "title": "Students’ Performance",
+      "scope": "PROGRAM",
+      "marks": 120.0,
+      "source_pages": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Report admissions (excluding and through multiple entry/exit) and graduations within stipulated period for program batches CAY to CAYm6, cumulatively for all shifts.",
+        "expected_evidence_artifacts": [
+          "AICTE/competent authority sanctioned intake letter",
+          "Admission register / admission details sheet by year and shift",
+          "Migration in/out records",
+          "Lateral entry and supernumerary quota admission lists",
+          "Multiple entry/exit admission and exit records",
+          "Graduation / degree award list with backlog status by year of entry"
+        ],
+        "mandatory_dimensions": [
+          "Sanctioned intake N",
+          "1st year admissions net of migration N1",
+          "2nd year lateral entry N2",
+          "Separate division N3",
+          "Supernumerary quotas N4",
+          "Multiple entry by year N52/N53/N54 and total N5",
+          "Multiple exit by year N61/N62/N63 and total N6",
+          "Total cohort N1+N2+N3+N4+N5-N6",
+          "Graduated within stipulated period with and without backlogs by year of entry"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY, CAYm1, CAYm2, CAYm3, CAYm4 (LYG), CAYm5 (LYGm1), CAYm6 (LYGm2)",
+        "scope_and_exclusion_rules": [
+          "Table 4A excludes those admitted through multiple entry and exit points",
+          "Information provided cumulatively for all shifts with explicit headings wherever applicable",
+          "N1 is net: minus migrated out plus migrated in"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4A",
+          "caption": "Table No. 4A: Admission details for the program excluding those admitted through multiple entry and exit points.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            18
+          ],
+          "bbox": [
+            63.6,
+            111.3,
+            733.5,
+            441.7
+          ],
+          "header_rows": [
+            [
+              "Item (Information is to be provided cumulatively for all the shifts with explicit headings, wherever applicable)",
+              "CAY",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3",
+              "CAYm4 (LYG)",
+              "CAYm5 (LYGm1)",
+              "CAYm6 (LYGm2)"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item (Information is to be provided cumulatively for all the shifts with explicit headings, wherever applicable)",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAY",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "CAYm1",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "CAYm2",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "CAYm3",
+              "data_type": "int"
+            },
+            {
+              "index": 5,
+              "label": "CAYm4 (LYG)",
+              "data_type": "int"
+            },
+            {
+              "index": 6,
+              "label": "CAYm5 (LYGm1)",
+              "data_type": "int"
+            },
+            {
+              "index": 7,
+              "label": "CAYm6 (LYGm2)",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "N= Sanctioned intake of the program (as per AICTE /Competent authority)",
+            "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/ institutions plus no. of students, who migrated to this program",
+            "N2= Number of students admitted in 2nd year in the same batch via lateral entry including leftover seats",
+            "N3= Separate division if any",
+            "N4= Total no. of students admitted in the 1st year via all supernumerary quotas"
+          ],
+          "footer_rows": [
+            "Total number of students admitted in the program (N1 + N2 + N3 + N4) - excluding those admitted through multiple entry and exit points."
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        },
+        {
+          "table_id": "4B",
+          "caption": "Table No. 4B: Admission details for the program through multiple entry and exit points.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            19,
+            20
+          ],
+          "bbox": [
+            63.6,
+            359.7,
+            733.5,
+            520.8
+          ],
+          "header_rows": [
+            [
+              "Item (No. of students admitted/exited through multiple entry and exit points) in the respective batch",
+              "CAY",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3",
+              "CAYm4 (LYG)",
+              "CAYm5 (LYGm1)",
+              "CAYm6 (LYGm2)"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item (No. of students admitted/exited through multiple entry and exit points) in the respective batch",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAY",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "CAYm1",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "CAYm2",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "CAYm3",
+              "data_type": "int"
+            },
+            {
+              "index": 5,
+              "label": "CAYm4 (LYG)",
+              "data_type": "int"
+            },
+            {
+              "index": 6,
+              "label": "CAYm5 (LYGm1)",
+              "data_type": "int"
+            },
+            {
+              "index": 7,
+              "label": "CAYm6 (LYGm2)",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "N5 (Multiple entry)",
+            "N52= No. of students admitted in 2nd year via multiple entry and exit points in same batch",
+            "N53= No. of students admitted in 3rd year via multiple entry and exit points in same batch",
+            "N54= No. of students admitted in 4th year via multiple entry and exit points in same batch",
+            "N5=N52+N53+N54",
+            "N6 (Multiple exit)",
+            "N61= No. of students exits after 1st year via multiple entry and exit points in same batch",
+            "N62= No. of students exit after 2nd year via multiple entry and exit points",
+            "N63= No. of students exit after 3rd year via multiple entry and exit points in same batch",
+            "N6=N61+N62+N63"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        },
+        {
+          "table_id": "4C",
+          "caption": "Table No. 4C: No. of students graduated within the stipulated period of the program.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            21
+          ],
+          "bbox": [
+            63.6,
+            331.3,
+            733.5,
+            524.7
+          ],
+          "header_rows": [
+            [
+              "Year of entry",
+              "Total no. of students (N1 + N2 + N3+ N4+N5-N6 as defined above)",
+              "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - I Year",
+              "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - II Year",
+              "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - III Year",
+              "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - IV Year"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Year of entry",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Total no. of students (N1 + N2 + N3+ N4+N5-N6 as defined above)",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - I Year",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - II Year",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - III Year",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - IV Year",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [
+            "CAY",
+            "CAYm1",
+            "CAYm2",
+            "CAYm3",
+            "CAYm4 (LYG)",
+            "CAYm5 (LYGm1)",
+            "CAYm6 (LYGm2)"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [
+        {
+          "label": "Example for Table No.4A",
+          "kind": "table_sample",
+          "sample_text": "CAY 2023-24: N=120, N1=120, N2=00, N3=00, N4=00, Total=120; CAYm1 2022-23: N1=120, N2=11, N4=01, Total=132",
+          "source_pages": [
+            19
+          ]
+        },
+        {
+          "label": "Example for Table No.4B",
+          "kind": "table_sample",
+          "sample_text": "LYGm2 2017-18: N52=2(a), N53=1(b), N54=1(c), N5=4; N61=1(d), N62=1(e), N63=0(f), N6=2",
+          "source_pages": [
+            20
+          ]
+        },
+        {
+          "label": "Example for Table No.4C",
+          "kind": "table_sample",
+          "sample_text": "2022-23 CAYm1: Total 133 (120+11+0+1+2-1), graduated 128; 2021-22: 125 (116+9+0+0+1-1), 123",
+          "source_pages": [
+            22
+          ]
+        }
+      ],
+      "math": {
+        "exports_variables": [
+          "N",
+          "N1",
+          "N2",
+          "N3",
+          "N4",
+          "N52",
+          "N53",
+          "N54",
+          "N5",
+          "N61",
+          "N62",
+          "N63",
+          "N6"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "Total_4A",
+            "expression": "N1 + N2 + N3 + N4",
+            "brackets": []
+          },
+          {
+            "target_symbol": "N5",
+            "expression": "N52 + N53 + N54",
+            "brackets": []
+          },
+          {
+            "target_symbol": "N6",
+            "expression": "N61 + N62 + N63",
+            "brackets": []
+          },
+          {
+            "target_symbol": "Total_cohort_4C",
+            "expression": "N1 + N2 + N3 + N4 + N5 - N6",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "4A CAYm1",
+            "formula_target": "Total_4A",
+            "inputs": {
+              "N1": 120,
+              "N2": 11,
+              "N3": 0,
+              "N4": 1
+            },
+            "expected_output": 132.0,
+            "computed_output": 132.0,
+            "passed": true
+          },
+          {
+            "label": "4B LYGm2 multiple entry",
+            "formula_target": "N5",
+            "inputs": {
+              "N52": 2,
+              "N53": 1,
+              "N54": 1
+            },
+            "expected_output": 4.0,
+            "computed_output": 4.0,
+            "passed": true
+          },
+          {
+            "label": "4B LYGm2 multiple exit",
+            "formula_target": "N6",
+            "inputs": {
+              "N61": 1,
+              "N62": 1,
+              "N63": 0
+            },
+            "expected_output": 2.0,
+            "computed_output": 2.0,
+            "passed": true
+          },
+          {
+            "label": "4C CAYm1 cohort",
+            "formula_target": "Total_cohort_4C",
+            "inputs": {
+              "N1": 120,
+              "N2": 11,
+              "N3": 0,
+              "N4": 1,
+              "N5": 2,
+              "N6": 1
+            },
+            "expected_output": 133.0,
+            "computed_output": 133.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 2,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 18
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 18:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 111.3, 733.5, 441.7], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"\", \"Item (Information is to be\", \"\", \"\", \"CAY\", \"\", \"\", \"CAYm1\", \"\", \"\", \"CAYm2",
+              "duration_ms": 2.59,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 19
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 19:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 84.5, 733.5, 334.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Item (Information is to be provided cumulatively for all the shifts with explici",
+              "duration_ms": 4.98,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 20
+              },
+              "result_summary": "Detected 3 table candidate(s) on page 20:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 222.8, 733.4, 531.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Item (No. of students admitted/exited through multiple entry and exit points) i",
+              "duration_ms": 4.07,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 21
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 21:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 331.3, 733.5, 524.7], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Year of entry\", \"Total no. of students (N1 + N2 + N3+ N4+N5-N6 as defined above",
+              "duration_ms": 1.28,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 21,
+                "bbox": [
+                  63.6,
+                  331.3,
+                  733.5,
+                  524.7
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 21 (bbox=[63.6, 331.3, 733.5, 524.7], 119078 bytes). Inspect visually.",
+              "duration_ms": 223.89,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 22
+              },
+              "result_summary": "Page 22 (792x612pt) | Captions: Example for Table No.4C: No. of students graduated within the stipulated period of the program. | Math signal: False\n \n \n22 \n \nNATIONAL BOARD OF ACCREDITATION \nExample for Table No.4C: No. of students graduat",
+              "duration_ms": 2.65,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 7,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "N1 + N2 + N3 + N4",
+                "inputs": {
+                  "N1": 120,
+                  "N2": 11,
+                  "N3": 0,
+                  "N4": 1
+                },
+                "expected_output": 132.0
+              },
+              "result_summary": "PASS: computed=132.0, expected=132.0 for expr='N1 + N2 + N3 + N4'",
+              "duration_ms": 1.14,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 8,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "N52 + N53 + N54",
+                "inputs": {
+                  "N52": 2,
+                  "N53": 1,
+                  "N54": 1
+                },
+                "expected_output": 4.0
+              },
+              "result_summary": "PASS: computed=4.0, expected=4.0 for expr='N52 + N53 + N54'",
+              "duration_ms": 1.21,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 9,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "N61 + N62 + N63",
+                "inputs": {
+                  "N61": 1,
+                  "N62": 1,
+                  "N63": 0
+                },
+                "expected_output": 2.0
+              },
+              "result_summary": "PASS: computed=2.0, expected=2.0 for expr='N61 + N62 + N63'",
+              "duration_ms": 0.65,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 10,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 120.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Report program admission strength (excluding and including multiple entry/exit) and graduation within stipulated period for CAY through CAYm6/LYGm2, to assess student performance and intake utilisation.",
+                    "expected_evidence_artifacts": [
+                      "AICTE/competent authority sanctioned intake approval for program",
+                      "Admission register / admission list by year, shift, quota and entry year",
+                      "Migration-in / migration-out records for 1st year students",
+                      "Lateral entry / leftover seat admission records for 2nd year same batch",
+                      "Separate division / supernumerary quota admission records",
+                      "Multiple entry admission records by 2nd/3rd/4th year and multiple exit records after 1st/2nd/3rd year",
+                      "Graduation / degree award records showing stipulated-period completion with and without backlogs by year of entry"
+                    ],
+                    "mandatory_dimensions": [
+                      "Sanctioned intake N per year",
+                      "N1 1st-year admissions net of migration",
+                      "N2 lateral entry 2nd-year same batch including leftover seats",
+                      "N3 separate division",
+                      "N4 supernumerary quota 1st-year admissions",
+                      "Total admitted excluding multiple entry/exit (N1+N2+N3+N4)",
+                      "N52/N53/N54 multiple entry by year, N5 total",
+                      "N61/N62/N63 multiple exit by year, N6 total",
+                      "Total cohort N1+N2+N3+N4+N5-N6",
+                      "Graduated within stipulated period by I/II/III/IV Year (with+without backlogs)"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY, CAYm1, CAYm2, CAYm3, CAYm4 (LYG), CAYm5 (LYGm1), CAYm6 (LYGm2)",
+                    "scope_and_exclusion_rules": [
+                      "Table 4A excludes those admitted through multiple entry and exit points",
+                      "Information provided cumulatively for all shifts with explicit headings wherever applicable",
+                      "Multiple entry/exit counted only in Table 4B, not in 4A total",
+                      "Greyed/shaded cells in Table 4C are not applicable for cohorts not yet reaching that year"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4A",
+                      "caption": "Table No. 4A: Admission details for the program excluding those admitted through multiple entry and exit points.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        18,
+                        19
+                      ],
+                      "bbox": [
+                        63.6,
+                        111.3,
+                        733.5,
+                        441.7
+                      ],
+                      "header_rows": [
+                        [
+                          "Item (Information is to be provided cumulatively for all the shifts with explicit headings, wherever applicable)",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3",
+                          "CAYm4 (LYG)",
+                          "CAYm5 (LYGm1)",
+                          "CAYm6 (LYGm2)"
+                        ],
+                        [
+                          "Item (Information is to be provided cumulatively for all the shifts with explicit headings, wherever applicable)",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3",
+                          "CAYm4 (LYG)",
+                          "CAYm5 (LYGm1)",
+                          "CAYm6 (LYGm2)"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "N= Sanctioned intake of the program (as per AICTE /Competent authority)",
+                        "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/ institutions plus no. of students, who migrated to this program",
+                        "N2= Number of students admitted in 2nd year in the same batch via lateral entry including leftover seats",
+                        "N3= Separate division if any",
+                        "N4= Total no. of students admitted in the 1st year via all supernumerary quotas"
+                      ],
+                      "footer_rows": [
+                        "Total number of students admitted in the program (N1 + N2 + N3 + N4) - excluding those admitted through multiple entry and exit points."
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    },
+                    {
+                      "table_id": "4B",
+                      "caption": "Table No. 4B: Admission details for the program through multiple entry and exit points.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        19,
+                        20
+                      ],
+                      "bbox": [
+                        63.6,
+                        359.7,
+                        733.5,
+                        520.8
+                      ],
+                      "header_rows": [
+                        [
+                          "Item (No. of students admitted/exited through multiple entry and exit points) in the respective batch",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3",
+                          "CAYm4 (LYG)",
+                          "CAYm5 (LYGm1)",
+                          "CAYm6 (LYGm2)"
+                        ],
+                        [
+                          "Item (No. of students admitted/exited through multiple entry and exit points) in the respective batch",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3",
+                          "CAYm4 (LYG)",
+                          "CAYm5 (LYGm1)",
+                          "CAYm6 (LYGm2)"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "N52= No. of students admitted in 2nd year via multiple entry and exit points in same batch",
+                        "N53= No. of students admitted in 3rd year via multiple entry and exit points in same batch",
+                        "N54= No. of students admitted in 4th year via multiple entry and exit points in same batch",
+                        "N61= No. of students exits after 1st year via multiple entry and exit points in same batch",
+                        "N62= No. of students exit after 2nd year via multiple entry and exit points",
+                        "N63= No. of students exit after 3rd year via multiple entry and exit points in same batch"
+                      ],
+                      "footer_rows": [
+                        "N5=N52+N53+N54",
+                        "N6=N61+N62+N63"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    },
+                    {
+                      "table_id": "4C",
+                      "caption": "Table No. 4C: No. of students graduated within the stipulated period of the program.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        21,
+                        22
+                      ],
+                      "bbox": [
+                        63.6,
+                        331.3,
+                        733.5,
+                        524.7
+                      ],
+                      "header_rows": [
+                        [
+                          "Year of entry",
+                          "Total no. of students (N1 + N2 + N3+ N4+N5-N6 as defined above)",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs]",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs]",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs]",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs]"
+                        ],
+                        [
+                          "Year of entry",
+                          "Total no. of students (N1 + N2 + N3+ N4+N5-N6 as defined above)",
+                          "I Year",
+                          "II Year",
+                          "III Year",
+                          "IV Year"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "CAY",
+                        "CAYm1",
+                        "CAYm2",
+                        "CAYm3",
+                        "CAYm4 (LYG)",
+                        "CAYm5 (LYGm1)",
+                        "CAYm6 (LYGm2)"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Example for Table No.4A: Admission details for the program excluding those admitted through multiple entry and exit points.",
+                      "kind": "table_sample",
+                      "sample_text": "2023-24 CAY: N=120, N1=120, N2=00, N3=00, N4=00, Total=120; 2022-23 CAYm1: N=120, N1=120, N2=11, N3=00, N4=01, Total=132; 2021-22: 120,116,09,00,00,125",
+                      "source_pages": [
+                        19
+                      ]
+                    },
+                    {
+                      "label": "Example for Table No.4B: Admission details for the program through multiple entry and exit points.",
+                      "kind": "table_sample",
+                      "sample_text": "LYGm2 2017-18: N52=2(a), N53=1(b), N54=1(c), N5=4; N61=1(d), N62=1(e), N63=0(f), N6=2. CAY 2023-24 all 0(NA).",
+                      "source_pages": [
+                        20
+                      ]
+                    },
+                    {
+                      "label": "Example for Table No.4C: No. of students graduated within the stipulated period of the program.",
+                      "kind": "table_sample",
+                      "sample_text": "2022-23 CAYm1: Total 133 (120+11+0+1+2-1), I Year graduated 128; 2021-22 CAYm2: Total 125 (116+9+0+0+1-1), I Year 123, II Year 121; 2017-18 CAYm6: Total 134 (120+11+0+0+4-1), I 129, II 127, III 126, IV 124",
+                      "source_pages": [
+                        22
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "N",
+                      "N1",
+                      "N2",
+                      "N3",
+                      "N4",
+                      "N52",
+                      "N53",
+                      "N54",
+                      "N5",
+                      "N61",
+                      "N62",
+                      "N63",
+                      "N6"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "Total_admitted_excluding_multiple_entry_exit",
+                        "expression": "N1 + N2 + N3 + N4",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "N5",
+                        "expression": "N52 + N53 + N54",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "N6",
+                        "expression": "N61 + N62 + N63",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Total_cohort_4C",
+                        "expression": "N1 + N2 + N3 + N4 + N5 - N6",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "4A CAYm1 2022-23 total",
+                        "formula_target": "Total_admitted_excluding_multiple_entry_exit",
+                        "inputs": {
+                          "N1": 120,
+                          "N2": 11,
+                          "N3": 0,
+                          "N4": 1
+                        },
+                        "expected_output": 132.0
+                      },
+                      {
+                        "label": "4B LYGm2 multiple entry",
+                        "formula_target": "N5",
+                        "inputs": {
+                          "N52": 2,
+                          "N53": 1,
+                          "N54": 1
+                        },
+                        "expected_output": 4.0
+                      },
+                      {
+                        "label": "4B LYGm2 multiple exit",
+                        "formula_target": "N6",
+                        "inputs": {
+                          "N61": 1,
+                          "N62": 1,
+                          "N63": 0
+                        },
+                        "expected_output": 2.0
+                      },
+                      {
+                        "label": "4C CAYm1 total cohort",
+                        "formula_target": "Total_cohort_4C",
+                        "inputs": {
+                          "N1": 120,
+                          "N2": 11,
+                          "N3": 0,
+                          "N4": 1,
+                          "N5": 2,
+                          "N6": 1
+                        },
+                        "expected_output": 133.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Table 4A header_rows duplicated: two identical header rows instead of a single header row for Item/CAY...CAYm6 (LYGm2).",
+              "Table 4B header_rows duplicated: two identical header rows instead of a single header row.",
+              "Table 4B broken merged parent->child structure: the grouping rows 'N5 (Multiple entry)' / 'N5=N52+N53+N54' and 'N6 (Multiple exit)' / 'N6=N61+N62+N63' that separate the N52-N54 and N61-N63 child rows in the original are collapsed into generic footer_rows, losing their position between the entry and exit groups."
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 81140.76,
+          "prompt_tokens": 85149,
+          "completion_tokens": 5484
+        },
+        {
+          "round_index": 2,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 18
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 18:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 111.3, 733.5, 441.7], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"\", \"Item (Information is to be\", \"\", \"\", \"CAY\", \"\", \"\", \"CAYm1\", \"\", \"\", \"CAYm2",
+              "duration_ms": 1.75,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 19
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 19:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 84.5, 733.5, 334.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Item (Information is to be provided cumulatively for all the shifts with explici",
+              "duration_ms": 1.83,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 20
+              },
+              "result_summary": "Detected 3 table candidate(s) on page 20:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 222.8, 733.4, 531.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Item (No. of students admitted/exited through multiple entry and exit points) i",
+              "duration_ms": 4.58,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 21
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 21:\n[{\"detector\": \"pymupdf\", \"bbox\": [63.6, 331.3, 733.5, 524.7], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Year of entry\", \"Total no. of students (N1 + N2 + N3+ N4+N5-N6 as defined above",
+              "duration_ms": 4.19,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "N1 + N2 + N3 + N4",
+                "inputs": {
+                  "N1": 120,
+                  "N2": 11,
+                  "N3": 0,
+                  "N4": 1
+                },
+                "expected_output": 132.0
+              },
+              "result_summary": "PASS: computed=132.0, expected=132.0 for expr='N1 + N2 + N3 + N4'",
+              "duration_ms": 0.71,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "N52 + N53 + N54",
+                "inputs": {
+                  "N52": 2,
+                  "N53": 1,
+                  "N54": 1
+                },
+                "expected_output": 4.0
+              },
+              "result_summary": "PASS: computed=4.0, expected=4.0 for expr='N52 + N53 + N54'",
+              "duration_ms": 0.74,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 7,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 120.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Report admissions (excluding and through multiple entry/exit) and graduations within stipulated period for program batches CAY to CAYm6, cumulatively for all shifts.",
+                    "expected_evidence_artifacts": [
+                      "AICTE/competent authority sanctioned intake letter",
+                      "Admission register / admission details sheet by year and shift",
+                      "Migration in/out records",
+                      "Lateral entry and supernumerary quota admission lists",
+                      "Multiple entry/exit admission and exit records",
+                      "Graduation / degree award list with backlog status by year of entry"
+                    ],
+                    "mandatory_dimensions": [
+                      "Sanctioned intake N",
+                      "1st year admissions net of migration N1",
+                      "2nd year lateral entry N2",
+                      "Separate division N3",
+                      "Supernumerary quotas N4",
+                      "Multiple entry by year N52/N53/N54 and total N5",
+                      "Multiple exit by year N61/N62/N63 and total N6",
+                      "Total cohort N1+N2+N3+N4+N5-N6",
+                      "Graduated within stipulated period with and without backlogs by year of entry"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY, CAYm1, CAYm2, CAYm3, CAYm4 (LYG), CAYm5 (LYGm1), CAYm6 (LYGm2)",
+                    "scope_and_exclusion_rules": [
+                      "Table 4A excludes those admitted through multiple entry and exit points",
+                      "Information provided cumulatively for all shifts with explicit headings wherever applicable",
+                      "N1 is net: minus migrated out plus migrated in"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4A",
+                      "caption": "Table No. 4A: Admission details for the program excluding those admitted through multiple entry and exit points.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        18
+                      ],
+                      "bbox": [
+                        63.6,
+                        111.3,
+                        733.5,
+                        441.7
+                      ],
+                      "header_rows": [
+                        [
+                          "Item (Information is to be provided cumulatively for all the shifts with explicit headings, wherever applicable)",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3",
+                          "CAYm4 (LYG)",
+                          "CAYm5 (LYGm1)",
+                          "CAYm6 (LYGm2)"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "N= Sanctioned intake of the program (as per AICTE /Competent authority)",
+                        "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/ institutions plus no. of students, who migrated to this program",
+                        "N2= Number of students admitted in 2nd year in the same batch via lateral entry including leftover seats",
+                        "N3= Separate division if any",
+                        "N4= Total no. of students admitted in the 1st year via all supernumerary quotas"
+                      ],
+                      "footer_rows": [
+                        "Total number of students admitted in the program (N1 + N2 + N3 + N4) - excluding those admitted through multiple entry and exit points."
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    },
+                    {
+                      "table_id": "4B",
+                      "caption": "Table No. 4B: Admission details for the program through multiple entry and exit points.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        19,
+                        20
+                      ],
+                      "bbox": [
+                        63.6,
+                        359.7,
+                        733.5,
+                        520.8
+                      ],
+                      "header_rows": [
+                        [
+                          "Item (No. of students admitted/exited through multiple entry and exit points) in the respective batch",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3",
+                          "CAYm4 (LYG)",
+                          "CAYm5 (LYGm1)",
+                          "CAYm6 (LYGm2)"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "N5 (Multiple entry)",
+                        "N52= No. of students admitted in 2nd year via multiple entry and exit points in same batch",
+                        "N53= No. of students admitted in 3rd year via multiple entry and exit points in same batch",
+                        "N54= No. of students admitted in 4th year via multiple entry and exit points in same batch",
+                        "N5=N52+N53+N54",
+                        "N6 (Multiple exit)",
+                        "N61= No. of students exits after 1st year via multiple entry and exit points in same batch",
+                        "N62= No. of students exit after 2nd year via multiple entry and exit points",
+                        "N63= No. of students exit after 3rd year via multiple entry and exit points in same batch",
+                        "N6=N61+N62+N63"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    },
+                    {
+                      "table_id": "4C",
+                      "caption": "Table No. 4C: No. of students graduated within the stipulated period of the program.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        21
+                      ],
+                      "bbox": [
+                        63.6,
+                        331.3,
+                        733.5,
+                        524.7
+                      ],
+                      "header_rows": [
+                        [
+                          "Year of entry",
+                          "Total no. of students (N1 + N2 + N3+ N4+N5-N6 as defined above)",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - I Year",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - II Year",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - III Year",
+                          "Number of students who have successfully graduated in the stipulated period of study [Total of with Backlogs+ without Backlogs] - IV Year"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [
+                        "CAY",
+                        "CAYm1",
+                        "CAYm2",
+                        "CAYm3",
+                        "CAYm4 (LYG)",
+                        "CAYm5 (LYGm1)",
+                        "CAYm6 (LYGm2)"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Example for Table No.4A",
+                      "kind": "table_sample",
+                      "sample_text": "CAY 2023-24: N=120, N1=120, N2=00, N3=00, N4=00, Total=120; CAYm1 2022-23: N1=120, N2=11, N4=01, Total=132",
+                      "source_pages": [
+                        19
+                      ]
+                    },
+                    {
+                      "label": "Example for Table No.4B",
+                      "kind": "table_sample",
+                      "sample_text": "LYGm2 2017-18: N52=2(a), N53=1(b), N54=1(c), N5=4; N61=1(d), N62=1(e), N63=0(f), N6=2",
+                      "source_pages": [
+                        20
+                      ]
+                    },
+                    {
+                      "label": "Example for Table No.4C",
+                      "kind": "table_sample",
+                      "sample_text": "2022-23 CAYm1: Total 133 (120+11+0+1+2-1), graduated 128; 2021-22: 125 (116+9+0+0+1-1), 123",
+                      "source_pages": [
+                        22
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "N",
+                      "N1",
+                      "N2",
+                      "N3",
+                      "N4",
+                      "N52",
+                      "N53",
+                      "N54",
+                      "N5",
+                      "N61",
+                      "N62",
+                      "N63",
+                      "N6"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "Total_4A",
+                        "expression": "N1 + N2 + N3 + N4",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "N5",
+                        "expression": "N52 + N53 + N54",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "N6",
+                        "expression": "N61 + N62 + N63",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Total_cohort_4C",
+                        "expression": "N1 + N2 + N3 + N4 + N5 - N6",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "4A CAYm1",
+                        "formula_target": "Total_4A",
+                        "inputs": {
+                          "N1": 120,
+                          "N2": 11,
+                          "N3": 0,
+                          "N4": 1
+                        },
+                        "expected_output": 132.0
+                      },
+                      {
+                        "label": "4B LYGm2 multiple entry",
+                        "formula_target": "N5",
+                        "inputs": {
+                          "N52": 2,
+                          "N53": 1,
+                          "N54": 1
+                        },
+                        "expected_output": 4.0
+                      },
+                      {
+                        "label": "4B LYGm2 multiple exit",
+                        "formula_target": "N6",
+                        "inputs": {
+                          "N61": 1,
+                          "N62": 1,
+                          "N63": 0
+                        },
+                        "expected_output": 2.0
+                      },
+                      {
+                        "label": "4C CAYm1 cohort",
+                        "formula_target": "Total_cohort_4C",
+                        "inputs": {
+                          "N1": 120,
+                          "N2": 11,
+                          "N3": 0,
+                          "N4": 1,
+                          "N5": 2,
+                          "N6": 1
+                        },
+                        "expected_output": 133.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 2,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 73935.0,
+          "prompt_tokens": 56224,
+          "completion_tokens": 5193
+        }
+      ],
+      "llm_calls_made": 19,
+      "total_prompt_tokens": 141373,
+      "total_completion_tokens": 10677,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

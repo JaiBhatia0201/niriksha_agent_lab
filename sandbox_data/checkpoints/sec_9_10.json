@@ -1,0 +1,128 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.10",
+      "parent_code": "9",
+      "title": "E-Governance",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        53
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Assess e-governance initiatives, sustainable practices in academic and learning management, and campus-wide computing resources and their accessibility/availability to support academic and professional activities for students and faculty.",
+        "expected_evidence_artifacts": [
+          "E-governance initiatives documentation (online admission, ERP, library, examination, HR/payroll systems)",
+          "Academic and learning management system records (LMS usage, course delivery, student/faculty access logs)",
+          "Campus-wide computing resources inventory (computers, labs, internet bandwidth, Wi-Fi coverage)",
+          "Accessibility and availability records for computing resources for students and faculty",
+          "Sustainable practices documentation related to academic and learning management and computing"
+        ],
+        "mandatory_dimensions": [
+          "E-governance initiatives",
+          "Sustainable practices in academic and learning management",
+          "Campus-wide computing resources",
+          "Accessibility of computing resources",
+          "Availability of computing resources",
+          "Support for academic activities for students and faculty",
+          "Support for professional activities for students and faculty"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Evidence must relate to e-governance, academic/learning management, and campus-wide computing resources at institution level",
+          "Focus on accessibility and availability to support academic and professional activities for students and faculty"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.10",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Assess e-governance initiatives, sustainable practices in academic and learning management, and campus-wide computing resources and their accessibility/availability to support academic and professional activities for students and faculty.",
+                    "expected_evidence_artifacts": [
+                      "E-governance initiatives documentation (online admission, ERP, library, examination, HR/payroll systems)",
+                      "Academic and learning management system records (LMS usage, course delivery, student/faculty access logs)",
+                      "Campus-wide computing resources inventory (computers, labs, internet bandwidth, Wi-Fi coverage)",
+                      "Accessibility and availability records for computing resources for students and faculty",
+                      "Sustainable practices documentation related to academic and learning management and computing"
+                    ],
+                    "mandatory_dimensions": [
+                      "E-governance initiatives",
+                      "Sustainable practices in academic and learning management",
+                      "Campus-wide computing resources",
+                      "Accessibility of computing resources",
+                      "Availability of computing resources",
+                      "Support for academic activities for students and faculty",
+                      "Support for professional activities for students and faculty"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Evidence must relate to e-governance, academic/learning management, and campus-wide computing resources at institution level",
+                      "Focus on accessibility and availability to support academic and professional activities for students and faculty"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.04,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 8576.26,
+          "prompt_tokens": 2728,
+          "completion_tokens": 429
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2728,
+      "total_completion_tokens": 429,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

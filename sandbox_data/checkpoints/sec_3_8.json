@@ -1,0 +1,615 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "3.8",
+      "parent_code": "3",
+      "title": "Attainment of Program Outcomes and Program Specific Outcomes",
+      "scope": "PROGRAM",
+      "marks": 25.0,
+      "source_pages": [
+        16,
+        17
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Present program-level PO and PSO attainment using direct assessment (student performance via Course-PO/PSO matrices) and indirect assessment (surveys), then combine into overall attainment.",
+        "expected_evidence_artifacts": [
+          "Course-PO & PSO matrices for all courses addressing each PO/PSO",
+          "Direct assessment attainment values per course per PO/PSO (student performance records)",
+          "Indirect assessment survey results (student exit surveys, employer surveys, etc.) with survey type and source location",
+          "Overall PO/PSO attainment summary table"
+        ],
+        "mandatory_dimensions": [
+          "Direct PO/PSO attainment per course and averaged across all courses addressing that PO/PSO",
+          "Indirect PO/PSO attainment per survey and averaged/derived from surveys",
+          "Overall PO/PSO attainment combining direct and indirect",
+          "PO1-PO11 plus additional PSO columns as needed"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Course codes: first digit indicates year of study, remaining two digits indicate course number in that year (e.g. C101, C102 first year, C409 final year)",
+          "Add more columns as needed for PSOs if any - PO1-PO11 alone is not sufficient where PSOs exist",
+          "Indirect attainment must mention type of survey conducted and location of its source",
+          "Direct attainment is average across all courses addressing that PO/PSO, not a single course"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "3.8.1",
+          "caption": "Table No.3.8.1: PO and PSO attainment value using direct assessment tools.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            16
+          ],
+          "bbox": [
+            72.3,
+            240.6,
+            539.9,
+            370.7
+          ],
+          "header_rows": [
+            [
+              "Course",
+              "PO1",
+              "PO2",
+              "PO3",
+              "PO4",
+              "PO5",
+              "PO6",
+              "PO7",
+              "PO8",
+              "PO9",
+              "PO10",
+              "PO11"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Course",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "PO1",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "PO2",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "PO3",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "PO4",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "PO5",
+              "data_type": "float"
+            },
+            {
+              "index": 6,
+              "label": "PO6",
+              "data_type": "float"
+            },
+            {
+              "index": 7,
+              "label": "PO7",
+              "data_type": "float"
+            },
+            {
+              "index": 8,
+              "label": "PO8",
+              "data_type": "float"
+            },
+            {
+              "index": 9,
+              "label": "PO9",
+              "data_type": "float"
+            },
+            {
+              "index": 10,
+              "label": "PO10",
+              "data_type": "float"
+            },
+            {
+              "index": 11,
+              "label": "PO11",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [
+            "Direct Attainment"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": "PSOs if any (add more columns as needed)",
+            "dynamic_row_groups_from": "Courses addressing each PO/PSO (e.g. C101, C102, ..., C409)",
+            "repeat_table_instances_for": null
+          }
+        },
+        {
+          "table_id": "3.8.2",
+          "caption": "Table No. 3.8.2: PO and PSO attainment value using indirect assessment tools.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            16
+          ],
+          "bbox": [
+            72.3,
+            492.9,
+            539.9,
+            614.9
+          ],
+          "header_rows": [
+            [
+              "Name of the Survey",
+              "PO1",
+              "PO2",
+              "PO3",
+              "PO4",
+              "PO5",
+              "PO6",
+              "PO7",
+              "PO8",
+              "PO9",
+              "PO10",
+              "PO11"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Name of the Survey",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "PO1",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "PO2",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "PO3",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "PO4",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "PO5",
+              "data_type": "float"
+            },
+            {
+              "index": 6,
+              "label": "PO6",
+              "data_type": "float"
+            },
+            {
+              "index": 7,
+              "label": "PO7",
+              "data_type": "float"
+            },
+            {
+              "index": 8,
+              "label": "PO8",
+              "data_type": "float"
+            },
+            {
+              "index": 9,
+              "label": "PO9",
+              "data_type": "float"
+            },
+            {
+              "index": 10,
+              "label": "PO10",
+              "data_type": "float"
+            },
+            {
+              "index": 11,
+              "label": "PO11",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [
+            "Indirect Attainment"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": "PSOs if any (add more columns as needed)",
+            "dynamic_row_groups_from": "Surveys (Survey 1, Survey 2, Survey 3, ...)",
+            "repeat_table_instances_for": null
+          }
+        },
+        {
+          "table_id": "3.8.3",
+          "caption": "Table No.3.8.3: Overall PO and PSO attainment value",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            17
+          ],
+          "bbox": [
+            72.2,
+            82.6,
+            539.9,
+            165.9
+          ],
+          "header_rows": [
+            [
+              "Assessment",
+              "PO1",
+              "PO2",
+              "PO3",
+              "PO4",
+              "PO5",
+              "PO6",
+              "PO7",
+              "PO8",
+              "PO9",
+              "PO10",
+              "PO11"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Assessment",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "PO1",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "PO2",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "PO3",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "PO4",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "PO5",
+              "data_type": "float"
+            },
+            {
+              "index": 6,
+              "label": "PO6",
+              "data_type": "float"
+            },
+            {
+              "index": 7,
+              "label": "PO7",
+              "data_type": "float"
+            },
+            {
+              "index": 8,
+              "label": "PO8",
+              "data_type": "float"
+            },
+            {
+              "index": 9,
+              "label": "PO9",
+              "data_type": "float"
+            },
+            {
+              "index": 10,
+              "label": "PO10",
+              "data_type": "float"
+            },
+            {
+              "index": 11,
+              "label": "PO11",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "Direct Attainment",
+            "Indirect Attainment",
+            "Overall Attainment"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": "PSOs if any (add more columns as needed)",
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "3.8",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 16
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 16:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.3, 240.6, 539.9, 370.7], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Course\", \"PO1\", \"PO2\", \"PO3\", \"PO4\", \"PO5\", \"PO6\", \"PO7\", \"PO8\", \"PO9\", \"PO10\",",
+              "duration_ms": 2.18,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 17
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 17:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 82.6, 539.9, 165.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Assessment\", \"PO1\", \"PO2\", \"PO3\", \"PO4\", \"PO5\", \"PO6\", \"PO7\", \"PO8\", \"PO9\", \"PO1",
+              "duration_ms": 2.46,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 25.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Present program-level PO and PSO attainment using direct assessment (student performance via Course-PO/PSO matrices) and indirect assessment (surveys), then combine into overall attainment.",
+                    "expected_evidence_artifacts": [
+                      "Course-PO & PSO matrices for all courses addressing each PO/PSO",
+                      "Direct assessment attainment values per course per PO/PSO (student performance records)",
+                      "Indirect assessment survey results (student exit surveys, employer surveys, etc.) with survey type and source location",
+                      "Overall PO/PSO attainment summary table"
+                    ],
+                    "mandatory_dimensions": [
+                      "Direct PO/PSO attainment per course and averaged across all courses addressing that PO/PSO",
+                      "Indirect PO/PSO attainment per survey and averaged/derived from surveys",
+                      "Overall PO/PSO attainment combining direct and indirect",
+                      "PO1-PO11 plus additional PSO columns as needed"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Course codes: first digit indicates year of study, remaining two digits indicate course number in that year (e.g. C101, C102 first year, C409 final year)",
+                      "Add more columns as needed for PSOs if any - PO1-PO11 alone is not sufficient where PSOs exist",
+                      "Indirect attainment must mention type of survey conducted and location of its source",
+                      "Direct attainment is average across all courses addressing that PO/PSO, not a single course"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "3.8.1",
+                      "caption": "Table No.3.8.1: PO and PSO attainment value using direct assessment tools.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        16
+                      ],
+                      "bbox": [
+                        72.3,
+                        240.6,
+                        539.9,
+                        370.7
+                      ],
+                      "header_rows": [
+                        [
+                          "Course",
+                          "PO1",
+                          "PO2",
+                          "PO3",
+                          "PO4",
+                          "PO5",
+                          "PO6",
+                          "PO7",
+                          "PO8",
+                          "PO9",
+                          "PO10",
+                          "PO11"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [
+                        "Direct Attainment"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": "PSOs if any (add more columns as needed)",
+                        "dynamic_row_groups_from": "Courses addressing each PO/PSO (e.g. C101, C102, ..., C409)",
+                        "repeat_table_instances_for": null
+                      }
+                    },
+                    {
+                      "table_id": "3.8.2",
+                      "caption": "Table No. 3.8.2: PO and PSO attainment value using indirect assessment tools.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        16
+                      ],
+                      "bbox": [
+                        72.3,
+                        492.9,
+                        539.9,
+                        614.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Name of the Survey",
+                          "PO1",
+                          "PO2",
+                          "PO3",
+                          "PO4",
+                          "PO5",
+                          "PO6",
+                          "PO7",
+                          "PO8",
+                          "PO9",
+                          "PO10",
+                          "PO11"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [
+                        "Indirect Attainment"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": "PSOs if any (add more columns as needed)",
+                        "dynamic_row_groups_from": "Surveys (Survey 1, Survey 2, Survey 3, ...)",
+                        "repeat_table_instances_for": null
+                      }
+                    },
+                    {
+                      "table_id": "3.8.3",
+                      "caption": "Table No.3.8.3: Overall PO and PSO attainment value",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        17
+                      ],
+                      "bbox": [
+                        72.2,
+                        82.6,
+                        539.9,
+                        165.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Assessment",
+                          "PO1",
+                          "PO2",
+                          "PO3",
+                          "PO4",
+                          "PO5",
+                          "PO6",
+                          "PO7",
+                          "PO8",
+                          "PO9",
+                          "PO10",
+                          "PO11"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "Direct Attainment",
+                        "Indirect Attainment",
+                        "Overall Attainment"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": "PSOs if any (add more columns as needed)",
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 18475.78,
+          "prompt_tokens": 14327,
+          "completion_tokens": 1589
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 14327,
+      "total_completion_tokens": 1589,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

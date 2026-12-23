@@ -1,0 +1,428 @@
+{
+  "page_number": 38,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n38 \n \nNATIONAL BOARD OF ACCREDITATION \nD=The \nno. \nof \nfaculty \nmembers at the current \ninstitute with more than 3 \nyears and less than 4 \nyears of experience (D in \nAF) \n1 \n0 \n1 \nE= \nThe \nno. \nof \nfaculty \nmembers at the current \ninstitute with more than 4 \nyears of experience (E in \nAF) \n115 \n119 \n110 \nFR=(((A*0) +(B*1) +(C*2) \n+(D*3) + (E*4))/RF) * 2.50 \n(points limited to 10) \nFR_1=((0+2+2+3 \n+460)/117)*2.50\n=9.98 \nFR_2=((0+3+4+0 \n+476)/117)*2.50= \n10 (10.32)  \nFR_3=((0+10+4+ \n3+440)/115)*2.5\n0=9.93 \nAverage FR= ((FR_1+ FR_2+ \nFR_3)/3)  \n(marks limited to 10) \n(9.98+10+9.93)/3=29.04/3=9.97 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "D=The",
+      "bbox": [
+        66.1,
+        70.6,
+        103.9,
+        82.7
+      ]
+    },
+    {
+      "text": "no.",
+      "bbox": [
+        118.8,
+        70.6,
+        138.3,
+        82.7
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        153.3,
+        70.6,
+        166.3,
+        82.7
+      ]
+    },
+    {
+      "text": "faculty",
+      "bbox": [
+        181.3,
+        70.6,
+        218.5,
+        82.7
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        269.9,
+        70.6,
+        279.8,
+        82.7
+      ]
+    },
+    {
+      "text": "0",
+      "bbox": [
+        382.4,
+        70.6,
+        392.3,
+        82.7
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        495.1,
+        70.6,
+        505.0,
+        82.7
+      ]
+    },
+    {
+      "text": "members at the current",
+      "bbox": [
+        84.1,
+        82.8,
+        218.5,
+        94.8
+      ]
+    },
+    {
+      "text": "institute with more than 3",
+      "bbox": [
+        84.1,
+        94.9,
+        218.4,
+        107.0
+      ]
+    },
+    {
+      "text": "years and less than 4",
+      "bbox": [
+        84.1,
+        107.0,
+        218.5,
+        119.1
+      ]
+    },
+    {
+      "text": "years of experience (D in",
+      "bbox": [
+        84.1,
+        119.3,
+        218.6,
+        131.3
+      ]
+    },
+    {
+      "text": "AF)",
+      "bbox": [
+        84.1,
+        131.4,
+        104.8,
+        143.4
+      ]
+    },
+    {
+      "text": "E=",
+      "bbox": [
+        66.1,
+        144.0,
+        84.2,
+        156.0
+      ]
+    },
+    {
+      "text": "The",
+      "bbox": [
+        94.8,
+        144.0,
+        116.7,
+        156.0
+      ]
+    },
+    {
+      "text": "no.",
+      "bbox": [
+        127.3,
+        144.0,
+        146.8,
+        156.0
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        157.5,
+        144.0,
+        170.5,
+        156.0
+      ]
+    },
+    {
+      "text": "faculty",
+      "bbox": [
+        181.3,
+        144.0,
+        218.5,
+        156.0
+      ]
+    },
+    {
+      "text": "115",
+      "bbox": [
+        263.6,
+        144.0,
+        286.2,
+        156.0
+      ]
+    },
+    {
+      "text": "119",
+      "bbox": [
+        376.0,
+        144.0,
+        398.6,
+        156.0
+      ]
+    },
+    {
+      "text": "110",
+      "bbox": [
+        488.7,
+        144.0,
+        511.3,
+        156.0
+      ]
+    },
+    {
+      "text": "members at the current",
+      "bbox": [
+        84.1,
+        156.2,
+        218.5,
+        168.3
+      ]
+    },
+    {
+      "text": "institute with more than 4",
+      "bbox": [
+        84.1,
+        168.3,
+        218.4,
+        180.4
+      ]
+    },
+    {
+      "text": "years of experience (E in",
+      "bbox": [
+        84.1,
+        180.5,
+        218.6,
+        192.5
+      ]
+    },
+    {
+      "text": "AF)",
+      "bbox": [
+        84.1,
+        192.7,
+        104.8,
+        204.8
+      ]
+    },
+    {
+      "text": "FR=(((A*0) +(B*1) +(C*2)",
+      "bbox": [
+        63.9,
+        205.3,
+        215.9,
+        217.4
+      ]
+    },
+    {
+      "text": "FR_1=((0+2+2+3",
+      "bbox": [
+        226.9,
+        205.3,
+        323.0,
+        217.4
+      ]
+    },
+    {
+      "text": "FR_2=((0+3+4+0",
+      "bbox": [
+        339.3,
+        205.3,
+        435.5,
+        217.4
+      ]
+    },
+    {
+      "text": "FR_3=((0+10+4+",
+      "bbox": [
+        451.9,
+        205.3,
+        548.1,
+        217.4
+      ]
+    },
+    {
+      "text": "+(D*3) + (E*4))/RF) * 2.50",
+      "bbox": [
+        63.9,
+        217.4,
+        216.1,
+        229.5
+      ]
+    },
+    {
+      "text": "+460)/117)*2.50",
+      "bbox": [
+        228.6,
+        217.4,
+        317.7,
+        229.5
+      ]
+    },
+    {
+      "text": "+476)/117)*2.50=",
+      "bbox": [
+        337.0,
+        217.4,
+        437.8,
+        229.5
+      ]
+    },
+    {
+      "text": "3+440)/115)*2.5",
+      "bbox": [
+        453.7,
+        217.4,
+        542.7,
+        229.5
+      ]
+    },
+    {
+      "text": "(points limited to 10)",
+      "bbox": [
+        63.9,
+        229.7,
+        174.3,
+        241.7
+      ]
+    },
+    {
+      "text": "=9.98",
+      "bbox": [
+        257.7,
+        229.7,
+        292.1,
+        241.7
+      ]
+    },
+    {
+      "text": "10 (10.32)",
+      "bbox": [
+        358.4,
+        229.7,
+        419.9,
+        241.7
+      ]
+    },
+    {
+      "text": "0=9.93",
+      "bbox": [
+        479.6,
+        229.7,
+        520.3,
+        241.7
+      ]
+    },
+    {
+      "text": "Average FR= ((FR_1+ FR_2+",
+      "bbox": [
+        63.9,
+        242.3,
+        215.9,
+        254.4
+      ]
+    },
+    {
+      "text": "(9.98+10+9.93)/3=29.04/3=9.97",
+      "bbox": [
+        299.0,
+        242.3,
+        476.0,
+        254.4
+      ]
+    },
+    {
+      "text": "FR_3)/3)",
+      "bbox": [
+        63.9,
+        254.4,
+        116.3,
+        266.5
+      ]
+    },
+    {
+      "text": "(marks limited to 10)",
+      "bbox": [
+        63.9,
+        266.6,
+        174.9,
+        278.7
+      ]
+    },
+    {
+      "text": "38",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [
+    {
+      "page": 38,
+      "bbox": [
+        58.4,
+        70.2,
+        553.7,
+        279.0
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "D=The no. of faculty members at the current institute with more than 3 years and less than 4 years of experience (D in AF)",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "E= The no. of faculty members at the current institute with more than 4 years of experience (E in AF)",
+          "115",
+          "119",
+          "110"
+        ],
+        [
+          "FR=(((A*0) +(B*1) +(C*2) +(D*3) + (E*4))/RF) * 2.50 (points limited to 10)",
+          "FR_1=((0+2+2+3 +460)/117)*2.50 =9.98",
+          "FR_2=((0+3+4+0 +476)/117)*2.50= 10 (10.32)",
+          "FR_3=((0+10+4+ 3+440)/115)*2.5 0=9.93"
+        ],
+        [
+          "Average FR= ((FR_1+ FR_2+ FR_3)/3) (marks limited to 10)",
+          "(9.98+10+9.93)/3=29.04/3=9.97",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    }
+  ],
+  "has_math_signal": true
+}

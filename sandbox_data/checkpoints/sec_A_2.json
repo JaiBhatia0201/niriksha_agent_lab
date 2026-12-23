@@ -1,0 +1,166 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "A.2",
+      "parent_code": "PART_A",
+      "title": "Type of the Institution: (Tick the applicable choice)",
+      "scope": "INSTITUTION",
+      "marks": null,
+      "source_pages": [
+        3
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Classify the institution by its legal/academic status (national importance, deemed university, university, autonomous or non-autonomous affiliated, or other) and record grant year, duration and academic autonomy status where applicable.",
+        "expected_evidence_artifacts": [
+          "Institution type tick-choice form (Section A.2)",
+          "Grant-of-status notification / authority letter showing year of grant for Autonomous Institute / Deemed University",
+          "Autonomy duration document for autonomous institutions",
+          "UGC 12th Plan guidelines academic autonomy status record for University Constituent Institutions",
+          "Free-text specification for 'Any Other' type"
+        ],
+        "mandatory_dimensions": [
+          "Institution type (Institute of National Importance / Deemed to be University / University / Autonomous / Non-Autonomous (Affiliated) / Any Other)",
+          "Year of grant of status by the authority (Autonomous Institute / Deemed University)",
+          "Duration of status (autonomous institution)",
+          "Academic autonomy status as defined in 12th Plan guidelines of UGC (University Constituent Institution)",
+          "Specification details for 'Any Other'"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Tier 1 application only when fully academically autonomous",
+          "Year/duration fields apply only to Autonomous Institute / Deemed University / autonomous institution cases, not to all types"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [
+      {
+        "rule_code": "PQ_A2_TIER1_FULL_AUTONOMY",
+        "title": "Tier 1 only when fully academically autonomous",
+        "category": "GOVERNANCE",
+        "mandatory": true,
+        "linked_variables": [],
+        "pass_expression": "fully_academically_autonomous == True",
+        "gap_expression": "fully_academically_autonomous != True",
+        "applicability_condition": "Tier 1 applicants",
+        "provenance": {
+          "pdf_filename": "2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (3)_0450.pdf",
+          "page_number": 3,
+          "verbatim_quote": "Institute should apply for Tier 1 only when fully academically autonomous."
+        },
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "trace": {
+      "section_code": "A.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "verify_verbatim_quote",
+              "arguments": {
+                "page_number": 3,
+                "quote": "Institute should apply for Tier 1 only when fully academically autonomous."
+              },
+              "result_summary": "VERIFIED on page 3",
+              "duration_ms": 2.46,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Classify the institution by its legal/academic status (national importance, deemed university, university, autonomous or non-autonomous affiliated, or other) and record grant year, duration and academic autonomy status where applicable.",
+                    "expected_evidence_artifacts": [
+                      "Institution type tick-choice form (Section A.2)",
+                      "Grant-of-status notification / authority letter showing year of grant for Autonomous Institute / Deemed University",
+                      "Autonomy duration document for autonomous institutions",
+                      "UGC 12th Plan guidelines academic autonomy status record for University Constituent Institutions",
+                      "Free-text specification for 'Any Other' type"
+                    ],
+                    "mandatory_dimensions": [
+                      "Institution type (Institute of National Importance / Deemed to be University / University / Autonomous / Non-Autonomous (Affiliated) / Any Other)",
+                      "Year of grant of status by the authority (Autonomous Institute / Deemed University)",
+                      "Duration of status (autonomous institution)",
+                      "Academic autonomy status as defined in 12th Plan guidelines of UGC (University Constituent Institution)",
+                      "Specification details for 'Any Other'"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Tier 1 application only when fully academically autonomous",
+                      "Year/duration fields apply only to Autonomous Institute / Deemed University / autonomous institution cases, not to all types"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": [
+                  {
+                    "rule_code": "PQ_A2_TIER1_FULL_AUTONOMY",
+                    "title": "Tier 1 only when fully academically autonomous",
+                    "category": "GOVERNANCE",
+                    "mandatory": true,
+                    "linked_variables": [],
+                    "pass_expression": "fully_academically_autonomous == True",
+                    "gap_expression": "fully_academically_autonomous != True",
+                    "applicability_condition": "Tier 1 applicants",
+                    "page_number": 3,
+                    "verbatim_quote": "Institute should apply for Tier 1 only when fully academically autonomous."
+                  }
+                ]
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 16526.49,
+          "prompt_tokens": 5678,
+          "completion_tokens": 835
+        }
+      ],
+      "llm_calls_made": 2,
+      "total_prompt_tokens": 5678,
+      "total_completion_tokens": 835,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

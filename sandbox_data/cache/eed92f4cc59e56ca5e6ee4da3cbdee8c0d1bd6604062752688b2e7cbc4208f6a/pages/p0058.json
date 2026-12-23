@@ -1,0 +1,389 @@
+{
+  "page_number": 58,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n58 \n \nNATIONAL BOARD OF ACCREDITATION \nAnnexure-III (Sample):  \n1. Computer Science and Engineering Allied Departments/Cluster \n(Corresponding Program(s) of Engineering/Technology)-Major \nprograms: \n❖ Computer Science and Engineering \n❖ 3-D Animation & Graphics \n❖ Advanced Computer Application \n❖ Computer and Communication Engineering \n❖ Computer Engineering \n❖ Computer Engineering & Application, \n❖ Computer Networking,  \n❖ Computer Science,  \n❖ Computer Science & Technology,  \n❖ Computer Science and Information Technology,  \n❖ Computer Science and Systems Engineering,  \n❖ Computer Technology,  \n❖ Computing in Computing \n❖ Computing in Multimedia \n❖ Computing in Software \n❖ Electronics and Computer Science \n❖ Electronics and Computer Engineering \n❖ Mathematics and Computing,  \n❖ Software Engineering \n❖ Computer Science and Business Systems \n❖ Artificial intelligence \n❖ Artificial intelligence and machine learning \n❖ Computer Science and Engineering & Business Systems \n❖ Computer Science and Engineering (Artificial Intelligence and Machine \nLearning) \n❖ Computer Science and Engineering (Internet of Things and Cyber \nSecurity including Block Chain Technology) \n❖ Computer Science and Engineering with Specialization in Bioinformatics  \n❖ Computer Science and Engineering with Specialization in Information \nSecurity  \n❖ Computer Science and Engineering with Specialization in Cloud \nComputing  \n❖ Computer Science and Engineering with Specialization in Big Data \nAnalytics  \n❖ Computer Science and Engineering with Specialization in Block Chain \nTechnology \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Annexure-III (Sample):",
+      "bbox": [
+        72.3,
+        70.0,
+        241.4,
+        84.6
+      ]
+    },
+    {
+      "text": "1. Computer Science and Engineering Allied Departments/Cluster",
+      "bbox": [
+        72.0,
+        99.1,
+        543.9,
+        113.7
+      ]
+    },
+    {
+      "text": "(Corresponding Program(s) of Engineering/Technology)-Major",
+      "bbox": [
+        90.0,
+        114.8,
+        544.2,
+        129.3
+      ]
+    },
+    {
+      "text": "programs:",
+      "bbox": [
+        90.0,
+        130.5,
+        163.7,
+        145.1
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering",
+      "bbox": [
+        90.0,
+        146.2,
+        323.9,
+        160.8
+      ]
+    },
+    {
+      "text": "❖ 3-D Animation & Graphics",
+      "bbox": [
+        90.0,
+        162.1,
+        269.4,
+        176.6
+      ]
+    },
+    {
+      "text": "❖ Advanced Computer Application",
+      "bbox": [
+        90.0,
+        177.8,
+        304.7,
+        192.3
+      ]
+    },
+    {
+      "text": "❖ Computer and Communication Engineering",
+      "bbox": [
+        90.0,
+        193.5,
+        371.9,
+        208.1
+      ]
+    },
+    {
+      "text": "❖ Computer Engineering",
+      "bbox": [
+        90.0,
+        209.2,
+        247.3,
+        223.8
+      ]
+    },
+    {
+      "text": "❖ Computer Engineering & Application,",
+      "bbox": [
+        90.0,
+        225.0,
+        334.9,
+        239.5
+      ]
+    },
+    {
+      "text": "❖ Computer Networking,",
+      "bbox": [
+        90.0,
+        240.7,
+        253.0,
+        255.3
+      ]
+    },
+    {
+      "text": "❖ Computer Science,",
+      "bbox": [
+        90.0,
+        256.5,
+        230.4,
+        271.1
+      ]
+    },
+    {
+      "text": "❖ Computer Science & Technology,",
+      "bbox": [
+        90.0,
+        272.3,
+        315.9,
+        286.8
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Information Technology,",
+      "bbox": [
+        90.0,
+        288.0,
+        404.7,
+        302.5
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Systems Engineering,",
+      "bbox": [
+        90.0,
+        303.7,
+        388.1,
+        318.3
+      ]
+    },
+    {
+      "text": "❖ Computer Technology,",
+      "bbox": [
+        90.0,
+        319.4,
+        252.9,
+        334.0
+      ]
+    },
+    {
+      "text": "❖ Computing in Computing",
+      "bbox": [
+        90.0,
+        335.1,
+        262.6,
+        349.7
+      ]
+    },
+    {
+      "text": "❖ Computing in Multimedia",
+      "bbox": [
+        90.0,
+        350.9,
+        263.0,
+        365.4
+      ]
+    },
+    {
+      "text": "❖ Computing in Software",
+      "bbox": [
+        90.0,
+        366.7,
+        250.8,
+        381.3
+      ]
+    },
+    {
+      "text": "❖ Electronics and Computer Science",
+      "bbox": [
+        90.0,
+        382.4,
+        317.4,
+        397.0
+      ]
+    },
+    {
+      "text": "❖ Electronics and Computer Engineering",
+      "bbox": [
+        90.0,
+        398.1,
+        342.8,
+        412.7
+      ]
+    },
+    {
+      "text": "❖ Mathematics and Computing,",
+      "bbox": [
+        90.0,
+        413.9,
+        293.4,
+        428.4
+      ]
+    },
+    {
+      "text": "❖ Software Engineering",
+      "bbox": [
+        90.0,
+        429.6,
+        241.5,
+        444.2
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Business Systems",
+      "bbox": [
+        90.0,
+        445.3,
+        360.7,
+        459.9
+      ]
+    },
+    {
+      "text": "❖ Artificial intelligence",
+      "bbox": [
+        90.0,
+        461.2,
+        233.7,
+        475.7
+      ]
+    },
+    {
+      "text": "❖ Artificial intelligence and machine learning",
+      "bbox": [
+        90.0,
+        476.9,
+        368.3,
+        491.4
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering & Business Systems",
+      "bbox": [
+        90.0,
+        492.6,
+        449.3,
+        507.2
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering (Artificial Intelligence and Machine",
+      "bbox": [
+        90.0,
+        508.3,
+        544.1,
+        522.9
+      ]
+    },
+    {
+      "text": "Learning)",
+      "bbox": [
+        108.0,
+        524.0,
+        169.8,
+        538.6
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering (Internet of Things and Cyber",
+      "bbox": [
+        90.0,
+        539.8,
+        544.0,
+        554.3
+      ]
+    },
+    {
+      "text": "Security including Block Chain Technology)",
+      "bbox": [
+        108.0,
+        555.6,
+        372.6,
+        570.2
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering with Specialization in Bioinformatics",
+      "bbox": [
+        90.0,
+        571.3,
+        548.7,
+        585.9
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering with Specialization in Information",
+      "bbox": [
+        90.0,
+        587.1,
+        544.1,
+        601.6
+      ]
+    },
+    {
+      "text": "Security",
+      "bbox": [
+        108.0,
+        602.8,
+        165.9,
+        617.3
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering with Specialization in Cloud",
+      "bbox": [
+        90.0,
+        618.5,
+        543.9,
+        633.1
+      ]
+    },
+    {
+      "text": "Computing",
+      "bbox": [
+        108.0,
+        634.2,
+        182.0,
+        648.8
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering with Specialization in Big Data",
+      "bbox": [
+        90.0,
+        650.0,
+        543.9,
+        664.5
+      ]
+    },
+    {
+      "text": "Analytics",
+      "bbox": [
+        108.0,
+        665.8,
+        170.4,
+        680.3
+      ]
+    },
+    {
+      "text": "❖ Computer Science and Engineering with Specialization in Block Chain",
+      "bbox": [
+        90.0,
+        681.5,
+        544.2,
+        696.1
+      ]
+    },
+    {
+      "text": "Technology",
+      "bbox": [
+        108.0,
+        697.2,
+        180.7,
+        711.8
+      ]
+    },
+    {
+      "text": "58",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [],
+  "has_math_signal": true
+}

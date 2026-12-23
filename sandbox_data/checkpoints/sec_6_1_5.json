@@ -1,0 +1,365 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1.5",
+      "parent_code": "6.1",
+      "title": "FDP/STTP Organized by the Department",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        41
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of number of faculty development programs and short-term training programs organized by the department individually or in collaboration with other departments over past 3 years.",
+        "expected_evidence_artifacts": [
+          "FDP/STTP program schedule/announcement with dates and duration",
+          "Speaker invitation/acceptance and designation/organization details",
+          "Attendance list showing number of people attended",
+          "Department FDP/STTP records for CAYm1, CAYm2, CAYm3"
+        ],
+        "mandatory_dimensions": [
+          "Name of the Program",
+          "Date of the Program",
+          "Duration of the Program",
+          "Name of the Speaker & Designation and Organization",
+          "No. of People Attended"
+        ],
+        "entity_grain": "PROJECT",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Only FDP/STTP organized by the department individually or in collaboration with other departments",
+          "Minimum duration of FDP/STTP is 5 days - shorter programs excluded",
+          "2 points per FDP/STTP, maximum 4 marks per assessment year, total maximum 10 marks"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.1.5.1",
+          "caption": "Table No. 6.1.5.1: List of FDPs/STPs organized by Department for the past 3 years.",
+          "archetype": "banded_repeating_table",
+          "page_span": [
+            41
+          ],
+          "bbox": [
+            24.0,
+            298.0,
+            588.0,
+            571.4
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Program",
+              "Date of the Program",
+              "Duration of the Program",
+              "Name of the Speaker & Designation and Organization",
+              "No. of People Attended"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Program",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Date of the Program",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Duration of the Program",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Name of the Speaker & Designation and Organization",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "No. of People Attended",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+            "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "N1",
+          "N2",
+          "N3",
+          "marks_6_1_5"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "marks_6_1_5",
+            "expression": "min(10.0, min(4.0, 2.0 * N1) + min(4.0, 2.0 * N2) + min(4.0, 2.0 * N3))",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "Cap test",
+            "formula_target": "marks_6_1_5",
+            "inputs": {
+              "N1": 2,
+              "N2": 3,
+              "N3": 1
+            },
+            "expected_output": 10.0,
+            "computed_output": 10.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [
+      {
+        "rule_code": "PQ_6_1_5_MIN_DURATION",
+        "title": "Minimum duration of FDP/STTP is 5 days",
+        "category": "FACULTY",
+        "mandatory": true,
+        "linked_variables": [
+          "duration_days"
+        ],
+        "pass_expression": "duration_days >= 5",
+        "gap_expression": "duration_days < 5",
+        "applicability_condition": null,
+        "provenance": {
+          "pdf_filename": "2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (3)_0450.pdf",
+          "page_number": 41,
+          "verbatim_quote": "The minimum duration of FDP/STTP is 5 days."
+        },
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "trace": {
+      "section_code": "6.1.5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 41
+              },
+              "result_summary": "Detected 5 table candidate(s) on page 41:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 94.7, 539.9, 188.2], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Name of the Faculty\", \"Name of Course Passed\", \"Course Offered by (agenc",
+              "duration_ms": 3.19,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 41,
+                "bbox": [
+                  24.0,
+                  298.0,
+                  588.0,
+                  571.4
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 41 (bbox=[24.0, 298.0, 588.0, 571.4], 119660 bytes). Inspect visually.",
+              "duration_ms": 160.23,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "verify_verbatim_quote",
+              "arguments": {
+                "page_number": 41,
+                "quote": "The minimum duration of FDP/STTP is 5 days."
+              },
+              "result_summary": "VERIFIED on page 41",
+              "duration_ms": 2.18,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(10.0, min(4.0, 2.0 * N1) + min(4.0, 2.0 * N2) + min(4.0, 2.0 * N3))",
+                "inputs": {
+                  "N1": 2,
+                  "N2": 3,
+                  "N3": 1
+                },
+                "expected_output": 10.0
+              },
+              "result_summary": "PASS: computed=10.0, expected=10.0 for expr='min(10.0, min(4.0, 2.0 * N1) + min(4.0, 2.0 * N2) + min(4.0, 2.0 * N3))'",
+              "duration_ms": 1.53,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of number of faculty development programs and short-term training programs organized by the department individually or in collaboration with other departments over past 3 years.",
+                    "expected_evidence_artifacts": [
+                      "FDP/STTP program schedule/announcement with dates and duration",
+                      "Speaker invitation/acceptance and designation/organization details",
+                      "Attendance list showing number of people attended",
+                      "Department FDP/STTP records for CAYm1, CAYm2, CAYm3"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the Program",
+                      "Date of the Program",
+                      "Duration of the Program",
+                      "Name of the Speaker & Designation and Organization",
+                      "No. of People Attended"
+                    ],
+                    "entity_grain": "PROJECT",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Only FDP/STTP organized by the department individually or in collaboration with other departments",
+                      "Minimum duration of FDP/STTP is 5 days - shorter programs excluded",
+                      "2 points per FDP/STTP, maximum 4 marks per assessment year, total maximum 10 marks"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.1.5.1",
+                      "caption": "Table No. 6.1.5.1: List of FDPs/STPs organized by Department for the past 3 years.",
+                      "archetype": "banded_repeating_table",
+                      "page_span": [
+                        41
+                      ],
+                      "bbox": [
+                        24.0,
+                        298.0,
+                        588.0,
+                        571.4
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Program",
+                          "Date of the Program",
+                          "Duration of the Program",
+                          "Name of the Speaker & Designation and Organization",
+                          "No. of People Attended"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "int"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+                        "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "N1",
+                      "N2",
+                      "N3",
+                      "marks_6_1_5"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "marks_6_1_5",
+                        "expression": "min(10.0, min(4.0, 2.0 * N1) + min(4.0, 2.0 * N2) + min(4.0, 2.0 * N3))",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Cap test",
+                        "formula_target": "marks_6_1_5",
+                        "inputs": {
+                          "N1": 2,
+                          "N2": 3,
+                          "N3": 1
+                        },
+                        "expected_output": 10.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": [
+                  {
+                    "rule_code": "PQ_6_1_5_MIN_DURATION",
+                    "title": "Minimum duration of FDP/STTP is 5 days",
+                    "category": "FACULTY",
+                    "mandatory": true,
+                    "linked_variables": [
+                      "duration_days"
+                    ],
+                    "pass_expression": "duration_days >= 5",
+                    "gap_expression": "duration_days < 5",
+                    "applicability_condition": null,
+                    "page_number": 41,
+                    "verbatim_quote": "The minimum duration of FDP/STTP is 5 days."
+                  }
+                ]
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 29052.23,
+          "prompt_tokens": 22438,
+          "completion_tokens": 1710
+        }
+      ],
+      "llm_calls_made": 6,
+      "total_prompt_tokens": 22438,
+      "total_completion_tokens": 1710,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

@@ -1,0 +1,706 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.4.2",
+      "parent_code": "1.4",
+      "title": "Course Articulation Matrix",
+      "scope": "PROGRAM",
+      "marks": 15.0,
+      "source_pages": [
+        12
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide course articulation matrices for two core courses per semester from 1-8 semesters, selected from section 1.4.1, to demonstrate mapping/correlation of Course Outcomes with Program Outcomes and Program Specific Outcomes.",
+        "expected_evidence_artifacts": [
+          "Course articulation matrix for two core courses per semester (semesters 1-8) as in Table No.1.4.2",
+          "Course Name and Course Code header for each matrix instance",
+          "Course Outcomes (COs) code & Statement list from section 1.4.1 for the selected courses",
+          "Correlation entries 1, 2, 3 or '-' for each CO against PO-1 to PO-11 and PSO-1 to PSO-2 (add more PSO columns if any)"
+        ],
+        "mandatory_dimensions": [
+          "Course Name",
+          "Course Code",
+          "Course Outcomes (COs) code & Statement (CO-1 to CO-5, extendable)",
+          "Correlation with PO-1 to PO-11",
+          "Correlation with PSO-1 to PSO-2 (add more columns for PSOs if any)",
+          "Correlation levels: 1 Slight (Low), 2 Moderate (Medium), 3 Substantial (High), '-' if no correlation"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY (semesters 1-8, two core courses per semester)",
+        "scope_and_exclusion_rules": [
+          "Only two core courses per semester from 1-8 semesters, selected from section 1.4.1",
+          "Use only correlation levels 1, 2, 3 or '-' for no correlation",
+          "Add more columns for PSOs if any beyond PSO-1 and PSO-2"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "1.4.2",
+          "caption": "Table No.1.4.2: Course articulation matrix.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            12
+          ],
+          "bbox": [
+            64.9,
+            408.4,
+            568.3,
+            579.0
+          ],
+          "header_rows": [
+            [
+              "Course Outcomes (COs) code & Statement",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Outcomes (POs)",
+              "Program Specific Outcomes (PSOs)",
+              "Program Specific Outcomes (PSOs)"
+            ],
+            [
+              "Course Outcomes (COs) code & Statement",
+              "PO-1",
+              "PO-2",
+              "PO-3",
+              "PO-4",
+              "PO-5",
+              "PO-6",
+              "PO-7",
+              "PO-8",
+              "PO-9",
+              "PO-10",
+              "PO-11",
+              "PSO-1",
+              "PSO-2"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Course Outcomes (COs) code & Statement",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Program Outcomes (POs) - PO-1",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Program Outcomes (POs) - PO-2",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Program Outcomes (POs) - PO-3",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Program Outcomes (POs) - PO-4",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Program Outcomes (POs) - PO-5",
+              "data_type": "str"
+            },
+            {
+              "index": 6,
+              "label": "Program Outcomes (POs) - PO-6",
+              "data_type": "str"
+            },
+            {
+              "index": 7,
+              "label": "Program Outcomes (POs) - PO-7",
+              "data_type": "str"
+            },
+            {
+              "index": 8,
+              "label": "Program Outcomes (POs) - PO-8",
+              "data_type": "str"
+            },
+            {
+              "index": 9,
+              "label": "Program Outcomes (POs) - PO-9",
+              "data_type": "str"
+            },
+            {
+              "index": 10,
+              "label": "Program Outcomes (POs) - PO-10",
+              "data_type": "str"
+            },
+            {
+              "index": 11,
+              "label": "Program Outcomes (POs) - PO-11",
+              "data_type": "str"
+            },
+            {
+              "index": 12,
+              "label": "Program Specific Outcomes (PSOs) - PSO-1",
+              "data_type": "str"
+            },
+            {
+              "index": 13,
+              "label": "Program Specific Outcomes (PSOs) - PSO-2",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [
+            "CO-1",
+            "CO-2",
+            "CO-3",
+            "CO-4",
+            "CO-5"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": "PSOs (add more columns for PSOs if any)",
+            "dynamic_row_groups_from": "COs (CO-1 to CO-5 shown, extendable)",
+            "repeat_table_instances_for": "Two core courses per semester from 1-8 semesters"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 3,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.4.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 12
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 12:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.9, 408.4, 568.3, 579.0], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Course Outcomes (COs) code & Statement\", \"Program Outcomes (POs)\", \"\", \"\", \"\", ",
+              "duration_ms": 3.31,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 12,
+                "bbox": [
+                  24.0,
+                  364.0,
+                  588.0,
+                  593.5
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 12 (bbox=[24.0, 364.0, 588.0, 593.5], 152635 bytes). Inspect visually.",
+              "duration_ms": 289.87,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide course articulation matrices for two core courses per semester from 1-8 semesters (as provided in section 1.4.1), selecting courses to demonstrate mapping/correlation of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific Outcomes (PSOs).",
+                    "expected_evidence_artifacts": [
+                      "Course articulation matrix Table No.1.4.2 for each selected core course, headed with Course Name and Course Code",
+                      "Course Outcomes (COs) code and statement list for the selected course (CO-1 to CO-5, as printed)",
+                      "PO-1 to PO-11 and PSO-1 to PSO-2 correlation entries for each CO"
+                    ],
+                    "mandatory_dimensions": [
+                      "Two core courses per semester from semesters 1-8",
+                      "Correlation of each CO with each PO-1 to PO-11",
+                      "Correlation of each CO with each PSO-1 to PSO-2 (add more PSO columns if any)",
+                      "Correlation levels entered as 1, 2 or 3: 1 Slight (Low), 2 Moderate (Medium), 3 Substantial (High)",
+                      "Use '-' if there is no correlation"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "Semesters 1-8 (courses as provided in section 1.4.1)",
+                    "scope_and_exclusion_rules": [
+                      "Only two core courses per semester from 1-8 semesters, selected from section 1.4.1",
+                      "Add more columns for PSOs if any beyond PSO-1 and PSO-2",
+                      "Use '-' where there is no correlation, not a numeric level"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.4.2",
+                      "caption": "Table No.1.4.2: Course articulation matrix.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        12
+                      ],
+                      "bbox": [
+                        64.9,
+                        408.4,
+                        568.3,
+                        579.0
+                      ],
+                      "header_rows": [
+                        [
+                          "Course Outcomes (COs) code & Statement",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Specific Outcomes (PSOs)",
+                          "Program Specific Outcomes (PSOs)"
+                        ],
+                        [
+                          "Course Outcomes (COs) code & Statement",
+                          "PO-1",
+                          "PO-2",
+                          "PO-3",
+                          "PO-4",
+                          "PO-5",
+                          "PO-6",
+                          "PO-7",
+                          "PO-8",
+                          "PO-9",
+                          "PO-10",
+                          "PO-11",
+                          "PSO-1",
+                          "PSO-2"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [
+                        "CO-1",
+                        "CO-2",
+                        "CO-3",
+                        "CO-4",
+                        "CO-5"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": "PSOs if any beyond PSO-1 and PSO-2",
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "Two core courses per semester from semesters 1-8 (as provided in section 1.4.1)"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Table header_rows do not preserve merged parent->child structure: first header row repeats 'Program Outcomes (POs)' 11 times and 'Program Specific Outcomes (PSOs)' 2 times instead of single merged parent headers spanning PO-1 to PO-11 and PSO-1 to PSO-2 respectively, with the COs header spanning both rows.",
+              "Table definition omits the Course Name and Course Code fields shown above Table No.1.4.2 in the original; they are only mentioned in prose artifacts, not captured as table meta/header fields."
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 24626.57,
+          "prompt_tokens": 13992,
+          "completion_tokens": 1749
+        },
+        {
+          "round_index": 2,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 12
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 12:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.9, 408.4, 568.3, 579.0], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Course Outcomes (COs) code & Statement\", \"Program Outcomes (POs)\", \"\", \"\", \"\", ",
+              "duration_ms": 4.3,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 12,
+                "bbox": [
+                  24.0,
+                  364.0,
+                  588.0,
+                  593.5
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 12 (bbox=[24.0, 364.0, 588.0, 593.5], 152635 bytes). Inspect visually.",
+              "duration_ms": 268.86,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide course articulation matrices for two core courses per semester from 1-8 semesters (courses provided in 1.4.1) to demonstrate mapping/correlation of Course Outcomes with Program Outcomes (POs) and Program Specific Outcomes (PSOs).",
+                    "expected_evidence_artifacts": [
+                      "Course articulation matrix Table No.1.4.2 for two core courses per semester (semesters 1-8)",
+                      "Course Name and Course Code header fields for each matrix instance",
+                      "Course Outcomes (COs) code & Statement list (CO-1 to CO-5, add more as needed)",
+                      "Correlation entries 1/2/3 or '-' for each CO against PO-1 to PO-11 and PSO-1 to PSO-2 (add more PSO columns if any)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Correlation level 1: Slight (Low)",
+                      "Correlation level 2: Moderate (Medium)",
+                      "Correlation level 3: Substantial (High)",
+                      "No correlation indicated by '-'",
+                      "Mapping of each CO to all POs (PO-1 to PO-11) and PSOs (PSO-1 to PSO-2)"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "Semesters 1-8 (two core courses per semester from section 1.4.1)",
+                    "scope_and_exclusion_rules": [
+                      "Only two core courses per semester from 1-8 semesters which have been provided in section 1.4.1",
+                      "Add more columns for PSOs if any",
+                      "Use '-' if there is no correlation"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.4.2",
+                      "caption": "Table No.1.4.2: Course articulation matrix.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        12
+                      ],
+                      "bbox": [
+                        64.9,
+                        408.4,
+                        568.3,
+                        579.0
+                      ],
+                      "header_rows": [
+                        [
+                          "Course Outcomes (COs) code & Statement",
+                          "Program Outcomes (POs)",
+                          "Program Specific Outcomes (PSOs)"
+                        ],
+                        [
+                          "Course Outcomes (COs) code & Statement",
+                          "PO-1",
+                          "PO-2",
+                          "PO-3",
+                          "PO-4",
+                          "PO-5",
+                          "PO-6",
+                          "PO-7",
+                          "PO-8",
+                          "PO-9",
+                          "PO-10",
+                          "PO-11",
+                          "PSO-1",
+                          "PSO-2"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [
+                        "CO-1",
+                        "CO-2",
+                        "CO-3",
+                        "CO-4",
+                        "CO-5"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": "PSOs - add more columns for PSOs if any",
+                        "dynamic_row_groups_from": "Two core courses per semester from semesters 1-8 (from section 1.4.1)",
+                        "repeat_table_instances_for": "Two core courses per semester, semesters 1-8",
+                        "header_fields": [
+                          "Course Name:",
+                          "Course Code:"
+                        ],
+                        "header_field_note": "Course Name: and Course Code: fields printed above the table header on page 12"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 2,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Broken merged parent->child headers in Table 1.4.2: first header row repeats 'Program Specific Outcomes (PSOs)' for all PO columns instead of 'Program Outcomes (POs)' spanning PO-1 to PO-11 and 'Program Specific Outcomes (PSOs)' spanning only PSO-1 to PSO-2.",
+              "Leaf columns mislabeled: PO-2 through PO-11 are labeled as 'Program Specific Outcomes (PSOs) - PO-2' etc., instead of 'Program Outcomes (POs) - PO-2' etc.; only PSO-1 and PSO-2 belong under PSOs.",
+              "Missing Course Name and Course Code header fields above the matrix in the table structure; they are only mentioned in expected_evidence_artifacts, not captured as meta/header fields of the table instance."
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 26316.28,
+          "prompt_tokens": 14437,
+          "completion_tokens": 1625
+        },
+        {
+          "round_index": 3,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 12
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 12:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.9, 408.4, 568.3, 579.0], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Course Outcomes (COs) code & Statement\", \"Program Outcomes (POs)\", \"\", \"\", \"\", ",
+              "duration_ms": 4.93,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 12,
+                "bbox": [
+                  24.0,
+                  364.0,
+                  588.0,
+                  593.5
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 12 (bbox=[24.0, 364.0, 588.0, 593.5], 152635 bytes). Inspect visually.",
+              "duration_ms": 335.35,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 15.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide course articulation matrices for two core courses per semester from 1-8 semesters, selected from section 1.4.1, to demonstrate mapping/correlation of Course Outcomes with Program Outcomes and Program Specific Outcomes.",
+                    "expected_evidence_artifacts": [
+                      "Course articulation matrix for two core courses per semester (semesters 1-8) as in Table No.1.4.2",
+                      "Course Name and Course Code header for each matrix instance",
+                      "Course Outcomes (COs) code & Statement list from section 1.4.1 for the selected courses",
+                      "Correlation entries 1, 2, 3 or '-' for each CO against PO-1 to PO-11 and PSO-1 to PSO-2 (add more PSO columns if any)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Course Name",
+                      "Course Code",
+                      "Course Outcomes (COs) code & Statement (CO-1 to CO-5, extendable)",
+                      "Correlation with PO-1 to PO-11",
+                      "Correlation with PSO-1 to PSO-2 (add more columns for PSOs if any)",
+                      "Correlation levels: 1 Slight (Low), 2 Moderate (Medium), 3 Substantial (High), '-' if no correlation"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY (semesters 1-8, two core courses per semester)",
+                    "scope_and_exclusion_rules": [
+                      "Only two core courses per semester from 1-8 semesters, selected from section 1.4.1",
+                      "Use only correlation levels 1, 2, 3 or '-' for no correlation",
+                      "Add more columns for PSOs if any beyond PSO-1 and PSO-2"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.4.2",
+                      "caption": "Table No.1.4.2: Course articulation matrix.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        12
+                      ],
+                      "bbox": [
+                        64.9,
+                        408.4,
+                        568.3,
+                        579.0
+                      ],
+                      "header_rows": [
+                        [
+                          "Course Outcomes (COs) code & Statement",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Outcomes (POs)",
+                          "Program Specific Outcomes (PSOs)",
+                          "Program Specific Outcomes (PSOs)"
+                        ],
+                        [
+                          "Course Outcomes (COs) code & Statement",
+                          "PO-1",
+                          "PO-2",
+                          "PO-3",
+                          "PO-4",
+                          "PO-5",
+                          "PO-6",
+                          "PO-7",
+                          "PO-8",
+                          "PO-9",
+                          "PO-10",
+                          "PO-11",
+                          "PSO-1",
+                          "PSO-2"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [
+                        "CO-1",
+                        "CO-2",
+                        "CO-3",
+                        "CO-4",
+                        "CO-5"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": "PSOs (add more columns for PSOs if any)",
+                        "dynamic_row_groups_from": "COs (CO-1 to CO-5 shown, extendable)",
+                        "repeat_table_instances_for": "Two core courses per semester from 1-8 semesters",
+                        "header_fields": [
+                          "Course Name:",
+                          "Course Code:"
+                        ]
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 3,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 22676.09,
+          "prompt_tokens": 14599,
+          "completion_tokens": 1587
+        }
+      ],
+      "llm_calls_made": 12,
+      "total_prompt_tokens": 43028,
+      "total_completion_tokens": 4961,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

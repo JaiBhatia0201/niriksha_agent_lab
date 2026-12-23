@@ -1,0 +1,395 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "5.2",
+      "parent_code": "5",
+      "title": "Faculty Qualification",
+      "scope": "DEPARTMENT",
+      "marks": 25.0,
+      "source_pages": [
+        34
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Assess faculty qualification index (FQI) over CAY, CAYm1 and CAYm2, weighting Ph.D. faculty (X) more heavily than M.Tech/ME faculty (Y) relative to required faculty (RF) for 20:1 student-faculty ratio.",
+        "expected_evidence_artifacts": [
+          "Faculty qualification records / HR list showing Ph.D. or equivalent per AICTE/UGC norms (X) and M.Tech/ME or equivalent (Y) for each year",
+          "Student enrolment data (S) for department and allied departments from Section 5.1 to compute RF=S/20",
+          "Table No.5.2.1 completed for CAY, CAYm1, CAYm2 with FQI calculations"
+        ],
+        "mandatory_dimensions": [
+          "X - No. of faculty members with Ph.D. degree or equivalent as per AICTE/UGC norms",
+          "Y - No. of faculty members with M. Tech. or ME degree or equivalent as per AICTE/UGC norms",
+          "RF - No. of required faculty including allied Departments to adhere to 20:1 Student-Faculty ratio, RF=S/20 based on Section 5.1",
+          "FQI = 2.5 * [(10X + 4Y)/RF] for each year and Average Assessment across three years"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAY, CAYm1, CAYm2",
+        "scope_and_exclusion_rules": [
+          "RF must include all students (S as defined in section 5.1) in the department as well as allied departments",
+          "Programs such as MCA, BCA, and other non-engineering programs running in the Department or allied Departments need sufficient faculty to support those programs and exclude the faculty members and students listed in Table No. 5.2.1 (X, Y, and RF)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "5.2.1",
+          "caption": "Table No.5.2.1: Faculty qualification.",
+          "archetype": "repeating_with_formula_footer",
+          "page_span": [
+            34
+          ],
+          "bbox": [
+            72.2,
+            229.4,
+            539.9,
+            340.9
+          ],
+          "header_rows": [
+            [
+              "Year",
+              "X",
+              "Y",
+              "RF",
+              "FQI= 2.5 * [(10X +4Y)/RF]"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Year",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "X",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "Y",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "RF",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "FQI= 2.5 * [(10X +4Y)/RF]",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "CAY",
+            "CAYm1",
+            "CAYm2"
+          ],
+          "footer_rows": [
+            "Average Assessment"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "FQI",
+          "X",
+          "Y",
+          "RF"
+        ],
+        "imports_variables": [
+          {
+            "symbol": "RF",
+            "provider_section_code": "5.1",
+            "hint": "RF = S/20, S as defined in section 5.1 of SAR, including allied departments"
+          }
+        ],
+        "formulas": [
+          {
+            "target_symbol": "FQI",
+            "expression": "2.5 * ((10*X + 4*Y)/RF)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "Average_Assessment",
+            "expression": "(FQI_CAY + FQI_CAYm1 + FQI_CAYm2) / 3",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "FQI illustrative check",
+            "formula_target": "FQI",
+            "inputs": {
+              "X": 10,
+              "Y": 10,
+              "RF": 20
+            },
+            "expected_output": 17.5,
+            "computed_output": 17.5,
+            "passed": true
+          },
+          {
+            "label": "Average Assessment illustrative check",
+            "formula_target": "Average_Assessment",
+            "inputs": {
+              "FQI_CAY": 17.5,
+              "FQI_CAYm1": 15.0,
+              "FQI_CAYm2": 12.5
+            },
+            "expected_output": 15.0,
+            "computed_output": 15.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "5.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 34
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 34:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 229.4, 539.9, 340.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Year\", \"X\", \"Y\", \"RF\", \"FQI= 2.5 * [(10X +4Y)/RF]\"], [\"CAY\", \"\", \"\", \"\", \"\"], [",
+              "duration_ms": 1.55,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 34,
+                "bbox": [
+                  24.0,
+                  210.9,
+                  588.0,
+                  337.2
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 34 (bbox=[24.0, 210.9, 588.0, 337.2], 55635 bytes). Inspect visually.",
+              "duration_ms": 104.45,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "2.5 * ((10*X + 4*Y)/RF)",
+                "inputs": {
+                  "X": 10,
+                  "Y": 10,
+                  "RF": 20
+                },
+                "expected_output": 17.5
+              },
+              "result_summary": "PASS: computed=17.5, expected=17.5 for expr='2.5 * ((10*X + 4*Y)/RF)'",
+              "duration_ms": 1.17,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "avg([FQI_CAY, FQI_CAYm1, FQI_CAYm2])",
+                "inputs": {
+                  "FQI_CAY": 17.5,
+                  "FQI_CAYm1": 15.0,
+                  "FQI_CAYm2": 12.5
+                },
+                "expected_output": 15.0
+              },
+              "result_summary": "FAIL: computed=None, expected=15.0 for expr='avg([FQI_CAY, FQI_CAYm1, FQI_CAYm2])'",
+              "duration_ms": 0.85,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "(FQI_CAY + FQI_CAYm1 + FQI_CAYm2) / 3",
+                "inputs": {
+                  "FQI_CAY": 17.5,
+                  "FQI_CAYm1": 15.0,
+                  "FQI_CAYm2": 12.5
+                },
+                "expected_output": 15.0
+              },
+              "result_summary": "PASS: computed=15.0, expected=15.0 for expr='(FQI_CAY + FQI_CAYm1 + FQI_CAYm2) / 3'",
+              "duration_ms": 0.68,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 25.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Assess faculty qualification index (FQI) over CAY, CAYm1 and CAYm2, weighting Ph.D. faculty (X) more heavily than M.Tech/ME faculty (Y) relative to required faculty (RF) for 20:1 student-faculty ratio.",
+                    "expected_evidence_artifacts": [
+                      "Faculty qualification records / HR list showing Ph.D. or equivalent per AICTE/UGC norms (X) and M.Tech/ME or equivalent (Y) for each year",
+                      "Student enrolment data (S) for department and allied departments from Section 5.1 to compute RF=S/20",
+                      "Table No.5.2.1 completed for CAY, CAYm1, CAYm2 with FQI calculations"
+                    ],
+                    "mandatory_dimensions": [
+                      "X - No. of faculty members with Ph.D. degree or equivalent as per AICTE/UGC norms",
+                      "Y - No. of faculty members with M. Tech. or ME degree or equivalent as per AICTE/UGC norms",
+                      "RF - No. of required faculty including allied Departments to adhere to 20:1 Student-Faculty ratio, RF=S/20 based on Section 5.1",
+                      "FQI = 2.5 * [(10X + 4Y)/RF] for each year and Average Assessment across three years"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "RF must include all students (S as defined in section 5.1) in the department as well as allied departments",
+                      "Programs such as MCA, BCA, and other non-engineering programs running in the Department or allied Departments need sufficient faculty to support those programs and exclude the faculty members and students listed in Table No. 5.2.1 (X, Y, and RF)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "5.2.1",
+                      "caption": "Table No.5.2.1: Faculty qualification.",
+                      "archetype": "repeating_with_formula_footer",
+                      "page_span": [
+                        34
+                      ],
+                      "bbox": [
+                        72.2,
+                        229.4,
+                        539.9,
+                        340.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Year",
+                          "X",
+                          "Y",
+                          "RF",
+                          "FQI= 2.5 * [(10X +4Y)/RF]"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "CAY",
+                        "CAYm1",
+                        "CAYm2"
+                      ],
+                      "footer_rows": [
+                        "Average Assessment"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "FQI",
+                      "X",
+                      "Y",
+                      "RF"
+                    ],
+                    "imports_variables": [
+                      {
+                        "symbol": "RF",
+                        "provider_section_code": "5.1",
+                        "hint": "RF = S/20, S as defined in section 5.1 of SAR, including allied departments"
+                      }
+                    ],
+                    "formulas": [
+                      {
+                        "target_symbol": "FQI",
+                        "expression": "2.5 * ((10*X + 4*Y)/RF)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Average_Assessment",
+                        "expression": "(FQI_CAY + FQI_CAYm1 + FQI_CAYm2) / 3",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "FQI illustrative check",
+                        "formula_target": "FQI",
+                        "inputs": {
+                          "X": 10,
+                          "Y": 10,
+                          "RF": 20
+                        },
+                        "expected_output": 17.5
+                      },
+                      {
+                        "label": "Average Assessment illustrative check",
+                        "formula_target": "Average_Assessment",
+                        "inputs": {
+                          "FQI_CAY": 17.5,
+                          "FQI_CAYm1": 15.0,
+                          "FQI_CAYm2": 12.5
+                        },
+                        "expected_output": 15.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.04,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 39504.63,
+          "prompt_tokens": 25312,
+          "completion_tokens": 2007
+        }
+      ],
+      "llm_calls_made": 7,
+      "total_prompt_tokens": 25312,
+      "total_completion_tokens": 2007,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

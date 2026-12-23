@@ -1,0 +1,953 @@
+{
+  "page_number": 32,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n32 \n \nNATIONAL BOARD OF ACCREDITATION \nNote:  \nMarks to be given proportionally from a maximum of 30 to a minimum of 10 for \naverage SFR between 15:1 to 25:1, and zero for average SFR higher than 25:1. Marks \ndistribution is given as below: \nSFR \n< 15  - 30 Marks \n          \n< 17  - 26 Marks \n< 19  - 22 Marks \n< 21  - 18 Marks \n< 23  - 14 Marks \n< 25  - 10 Marks \n> 25  - 00 Mark \n \nExample 1: Computer Science and Engineering Department (Cluster Programs)/ \n(See Annexure-III):  \n \nIf the College offers a cluster of Undergraduate(UG) engineering programs & Postgraduate \n(PG) Engineering Programs in for example Computer Science and Engineering (CSE), \nsuch as UG-Engineering-CSE, UG-Engineering-CSE (Artificial Intelligence), UG-Engineering-\nCSE (Artificial Intelligence and Machine Learning), UG-Engineering-CSE (Cyber Security), \nUG-Engineering-CSE \n(Data \nScience), \nUG-Engineering-Information \nTechnology, \nPG-\nEngineering-CSE within the Department or a separate Department, they will be counted as \none cluster(Department). The SFR should be calculated as follows:  \n \n❖ No. of UG ((Engineering) Programs in Department including allied departments/clusters \n(UGn): 6 \n1. UG1=UG-Engineering-CSE \n2. UG2=UG-Engineering-CSE (Artificial Intelligence) \n3. UG3=UG-Engineering-CSE (Artificial Intelligence and Machine Learning) \n4. UG4=UG-Engineering-CSE (Cyber Security) \n5. UG5=UG-Engineering-CSE (Data Science) \n6. UG6=UG-Engineering-Information Technology \n❖ No. of PG ((Engineering) Programs in Department including allied departments/clusters \n(PGm): 1 \n1. PG1=PG-Engineering-CSE. \nLet’s assume that the Department of Computer Science is offering programs like UG1=UG-\nEngineering-CSE, UG2=UG-Engineering-CSE (Artificial Intelligence), UG3=UG-Engineering-\nCSE (Artificial Intelligence and Machine Learning), UG4=UG-Engineering-CSE (Cyber \nSecurity), \nUG5=UG-Engineering-CSE \n(Data \nScience), \nand \nPG1=PG-Engineering-CSE. \nAdditionally, Allied Departments like Information Technology is offering UG6=UG-\nEngineering-Information Technology in the above said example. The SFR is to be calculated \nas follows: \nExample: Student-Faculty Ratio for Table No. 5.1.2. \n \n \nStudent  \nCAY \nCAYm1 \nCAYm2 \nUG1. B \n132  \n132 \n131 \nUG1. C \n132 \n131 \n130 \nUG1. D  \n131 \n130 \n129 \nUG1 (UG-Engineering-CSE)  \n395 \n393 \n390 \nUG2. B \n131 \n130 \n125 \nUG2. C \n130 \n125 \n130 \nUG2. D \n125 \n130 \n123 \nUG2 (UG-Engineering-CSE \n         (Artificial Intelligence)) \n386 \n385 \n378 \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        72.0,
+        70.0,
+        109.6,
+        82.1
+      ]
+    },
+    {
+      "text": "Marks to be given proportionally from a maximum of 30 to a minimum of 10 for",
+      "bbox": [
+        108.0,
+        82.3,
+        541.1,
+        94.4
+      ]
+    },
+    {
+      "text": "average SFR between 15:1 to 25:1, and zero for average SFR higher than 25:1. Marks",
+      "bbox": [
+        108.0,
+        94.4,
+        541.1,
+        106.5
+      ]
+    },
+    {
+      "text": "distribution is given as below:",
+      "bbox": [
+        108.0,
+        106.5,
+        262.5,
+        118.6
+      ]
+    },
+    {
+      "text": "SFR",
+      "bbox": [
+        108.0,
+        118.8,
+        131.1,
+        130.8
+      ]
+    },
+    {
+      "text": "< 15  - 30 Marks",
+      "bbox": [
+        144.0,
+        118.8,
+        237.7,
+        130.8
+      ]
+    },
+    {
+      "text": "< 17  - 26 Marks",
+      "bbox": [
+        144.0,
+        130.9,
+        237.7,
+        143.0
+      ]
+    },
+    {
+      "text": "< 19  - 22 Marks",
+      "bbox": [
+        144.0,
+        143.0,
+        237.7,
+        155.1
+      ]
+    },
+    {
+      "text": "< 21  - 18 Marks",
+      "bbox": [
+        144.0,
+        155.1,
+        237.7,
+        167.2
+      ]
+    },
+    {
+      "text": "< 23  - 14 Marks",
+      "bbox": [
+        144.0,
+        167.4,
+        237.7,
+        179.4
+      ]
+    },
+    {
+      "text": "< 25  - 10 Marks",
+      "bbox": [
+        144.0,
+        179.5,
+        237.7,
+        191.6
+      ]
+    },
+    {
+      "text": "> 25  - 00 Mark",
+      "bbox": [
+        144.0,
+        191.6,
+        232.5,
+        203.7
+      ]
+    },
+    {
+      "text": "Example 1: Computer Science and Engineering Department (Cluster Programs)/",
+      "bbox": [
+        72.0,
+        207.5,
+        543.5,
+        219.5
+      ]
+    },
+    {
+      "text": "(See Annexure-III):",
+      "bbox": [
+        72.0,
+        219.6,
+        192.8,
+        231.6
+      ]
+    },
+    {
+      "text": "If the College offers a cluster of Undergraduate(UG) engineering programs & Postgraduate",
+      "bbox": [
+        76.6,
+        236.6,
+        543.6,
+        248.7
+      ]
+    },
+    {
+      "text": "(PG) Engineering Programs in for example Computer Science and Engineering (CSE),",
+      "bbox": [
+        76.6,
+        248.8,
+        543.6,
+        260.8
+      ]
+    },
+    {
+      "text": "such as UG-Engineering-CSE, UG-Engineering-CSE (Artificial Intelligence), UG-Engineering-",
+      "bbox": [
+        76.6,
+        261.0,
+        540.2,
+        273.1
+      ]
+    },
+    {
+      "text": "CSE (Artificial Intelligence and Machine Learning), UG-Engineering-CSE (Cyber Security),",
+      "bbox": [
+        76.6,
+        273.1,
+        543.5,
+        285.2
+      ]
+    },
+    {
+      "text": "UG-Engineering-CSE",
+      "bbox": [
+        76.6,
+        285.2,
+        183.8,
+        297.3
+      ]
+    },
+    {
+      "text": "(Data",
+      "bbox": [
+        192.8,
+        285.2,
+        224.6,
+        297.3
+      ]
+    },
+    {
+      "text": "Science),",
+      "bbox": [
+        233.7,
+        285.2,
+        283.7,
+        297.3
+      ]
+    },
+    {
+      "text": "UG-Engineering-Information",
+      "bbox": [
+        292.7,
+        285.2,
+        439.2,
+        297.3
+      ]
+    },
+    {
+      "text": "Technology,",
+      "bbox": [
+        448.3,
+        285.2,
+        512.6,
+        297.3
+      ]
+    },
+    {
+      "text": "PG-",
+      "bbox": [
+        521.7,
+        285.2,
+        540.1,
+        297.3
+      ]
+    },
+    {
+      "text": "Engineering-CSE within the Department or a separate Department, they will be counted as",
+      "bbox": [
+        76.6,
+        297.4,
+        543.6,
+        309.4
+      ]
+    },
+    {
+      "text": "one cluster(Department). The SFR should be calculated as follows:",
+      "bbox": [
+        76.6,
+        309.6,
+        435.4,
+        321.7
+      ]
+    },
+    {
+      "text": "❖ No. of UG ((Engineering) Programs in Department including allied departments/clusters",
+      "bbox": [
+        76.6,
+        325.3,
+        543.6,
+        337.4
+      ]
+    },
+    {
+      "text": "(UGn): 6",
+      "bbox": [
+        94.6,
+        337.6,
+        140.8,
+        349.6
+      ]
+    },
+    {
+      "text": "1. UG1=UG-Engineering-CSE",
+      "bbox": [
+        94.6,
+        349.7,
+        247.3,
+        361.8
+      ]
+    },
+    {
+      "text": "2. UG2=UG-Engineering-CSE (Artificial Intelligence)",
+      "bbox": [
+        94.6,
+        361.8,
+        362.4,
+        373.9
+      ]
+    },
+    {
+      "text": "3. UG3=UG-Engineering-CSE (Artificial Intelligence and Machine Learning)",
+      "bbox": [
+        94.6,
+        373.9,
+        476.0,
+        386.0
+      ]
+    },
+    {
+      "text": "4. UG4=UG-Engineering-CSE (Cyber Security)",
+      "bbox": [
+        94.6,
+        386.2,
+        333.9,
+        398.3
+      ]
+    },
+    {
+      "text": "5. UG5=UG-Engineering-CSE (Data Science)",
+      "bbox": [
+        94.6,
+        398.3,
+        325.3,
+        410.4
+      ]
+    },
+    {
+      "text": "6. UG6=UG-Engineering-Information Technology",
+      "bbox": [
+        94.6,
+        410.4,
+        346.9,
+        422.5
+      ]
+    },
+    {
+      "text": "❖ No. of PG ((Engineering) Programs in Department including allied departments/clusters",
+      "bbox": [
+        76.6,
+        422.7,
+        543.6,
+        434.7
+      ]
+    },
+    {
+      "text": "(PGm): 1",
+      "bbox": [
+        94.6,
+        434.8,
+        141.6,
+        446.9
+      ]
+    },
+    {
+      "text": "1. PG1=PG-Engineering-CSE.",
+      "bbox": [
+        94.6,
+        446.9,
+        247.3,
+        459.1
+      ]
+    },
+    {
+      "text": "Let’s assume that the Department of Computer Science is offering programs like UG1=UG-",
+      "bbox": [
+        72.0,
+        459.0,
+        540.1,
+        471.1
+      ]
+    },
+    {
+      "text": "Engineering-CSE, UG2=UG-Engineering-CSE (Artificial Intelligence), UG3=UG-Engineering-",
+      "bbox": [
+        72.0,
+        471.3,
+        540.1,
+        483.3
+      ]
+    },
+    {
+      "text": "CSE (Artificial Intelligence and Machine Learning), UG4=UG-Engineering-CSE (Cyber",
+      "bbox": [
+        72.0,
+        483.4,
+        543.6,
+        495.5
+      ]
+    },
+    {
+      "text": "Security),",
+      "bbox": [
+        72.0,
+        495.5,
+        124.8,
+        507.6
+      ]
+    },
+    {
+      "text": "UG5=UG-Engineering-CSE",
+      "bbox": [
+        133.7,
+        495.5,
+        268.4,
+        507.6
+      ]
+    },
+    {
+      "text": "(Data",
+      "bbox": [
+        277.2,
+        495.5,
+        309.0,
+        507.6
+      ]
+    },
+    {
+      "text": "Science),",
+      "bbox": [
+        317.9,
+        495.5,
+        367.8,
+        507.6
+      ]
+    },
+    {
+      "text": "and",
+      "bbox": [
+        376.8,
+        495.5,
+        398.8,
+        507.6
+      ]
+    },
+    {
+      "text": "PG1=PG-Engineering-CSE.",
+      "bbox": [
+        407.9,
+        495.5,
+        543.6,
+        507.6
+      ]
+    },
+    {
+      "text": "Additionally, Allied Departments like Information Technology is offering UG6=UG-",
+      "bbox": [
+        72.0,
+        507.6,
+        540.1,
+        519.7
+      ]
+    },
+    {
+      "text": "Engineering-Information Technology in the above said example. The SFR is to be calculated",
+      "bbox": [
+        72.0,
+        519.9,
+        543.4,
+        531.9
+      ]
+    },
+    {
+      "text": "as follows:",
+      "bbox": [
+        72.0,
+        532.0,
+        129.3,
+        544.1
+      ]
+    },
+    {
+      "text": "Example: Student-Faculty Ratio for Table No. 5.1.2.",
+      "bbox": [
+        173.2,
+        544.1,
+        441.4,
+        556.3
+      ]
+    },
+    {
+      "text": "Student",
+      "bbox": [
+        64.2,
+        557.4,
+        115.1,
+        569.5
+      ]
+    },
+    {
+      "text": "CAY",
+      "bbox": [
+        283.5,
+        557.4,
+        309.2,
+        569.5
+      ]
+    },
+    {
+      "text": "CAYm1",
+      "bbox": [
+        380.5,
+        557.4,
+        424.0,
+        569.5
+      ]
+    },
+    {
+      "text": "CAYm2",
+      "bbox": [
+        481.7,
+        557.4,
+        525.2,
+        569.5
+      ]
+    },
+    {
+      "text": "132",
+      "bbox": [
+        390.9,
+        570.0,
+        413.5,
+        582.1
+      ]
+    },
+    {
+      "text": "131",
+      "bbox": [
+        492.1,
+        570.0,
+        514.7,
+        582.1
+      ]
+    },
+    {
+      "text": "UG1. B",
+      "bbox": [
+        64.2,
+        570.9,
+        101.0,
+        582.9
+      ]
+    },
+    {
+      "text": "132",
+      "bbox": [
+        285.0,
+        570.9,
+        311.1,
+        582.9
+      ]
+    },
+    {
+      "text": "131",
+      "bbox": [
+        390.9,
+        584.5,
+        413.5,
+        596.5
+      ]
+    },
+    {
+      "text": "130",
+      "bbox": [
+        492.1,
+        584.5,
+        514.7,
+        596.5
+      ]
+    },
+    {
+      "text": "UG1. C",
+      "bbox": [
+        64.2,
+        587.1,
+        101.0,
+        599.2
+      ]
+    },
+    {
+      "text": "132",
+      "bbox": [
+        285.0,
+        587.1,
+        307.7,
+        599.2
+      ]
+    },
+    {
+      "text": "130",
+      "bbox": [
+        390.9,
+        602.5,
+        413.5,
+        614.5
+      ]
+    },
+    {
+      "text": "129",
+      "bbox": [
+        492.1,
+        602.5,
+        514.7,
+        614.5
+      ]
+    },
+    {
+      "text": "UG1. D",
+      "bbox": [
+        64.2,
+        602.7,
+        105.3,
+        614.8
+      ]
+    },
+    {
+      "text": "131",
+      "bbox": [
+        285.0,
+        602.7,
+        307.7,
+        614.8
+      ]
+    },
+    {
+      "text": "UG1 (UG-Engineering-CSE)",
+      "bbox": [
+        64.2,
+        618.2,
+        218.9,
+        630.2
+      ]
+    },
+    {
+      "text": "395",
+      "bbox": [
+        284.0,
+        618.2,
+        308.8,
+        630.2
+      ]
+    },
+    {
+      "text": "393",
+      "bbox": [
+        389.8,
+        618.2,
+        414.6,
+        630.2
+      ]
+    },
+    {
+      "text": "390",
+      "bbox": [
+        491.0,
+        618.2,
+        515.8,
+        630.2
+      ]
+    },
+    {
+      "text": "UG2. B",
+      "bbox": [
+        64.2,
+        634.0,
+        101.0,
+        646.1
+      ]
+    },
+    {
+      "text": "131",
+      "bbox": [
+        285.0,
+        634.0,
+        307.7,
+        646.1
+      ]
+    },
+    {
+      "text": "130",
+      "bbox": [
+        390.9,
+        634.0,
+        413.5,
+        646.1
+      ]
+    },
+    {
+      "text": "125",
+      "bbox": [
+        492.1,
+        634.0,
+        514.7,
+        646.1
+      ]
+    },
+    {
+      "text": "UG2. C",
+      "bbox": [
+        64.2,
+        650.0,
+        101.1,
+        662.0
+      ]
+    },
+    {
+      "text": "130",
+      "bbox": [
+        285.0,
+        650.0,
+        307.7,
+        662.0
+      ]
+    },
+    {
+      "text": "125",
+      "bbox": [
+        390.9,
+        650.0,
+        413.5,
+        662.0
+      ]
+    },
+    {
+      "text": "130",
+      "bbox": [
+        492.1,
+        650.0,
+        514.7,
+        662.0
+      ]
+    },
+    {
+      "text": "UG2. D",
+      "bbox": [
+        64.2,
+        666.2,
+        101.8,
+        678.2
+      ]
+    },
+    {
+      "text": "125",
+      "bbox": [
+        285.0,
+        666.2,
+        307.7,
+        678.2
+      ]
+    },
+    {
+      "text": "130",
+      "bbox": [
+        390.9,
+        666.2,
+        413.5,
+        678.2
+      ]
+    },
+    {
+      "text": "123",
+      "bbox": [
+        492.1,
+        666.2,
+        514.7,
+        678.2
+      ]
+    },
+    {
+      "text": "UG2 (UG-Engineering-CSE",
+      "bbox": [
+        64.2,
+        679.7,
+        210.0,
+        691.8
+      ]
+    },
+    {
+      "text": "386",
+      "bbox": [
+        284.0,
+        685.7,
+        308.9,
+        697.8
+      ]
+    },
+    {
+      "text": "385",
+      "bbox": [
+        389.8,
+        685.7,
+        414.7,
+        697.8
+      ]
+    },
+    {
+      "text": "378",
+      "bbox": [
+        491.0,
+        685.7,
+        515.9,
+        697.8
+      ]
+    },
+    {
+      "text": "(Artificial Intelligence))",
+      "bbox": [
+        60.5,
+        691.8,
+        229.6,
+        703.9
+      ]
+    },
+    {
+      "text": "32",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [
+    {
+      "page": 32,
+      "bbox": [
+        56.3,
+        557.2,
+        555.7,
+        704.2
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "",
+          "Student",
+          "",
+          "",
+          "CAY",
+          "",
+          "",
+          "CAYm1",
+          "",
+          "",
+          "CAYm2",
+          ""
+        ],
+        [
+          "UG . B 1",
+          "",
+          "",
+          "132",
+          "",
+          "",
+          "132",
+          "",
+          "",
+          "131",
+          "",
+          ""
+        ],
+        [
+          "UG . C 1",
+          "",
+          "",
+          "132",
+          "",
+          "",
+          "131",
+          "",
+          "",
+          "130",
+          "",
+          ""
+        ],
+        [
+          "UG . D 1",
+          "",
+          "",
+          "131",
+          "",
+          "",
+          "130",
+          "",
+          "",
+          "129",
+          "",
+          ""
+        ],
+        [
+          "UG (UG-Engineering-CSE) 1",
+          "",
+          "",
+          "395",
+          "",
+          "",
+          "393",
+          "",
+          "",
+          "390",
+          "",
+          ""
+        ],
+        [
+          "UG . B 2",
+          "",
+          "",
+          "131",
+          "",
+          "",
+          "130",
+          "",
+          "",
+          "125",
+          "",
+          ""
+        ],
+        [
+          "UG . C 2",
+          "",
+          "",
+          "130",
+          "",
+          "",
+          "125",
+          "",
+          "",
+          "130",
+          "",
+          ""
+        ],
+        [
+          "UG . D 2",
+          "",
+          "",
+          "125",
+          "",
+          "",
+          "130",
+          "",
+          "",
+          "123",
+          "",
+          ""
+        ],
+        [
+          "UG (UG-Engineering-CSE 2 (Artificial Intelligence))",
+          "",
+          "",
+          "386",
+          "",
+          "",
+          "385",
+          "",
+          "",
+          "378",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    }
+  ],
+  "has_math_signal": true
+}

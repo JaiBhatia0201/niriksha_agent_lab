@@ -1,0 +1,300 @@
+{
+  "page_number": 47,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n47 \n \nNATIONAL BOARD OF ACCREDITATION \nTable No. 7.4.1: List of various safety measures in laboratories. \nS.N. \nName of the Laboratory \n \nSafety measures \n1. \n \n \n… \n \n \nN. \n \n \n \n7.5. \nProject Laboratory/Research Laboratory /Centre of Excellence (20)  \n \n(Provide details of laboratories for supporting projects, research, Centre of Excellence, \ninnovation, and startups etc. Please do not give duplicate data from the sections 7.1 \nand 7.2.) \n \nTable No. 7.5.1: List of project laboratory/research laboratory /Centre of Excellence. \nS.N. \nName of the Laboratory \n \n1. \n \n… \n \nN. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Table No. 7.4.1: List of various safety measures in laboratories.",
+      "bbox": [
+        141.7,
+        70.0,
+        473.8,
+        82.1
+      ]
+    },
+    {
+      "text": "S.N.",
+      "bbox": [
+        78.1,
+        83.7,
+        104.3,
+        95.8
+      ]
+    },
+    {
+      "text": "Name of the Laboratory",
+      "bbox": [
+        175.6,
+        83.7,
+        312.6,
+        95.8
+      ]
+    },
+    {
+      "text": "Safety measures",
+      "bbox": [
+        404.4,
+        83.7,
+        501.4,
+        95.8
+      ]
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        78.1,
+        109.5,
+        92.2,
+        121.6
+      ]
+    },
+    {
+      "text": "…",
+      "bbox": [
+        78.1,
+        126.2,
+        92.0,
+        138.3
+      ]
+    },
+    {
+      "text": "N.",
+      "bbox": [
+        78.1,
+        144.2,
+        93.7,
+        156.3
+      ]
+    },
+    {
+      "text": "7.5.",
+      "bbox": [
+        72.0,
+        178.9,
+        96.9,
+        191.0
+      ]
+    },
+    {
+      "text": "Project Laboratory/Research Laboratory /Centre of Excellence (20)",
+      "bbox": [
+        108.0,
+        178.9,
+        496.7,
+        191.0
+      ]
+    },
+    {
+      "text": "(Provide details of laboratories for supporting projects, research, Centre of Excellence,",
+      "bbox": [
+        108.0,
+        198.3,
+        543.5,
+        210.4
+      ]
+    },
+    {
+      "text": "innovation, and startups etc. Please do not give duplicate data from the sections 7.1",
+      "bbox": [
+        108.0,
+        210.5,
+        543.4,
+        222.5
+      ]
+    },
+    {
+      "text": "and 7.2.)",
+      "bbox": [
+        108.0,
+        222.6,
+        158.1,
+        234.6
+      ]
+    },
+    {
+      "text": "Table No. 7.5.1: List of project laboratory/research laboratory /Centre of Excellence.",
+      "bbox": [
+        89.2,
+        247.0,
+        526.3,
+        259.0
+      ]
+    },
+    {
+      "text": "S.N.",
+      "bbox": [
+        78.1,
+        260.6,
+        104.3,
+        272.7
+      ]
+    },
+    {
+      "text": "Name of the Laboratory",
+      "bbox": [
+        263.8,
+        260.6,
+        400.8,
+        272.7
+      ]
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        78.1,
+        286.4,
+        92.2,
+        298.5
+      ]
+    },
+    {
+      "text": "…",
+      "bbox": [
+        78.1,
+        303.1,
+        92.0,
+        315.2
+      ]
+    },
+    {
+      "text": "N.",
+      "bbox": [
+        78.1,
+        321.1,
+        93.7,
+        333.2
+      ]
+    },
+    {
+      "text": "47",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No. 7.4.1: List of various safety measures in laboratories.",
+    "Table No. 7.5.1: List of project laboratory/research laboratory /Centre of Excellence."
+  ],
+  "tables": [
+    {
+      "page": 47,
+      "bbox": [
+        72.7,
+        83.2,
+        539.4,
+        165.9
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "S.N.",
+          "",
+          "Name of the Laboratory",
+          "",
+          "Safety measures"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "…",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N.",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 47,
+      "bbox": [
+        78.1,
+        263.0,
+        400.8,
+        331.1
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "S.N.",
+          "Name of the Laboratory"
+        ],
+        [
+          "1.",
+          ""
+        ],
+        [
+          "…",
+          ""
+        ],
+        [
+          "N.",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 47,
+      "bbox": [
+        24.0,
+        64.0,
+        588.0,
+        243.0
+      ],
+      "caption": "Table No. 7.4.1: List of various safety measures in laboratories.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 47,
+      "bbox": [
+        24.0,
+        241.0,
+        588.0,
+        768.0
+      ],
+      "caption": "Table No. 7.5.1: List of project laboratory/research laboratory /Centre of Excellence.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

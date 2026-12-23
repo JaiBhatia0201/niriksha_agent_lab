@@ -1,0 +1,414 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.8",
+      "parent_code": "9",
+      "title": "Program Specific Budget Allocation, Utilization",
+      "scope": "PROGRAM",
+      "marks": 8.0,
+      "source_pages": [
+        52,
+        53
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Show program-level budget allocation and actual utilization/expenditure for CFYm1, CFYm2 and CFYm3, with justification and budgeting process.",
+        "expected_evidence_artifacts": [
+          "Program budget demand and allocation records for CFYm1, CFYm2 and CFYm3",
+          "Actual expenditure / financial statements by program and item head",
+          "Student enrolment count for CFYm1 (and corresponding years)",
+          "Budgeting justification and process document"
+        ],
+        "mandatory_dimensions": [
+          "Total budget demanded vs actual allocated",
+          "Actual expenditure and % spent",
+          "Expenditure per student",
+          "Item-wise budgeted vs actual expenses for CFY, CFYm1, CFYm2 and CFYm3",
+          "Justification and process of budgeting"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CFYm1, CFYm2 and CFYm3 (plus Budgeted in CFY and Actual expenses in CFY till date in Table 9.8.2)",
+        "scope_and_exclusion_rules": [
+          "Prepare similar Table 9.8.1 for CFYm2 and CFYm3 as for CFYm1",
+          "Miscellaneous / Others items to be mentioned / specified"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "9.8.1",
+          "caption": "Table No. 9.8.1: Summary of budget and actual expenditure incurred at program level.",
+          "archetype": "structured_form_fields",
+          "page_span": [
+            52
+          ],
+          "bbox": [
+            72.4,
+            398.8,
+            539.6,
+            485.0
+          ],
+          "header_rows": [
+            [
+              "Total Budget in CFYm1:",
+              "",
+              "Actual expenditure in CFYm1:",
+              "",
+              "Total No. of students in CFYm1:"
+            ],
+            [
+              "Demanded",
+              "Actual Allocated",
+              "Actual Expenditure",
+              "% Spent",
+              "Expenditure per student"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Total Budget in CFYm1: - Demanded",
+              "data_type": "float"
+            },
+            {
+              "index": 1,
+              "label": "Actual Allocated",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "Actual expenditure in CFYm1: - Actual Expenditure",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "% Spent",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "Total No. of students in CFYm1: - Expenditure per student",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "CFYm1, CFYm2 and CFYm3"
+          }
+        },
+        {
+          "table_id": "9.8.2",
+          "caption": "Table No. 9.8.2: Budget and actual expenditure incurred at program level.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            52,
+            53
+          ],
+          "bbox": [
+            41.0,
+            522.8,
+            570.9,
+            700.9
+          ],
+          "header_rows": [
+            [
+              "Items",
+              "Budgeted in CFY",
+              "Actual expenses in CFY (till ...)",
+              "Budgeted in CFYm1",
+              "Actual Expenses in CFYm1",
+              "Budgeted in CFYm2",
+              "Actual Expenses in CFYm2",
+              "Budgeted in CFYm3",
+              "Actual Expenses in CFYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Items",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Budgeted in CFY",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "Actual expenses in CFY (till ...)",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "Budgeted in CFYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 4,
+              "label": "Actual Expenses in CFYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "Budgeted in CFYm2",
+              "data_type": "float"
+            },
+            {
+              "index": 6,
+              "label": "Actual Expenses in CFYm2",
+              "data_type": "float"
+            },
+            {
+              "index": 7,
+              "label": "Budgeted in CFYm3",
+              "data_type": "float"
+            },
+            {
+              "index": 8,
+              "label": "Actual Expenses in CFYm3",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "Laboratory equipment",
+            "Software",
+            "SDGs",
+            "Support for faculty development",
+            "R & D",
+            "Industrial Training, Industry expert, Internship",
+            "Miscellaneous expenses *"
+          ],
+          "footer_rows": [
+            "Total amount"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.8",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 52
+              },
+              "result_summary": "Detected 5 table candidate(s) on page 52:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 70.4, 539.6, 244.2], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"R&D\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"Training, Placement and Industry linkag",
+              "duration_ms": 5.09,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 52
+              },
+              "result_summary": "Rendered PNG crop of page 52 (bbox=full_page, 304018 bytes). Inspect visually.",
+              "duration_ms": 689.59,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 53
+              },
+              "result_summary": "Page 53 (612x792pt) | Captions: none | Math signal: True\n \n \n53 \n \nNATIONAL BOARD OF ACCREDITATION \nR & D \n \n \n \n \n \n \n \n \nIndustrial \nTraining, \nIndustry \nexpert, \nInternship  \n \n \n \n \n \n \n \n \nMiscellaneous \nexpenses * \n \n \n \n \n \n \n \n \nTot",
+              "duration_ms": 2.83,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 8.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Show program-level budget allocation and actual utilization/expenditure for CFYm1, CFYm2 and CFYm3, with justification and budgeting process.",
+                    "expected_evidence_artifacts": [
+                      "Program budget demand and allocation records for CFYm1, CFYm2 and CFYm3",
+                      "Actual expenditure / financial statements by program and item head",
+                      "Student enrolment count for CFYm1 (and corresponding years)",
+                      "Budgeting justification and process document"
+                    ],
+                    "mandatory_dimensions": [
+                      "Total budget demanded vs actual allocated",
+                      "Actual expenditure and % spent",
+                      "Expenditure per student",
+                      "Item-wise budgeted vs actual expenses for CFY, CFYm1, CFYm2 and CFYm3",
+                      "Justification and process of budgeting"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CFYm1, CFYm2 and CFYm3 (plus Budgeted in CFY and Actual expenses in CFY till date in Table 9.8.2)",
+                    "scope_and_exclusion_rules": [
+                      "Prepare similar Table 9.8.1 for CFYm2 and CFYm3 as for CFYm1",
+                      "Miscellaneous / Others items to be mentioned / specified"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "9.8.1",
+                      "caption": "Table No. 9.8.1: Summary of budget and actual expenditure incurred at program level.",
+                      "archetype": "structured_form_fields",
+                      "page_span": [
+                        52
+                      ],
+                      "bbox": [
+                        72.4,
+                        398.8,
+                        539.6,
+                        485.0
+                      ],
+                      "header_rows": [
+                        [
+                          "Total Budget in CFYm1:",
+                          "",
+                          "Actual expenditure in CFYm1:",
+                          "",
+                          "Total No. of students in CFYm1:"
+                        ],
+                        [
+                          "Demanded",
+                          "Actual Allocated",
+                          "Actual Expenditure",
+                          "% Spent",
+                          "Expenditure per student"
+                        ]
+                      ],
+                      "col_types": [
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "CFYm1, CFYm2 and CFYm3"
+                      }
+                    },
+                    {
+                      "table_id": "9.8.2",
+                      "caption": "Table No. 9.8.2: Budget and actual expenditure incurred at program level.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        52,
+                        53
+                      ],
+                      "bbox": [
+                        41.0,
+                        522.8,
+                        570.9,
+                        700.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Items",
+                          "Budgeted in CFY",
+                          "Actual expenses in CFY (till ...)",
+                          "Budgeted in CFYm1",
+                          "Actual Expenses in CFYm1",
+                          "Budgeted in CFYm2",
+                          "Actual Expenses in CFYm2",
+                          "Budgeted in CFYm3",
+                          "Actual Expenses in CFYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "Laboratory equipment",
+                        "Software",
+                        "SDGs",
+                        "Support for faculty development",
+                        "R & D",
+                        "Industrial Training, Industry expert, Internship",
+                        "Miscellaneous expenses *"
+                      ],
+                      "footer_rows": [
+                        "Total amount"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 46967.68,
+          "prompt_tokens": 19808,
+          "completion_tokens": 1819
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 19808,
+      "total_completion_tokens": 1819,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.2.3",
+      "parent_code": "6.2",
+      "title": "Development Activities",
+      "scope": "INSTITUTION",
+      "marks": 10.0,
+      "source_pages": [
+        43
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of patents granted/published, working models, and prototypes developed by faculty members in the last 3 years.",
+        "expected_evidence_artifacts": [
+          "Patent grant/publication certificates and application records for faculty",
+          "Documentation of working models developed by faculty members",
+          "Documentation of prototypes developed by faculty members"
+        ],
+        "mandatory_dimensions": [
+          "Patents granted",
+          "Patents published",
+          "Working models developed",
+          "Prototypes developed"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "last 3 years (CAY, CAYm1, CAYm2)",
+        "scope_and_exclusion_rules": [
+          "Only patents granted/published, working models, and prototypes developed by faculty members",
+          "Only activities in the last 3 years"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.2.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of patents granted/published, working models, and prototypes developed by faculty members in the last 3 years.",
+                    "expected_evidence_artifacts": [
+                      "Patent grant/publication certificates and application records for faculty",
+                      "Documentation of working models developed by faculty members",
+                      "Documentation of prototypes developed by faculty members"
+                    ],
+                    "mandatory_dimensions": [
+                      "Patents granted",
+                      "Patents published",
+                      "Working models developed",
+                      "Prototypes developed"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "last 3 years (CAY, CAYm1, CAYm2)",
+                    "scope_and_exclusion_rules": [
+                      "Only patents granted/published, working models, and prototypes developed by faculty members",
+                      "Only activities in the last 3 years"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 7671.75,
+          "prompt_tokens": 2708,
+          "completion_tokens": 326
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2708,
+      "total_completion_tokens": 326,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

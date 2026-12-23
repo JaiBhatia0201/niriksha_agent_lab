@@ -1,0 +1,118 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.3.1",
+      "parent_code": "9.3",
+      "title": "Feedback on Teaching and Learning Process and Corrective Measures Taken,",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        50
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of feedback collection process on Teaching and Learning Process (TLP), average percentage of students who participate, feedback analysis process, basis of reward/corrective measures during assessment period, number of corrective measures taken, and exhibit details of analysis done.",
+        "expected_evidence_artifacts": [
+          "Feedback collection process document / procedure for TLP feedback",
+          "Feedback collection records / forms showing student participation counts and average percentage of students who participate",
+          "Feedback analysis process document and analysis exhibits / reports",
+          "Records of rewards and corrective measures taken with basis, during assessment period"
+        ],
+        "mandatory_dimensions": [
+          "Feedback collection process on TLP",
+          "Average percentage of students who participate",
+          "Feedback analysis process",
+          "Basis of reward/corrective measures during the assessment period",
+          "Number of corrective measures taken",
+          "Details of analysis done"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "assessment period (CAY)",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.3.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of feedback collection process on Teaching and Learning Process (TLP), average percentage of students who participate, feedback analysis process, basis of reward/corrective measures during assessment period, number of corrective measures taken, and exhibit details of analysis done.",
+                    "expected_evidence_artifacts": [
+                      "Feedback collection process document / procedure for TLP feedback",
+                      "Feedback collection records / forms showing student participation counts and average percentage of students who participate",
+                      "Feedback analysis process document and analysis exhibits / reports",
+                      "Records of rewards and corrective measures taken with basis, during assessment period"
+                    ],
+                    "mandatory_dimensions": [
+                      "Feedback collection process on TLP",
+                      "Average percentage of students who participate",
+                      "Feedback analysis process",
+                      "Basis of reward/corrective measures during the assessment period",
+                      "Number of corrective measures taken",
+                      "Details of analysis done"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "assessment period (CAY)",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 7972.66,
+          "prompt_tokens": 2758,
+          "completion_tokens": 362
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2758,
+      "total_completion_tokens": 362,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

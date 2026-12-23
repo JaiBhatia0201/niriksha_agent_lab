@@ -1,0 +1,114 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "2.6",
+      "parent_code": "2",
+      "title": "SWAYAM/NPTEL/MOOC/Self Learning",
+      "scope": "PROGRAM",
+      "marks": 10.0,
+      "source_pages": [
+        14
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Assess student participation in SWAYAM/NPTEL/MOOC/self-learning courses through registration, certification, and alignment with POs/PSOs.",
+        "expected_evidence_artifacts": [
+          "SWAYAM/NPTEL/MOOC registration lists with student names and course details",
+          "Certification / completion certificates for registered students",
+          "Mapping of SWAYAM/NPTEL/MOOC courses to POs/PSOs addressed"
+        ],
+        "mandatory_dimensions": [
+          "Number of students registered",
+          "Certification (completion/certification status)",
+          "POs/PSOs addressed"
+        ],
+        "entity_grain": "STUDENT_BATCH",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Only SWAYAM/NPTEL/MOOC/Self Learning registrations count for this section"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "2.6",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Assess student participation in SWAYAM/NPTEL/MOOC/self-learning courses through registration, certification, and alignment with POs/PSOs.",
+                    "expected_evidence_artifacts": [
+                      "SWAYAM/NPTEL/MOOC registration lists with student names and course details",
+                      "Certification / completion certificates for registered students",
+                      "Mapping of SWAYAM/NPTEL/MOOC courses to POs/PSOs addressed"
+                    ],
+                    "mandatory_dimensions": [
+                      "Number of students registered",
+                      "Certification (completion/certification status)",
+                      "POs/PSOs addressed"
+                    ],
+                    "entity_grain": "STUDENT_BATCH",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Only SWAYAM/NPTEL/MOOC/Self Learning registrations count for this section"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 6525.65,
+          "prompt_tokens": 2712,
+          "completion_tokens": 333
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2712,
+      "total_completion_tokens": 333,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

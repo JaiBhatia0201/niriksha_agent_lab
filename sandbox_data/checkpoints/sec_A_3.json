@@ -1,0 +1,115 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "A.3",
+      "parent_code": "PART_A",
+      "title": "Year of Establishment of the Institution",
+      "scope": "INSTITUTION",
+      "marks": null,
+      "source_pages": [
+        3
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Record the year in which the institution was established, as a basic institutional identity fact for Part A.",
+        "expected_evidence_artifacts": [
+          "Institution establishment / founding document or notification",
+          "Trust/society registration or affiliation record showing establishment year"
+        ],
+        "mandatory_dimensions": [
+          "Year of Establishment of the Institution"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "A.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "read_page_layout",
+              "arguments": {
+                "page_number": 3
+              },
+              "result_summary": "Page 3 (612x792pt) | Captions: Table No. A6: List of all Institutions running under the same trust/society. | Math signal: True\n \n \n3 \n \nNATIONAL BOARD OF ACCREDITATION \nPART A: Institutional Information \n \n1. \nName and Address of the Insti",
+              "duration_ms": 1.42,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Record the year in which the institution was established, as a basic institutional identity fact for Part A.",
+                    "expected_evidence_artifacts": [
+                      "Institution establishment / founding document or notification",
+                      "Trust/society registration or affiliation record showing establishment year"
+                    ],
+                    "mandatory_dimensions": [
+                      "Year of Establishment of the Institution"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 13299.94,
+          "prompt_tokens": 5750,
+          "completion_tokens": 464
+        }
+      ],
+      "llm_calls_made": 2,
+      "total_prompt_tokens": 5750,
+      "total_completion_tokens": 464,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

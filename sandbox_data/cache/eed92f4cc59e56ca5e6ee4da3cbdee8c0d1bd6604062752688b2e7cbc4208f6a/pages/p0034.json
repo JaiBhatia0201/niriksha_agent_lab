@@ -1,0 +1,481 @@
+{
+  "page_number": 34,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n34 \n \nNATIONAL BOARD OF ACCREDITATION \n5.2. \nFaculty Qualification (25) \n \n❖ Faculty qualification index (FQI) = 2.5 * [(10X +4Y)/RF] where  \n➢ X=No. of faculty members with Ph.D. degree or equivalent as per AICTE/UGC \nnorms. \n➢ Y=No. of faculty members with M. Tech. or ME degree or equivalent as per \nAICTE/ UGC norms. \n➢ RF=No. of required faculty in the Department including allied Departments to \nadhere to the 20:1 Student-Faculty ratio, with calculations based on both \nstudent numbers and faculty requirements as per section 5.1 of SAR; \n(RF=S/20). \n \nTable No.5.2.1: Faculty qualification. \nYear  \nX \nY \nRF \nFQI= 2.5 * [(10X +4Y)/RF] \nCAY \n \n \n \n \nCAYm1 \n \n \n \n \nCAYm2 \n \n \n \n \nAverage Assessment  \nNote:   \n❖ To determine the RF value (No. of required faculty in the Department, including \nallied Departments to adhere to the 20:1 Student-Faculty ratio), all students (S \nas defined in section 5.1 of SAR) in the department, as well as those in allied \ndepartments, need to be considered. \n❖ The programs, such as MCA, BCA, and other non-engineering programs running \nin the Department or allied Departments, need to have sufficient faculty members \nto support those programs and exclude the faculty members and students listed \nin Table No. 5.2.1 (X, Y, and RF). \n \n5.3. \nFaculty Cadre Proportion (25) \n❖ Faculty Cadre Proportion is 1(RF1): 2(RF2): 6(RF3)  \n➢ RF1= No. of Professors required = 1/9 * No. of Faculty required to comply with \n20:1 Student-Faculty ratio based on no. of students (S) as per section 5.1 of \nSAR. \n➢ RF2= No. of Associate Professors required = 2/9 * No. of Faculty required to \ncomply with 20:1 Student-Faculty ratio based on no. of students (S) as per \nsection 5.1 of SAR. \n➢ RF3= No. of Assistant Professors required = 6/9 * No. of Faculty required to \ncomply with 20:1 Student-Faculty ratio based on no. of students (S) as per \nsection 5.1 of SAR. \n❖ Faculty cadre and qualification and experience should be as per AICTE/UGC norms. \n \n \n \n \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "5.2.",
+      "bbox": [
+        72.0,
+        70.0,
+        96.3,
+        82.1
+      ]
+    },
+    {
+      "text": "Faculty Qualification (25)",
+      "bbox": [
+        108.0,
+        70.0,
+        255.3,
+        82.1
+      ]
+    },
+    {
+      "text": "❖ Faculty qualification index (FQI) = 2.5 * [(10X +4Y)/RF] where",
+      "bbox": [
+        108.0,
+        95.4,
+        452.5,
+        107.4
+      ]
+    },
+    {
+      "text": "➢ X=No. of faculty members with Ph.D. degree or equivalent as per AICTE/UGC",
+      "bbox": [
+        126.0,
+        107.5,
+        543.4,
+        119.6
+      ]
+    },
+    {
+      "text": "norms.",
+      "bbox": [
+        144.0,
+        119.7,
+        182.8,
+        131.8
+      ]
+    },
+    {
+      "text": "➢ Y=No. of faculty members with M. Tech. or ME degree or equivalent as per",
+      "bbox": [
+        126.0,
+        131.9,
+        543.1,
+        144.0
+      ]
+    },
+    {
+      "text": "AICTE/ UGC norms.",
+      "bbox": [
+        144.0,
+        144.0,
+        246.9,
+        156.0
+      ]
+    },
+    {
+      "text": "➢ RF=No. of required faculty in the Department including allied Departments to",
+      "bbox": [
+        126.0,
+        156.1,
+        543.6,
+        168.2
+      ]
+    },
+    {
+      "text": "adhere to the 20:1 Student-Faculty ratio, with calculations based on both",
+      "bbox": [
+        144.0,
+        168.3,
+        543.4,
+        180.4
+      ]
+    },
+    {
+      "text": "student numbers and faculty requirements as per section 5.1 of SAR;",
+      "bbox": [
+        144.0,
+        180.5,
+        543.6,
+        192.5
+      ]
+    },
+    {
+      "text": "(RF=S/20).",
+      "bbox": [
+        144.0,
+        192.6,
+        205.3,
+        204.6
+      ]
+    },
+    {
+      "text": "Table No.5.2.1: Faculty qualification.",
+      "bbox": [
+        245.7,
+        216.9,
+        441.8,
+        229.0
+      ]
+    },
+    {
+      "text": "Year",
+      "bbox": [
+        95.7,
+        229.5,
+        128.1,
+        241.6
+      ]
+    },
+    {
+      "text": "X",
+      "bbox": [
+        175.7,
+        229.5,
+        186.8,
+        241.6
+      ]
+    },
+    {
+      "text": "Y",
+      "bbox": [
+        245.6,
+        229.5,
+        256.3,
+        241.6
+      ]
+    },
+    {
+      "text": "RF",
+      "bbox": [
+        311.7,
+        229.5,
+        329.4,
+        241.6
+      ]
+    },
+    {
+      "text": "FQI= 2.5 * [(10X +4Y)/RF]",
+      "bbox": [
+        368.8,
+        229.5,
+        528.0,
+        241.6
+      ]
+    },
+    {
+      "text": "CAY",
+      "bbox": [
+        77.7,
+        251.2,
+        103.4,
+        263.2
+      ]
+    },
+    {
+      "text": "CAYm1",
+      "bbox": [
+        77.7,
+        274.2,
+        121.1,
+        286.3
+      ]
+    },
+    {
+      "text": "CAYm2",
+      "bbox": [
+        77.7,
+        296.2,
+        121.1,
+        308.2
+      ]
+    },
+    {
+      "text": "Average Assessment",
+      "bbox": [
+        231.6,
+        318.7,
+        362.5,
+        330.8
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        90.0,
+        341.2,
+        130.9,
+        353.2
+      ]
+    },
+    {
+      "text": "❖ To determine the RF value (No. of required faculty in the Department, including",
+      "bbox": [
+        112.6,
+        362.3,
+        543.6,
+        374.6
+      ]
+    },
+    {
+      "text": "allied Departments to adhere to the 20:1 Student-Faculty ratio), all students (S",
+      "bbox": [
+        130.6,
+        375.5,
+        543.5,
+        387.6
+      ]
+    },
+    {
+      "text": "as defined in section 5.1 of SAR) in the department, as well as those in allied",
+      "bbox": [
+        130.6,
+        388.6,
+        543.2,
+        400.6
+      ]
+    },
+    {
+      "text": "departments, need to be considered.",
+      "bbox": [
+        130.6,
+        402.0,
+        318.3,
+        414.8
+      ]
+    },
+    {
+      "text": "❖ The programs, such as MCA, BCA, and other non-engineering programs running",
+      "bbox": [
+        112.6,
+        416.2,
+        543.6,
+        428.3
+      ]
+    },
+    {
+      "text": "in the Department or allied Departments, need to have sufficient faculty members",
+      "bbox": [
+        130.6,
+        429.3,
+        543.4,
+        441.3
+      ]
+    },
+    {
+      "text": "to support those programs and exclude the faculty members and students listed",
+      "bbox": [
+        130.6,
+        442.3,
+        543.2,
+        454.4
+      ]
+    },
+    {
+      "text": "in Table No. 5.2.1 (X, Y, and RF).",
+      "bbox": [
+        130.6,
+        455.5,
+        302.7,
+        467.6
+      ]
+    },
+    {
+      "text": "5.3.",
+      "bbox": [
+        72.0,
+        481.7,
+        96.3,
+        493.8
+      ]
+    },
+    {
+      "text": "Faculty Cadre Proportion (25)",
+      "bbox": [
+        108.0,
+        481.7,
+        280.2,
+        493.8
+      ]
+    },
+    {
+      "text": "❖ Faculty Cadre Proportion is 1(RF1): 2(RF2): 6(RF3)",
+      "bbox": [
+        108.0,
+        502.8,
+        392.1,
+        514.9
+      ]
+    },
+    {
+      "text": "➢ RF1= No. of Professors required = 1/9 * No. of Faculty required to comply with",
+      "bbox": [
+        126.0,
+        515.1,
+        543.2,
+        527.2
+      ]
+    },
+    {
+      "text": "20:1 Student-Faculty ratio based on no. of students (S) as per section 5.1 of",
+      "bbox": [
+        144.0,
+        527.2,
+        543.6,
+        539.3
+      ]
+    },
+    {
+      "text": "SAR.",
+      "bbox": [
+        144.0,
+        539.3,
+        171.8,
+        551.4
+      ]
+    },
+    {
+      "text": "➢ RF2= No. of Associate Professors required = 2/9 * No. of Faculty required to",
+      "bbox": [
+        126.0,
+        551.4,
+        543.1,
+        563.5
+      ]
+    },
+    {
+      "text": "comply with 20:1 Student-Faculty ratio based on no. of students (S) as per",
+      "bbox": [
+        144.0,
+        563.7,
+        543.6,
+        575.7
+      ]
+    },
+    {
+      "text": "section 5.1 of SAR.",
+      "bbox": [
+        144.0,
+        575.8,
+        243.8,
+        587.9
+      ]
+    },
+    {
+      "text": "➢ RF3= No. of Assistant Professors required = 6/9 * No. of Faculty required to",
+      "bbox": [
+        126.0,
+        587.9,
+        543.1,
+        600.0
+      ]
+    },
+    {
+      "text": "comply with 20:1 Student-Faculty ratio based on no. of students (S) as per",
+      "bbox": [
+        144.0,
+        600.2,
+        543.6,
+        612.2
+      ]
+    },
+    {
+      "text": "section 5.1 of SAR.",
+      "bbox": [
+        144.0,
+        612.3,
+        243.8,
+        624.4
+      ]
+    },
+    {
+      "text": "❖ Faculty cadre and qualification and experience should be as per AICTE/UGC norms.",
+      "bbox": [
+        108.0,
+        624.4,
+        543.6,
+        636.5
+      ]
+    },
+    {
+      "text": "34",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No.5.2.1: Faculty qualification."
+  ],
+  "tables": [
+    {
+      "page": 34,
+      "bbox": [
+        72.2,
+        229.4,
+        539.9,
+        340.9
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Year",
+          "X",
+          "Y",
+          "RF",
+          "FQI= 2.5 * [(10X +4Y)/RF]"
+        ],
+        [
+          "CAY",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CAYm1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "CAYm2",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Average Assessment",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 34,
+      "bbox": [
+        24.0,
+        210.9,
+        588.0,
+        337.2
+      ],
+      "caption": "Table No.5.2.1: Faculty qualification.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

@@ -1,0 +1,108 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "7.3",
+      "parent_code": "7",
+      "title": "Maintenance of Laboratories and Overall Ambiance",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        46
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of overall laboratories maintenance and overall ambiance in the Department.",
+        "expected_evidence_artifacts": [
+          "Department laboratory maintenance records / maintenance schedules and logs",
+          "Photographs or documentation of laboratory condition and overall ambiance",
+          "Departmental records describing laboratory upkeep, cleanliness, safety and facilities"
+        ],
+        "mandatory_dimensions": [
+          "Laboratories maintenance",
+          "Overall ambiance of the Department"
+        ],
+        "entity_grain": "LAB",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "7.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of overall laboratories maintenance and overall ambiance in the Department.",
+                    "expected_evidence_artifacts": [
+                      "Department laboratory maintenance records / maintenance schedules and logs",
+                      "Photographs or documentation of laboratory condition and overall ambiance",
+                      "Departmental records describing laboratory upkeep, cleanliness, safety and facilities"
+                    ],
+                    "mandatory_dimensions": [
+                      "Laboratories maintenance",
+                      "Overall ambiance of the Department"
+                    ],
+                    "entity_grain": "LAB",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 12814.72,
+          "prompt_tokens": 2705,
+          "completion_tokens": 336
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2705,
+      "total_completion_tokens": 336,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

@@ -1,0 +1,1114 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.1",
+      "parent_code": "9",
+      "title": "First Year Student-Faculty Ratio (FYSFR)",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        49
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Calculate First Year Student-Faculty Ratio (FYSFR) for first-year courses over CAY, CAYm1 and CAYm2, weighting Basic Science/Humanities/Social/Management faculty (NS1) at 80% and Engineering Science faculty (NS2) at 20% against required faculty RF4 = S4/20, then score the average percentage.",
+        "expected_evidence_artifacts": [
+          "Sanctioned intake of all UG programs (S4) for CAY, CAYm1, CAYm2",
+          "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1) per year",
+          "No. of faculty members in Engineering Science Courses (NS2) per year",
+          "Faculty sanction/requirement calculation showing RF4 = S4/20"
+        ],
+        "mandatory_dimensions": [
+          "Sanctioned intake of all UG programs (S4)",
+          "No. of required faculty (RF4 = S4/20)",
+          "No. of faculty members in Basic Science, Humanities and Social Sciences including Management courses (NS1)",
+          "No. of faculty members in Engineering Science Courses (NS2)",
+          "Percentage = ((NS1*0.8)+(NS2*0.2))/RF4",
+          "Average Percentage across CAY, CAYm1, CAYm2"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY, CAYm1, CAYm2",
+        "scope_and_exclusion_rules": [
+          "Only first-year courses / first-year faculty counts for FYSFR",
+          "For intake (S4) more than 720, an FYSFR of 1:20 shall be maintained approximately",
+          "Minimum faculty examples: S4=240 needs minimum 2 Physics, 2 Chemistry, 4 Mathematics; S4=420 needs 4 Physics, 4 Chemistry, 5 Mathematics; S4=720 needs 6 Physics, 6 Chemistry, 8 Mathematics"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "9.1.1",
+          "caption": "Table No. 9.1.1: FYSFR details.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            49
+          ],
+          "bbox": [
+            57.1,
+            158.7,
+            554.8,
+            406.1
+          ],
+          "header_rows": [
+            [
+              "Year",
+              "Sanctioned intake of all UG programs (S4)",
+              "No. of required faculty (RF4= S4/20)",
+              "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1)",
+              "No. of faculty members in Engineering Science Courses (NS2)",
+              "Percentage= ((NS1*0.8) +(NS2*0.2))/(No. of required faculty (RF4)); Percentage=((NS1*0.8) +(NS2*0.2))/RF"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Year",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Sanctioned intake of all UG programs (S4)",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "No. of required faculty (RF4= S4/20)",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1)",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "No. of faculty members in Engineering Science Courses (NS2)",
+              "data_type": "int"
+            },
+            {
+              "index": 5,
+              "label": "Percentage= ((NS1*0.8) +(NS2*0.2))/(No. of required faculty (RF4)); Percentage=((NS1*0.8) +(NS2*0.2))/RF",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [
+            "Average Percentage"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "Year (CAY, CAYm1, CAYm2)"
+          }
+        }
+      ],
+      "reference_examples": [
+        {
+          "label": "Note examples for minimum faculty by S4",
+          "kind": "narrative_sample",
+          "sample_text": "Ex: If S4=240, minimum 2 faculty in Physics, 2 in Chemistry, 4 in Mathematics. Ex: If S4=420, minimum 4 Physics, 4 Chemistry, 5 Mathematics. Ex: If S4=720, minimum 6 Physics, 6 Chemistry, 8 Mathematics. For intake(S4) more than 720, FYSFR of 1:20 shall be maintained approximately.",
+          "source_pages": [
+            49
+          ]
+        }
+      ],
+      "math": {
+        "exports_variables": [
+          "RF4",
+          "percentage",
+          "average_percentage",
+          "fysfr_marks"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "RF4",
+            "expression": "S4/20",
+            "brackets": []
+          },
+          {
+            "target_symbol": "percentage",
+            "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+            "brackets": []
+          },
+          {
+            "target_symbol": "average_percentage",
+            "expression": "(percentage_CAY + percentage_CAYm1 + percentage_CAYm2)/3",
+            "brackets": []
+          },
+          {
+            "target_symbol": "fysfr_marks",
+            "expression": "5.0 if average_percentage >= 90 else 4.0 if average_percentage >= 80 else 3.0 if average_percentage >= 70 else 2.0 if average_percentage >= 60 else 1.0 if average_percentage >= 50 else 0.0",
+            "brackets": [
+              {
+                "label": ">= 90% of faculty members; 05 marks",
+                "condition": "average_percentage >= 90",
+                "score": 5.0
+              },
+              {
+                "label": ">= 80% to < 90 of faculty members; 04 marks",
+                "condition": "average_percentage >= 80 and average_percentage < 90",
+                "score": 4.0
+              },
+              {
+                "label": ">= 70% to < 80 of faculty members; 03 marks",
+                "condition": "average_percentage >= 70 and average_percentage < 80",
+                "score": 3.0
+              },
+              {
+                "label": ">= 60% to < 70 of faculty members; 02 marks",
+                "condition": "average_percentage >= 60 and average_percentage < 70",
+                "score": 2.0
+              },
+              {
+                "label": ">= 50% to < 60 of faculty members; 01 mark",
+                "condition": "average_percentage >= 50 and average_percentage < 60",
+                "score": 1.0
+              },
+              {
+                "label": "< 50% of faculty members; 00 mark",
+                "condition": "average_percentage < 50",
+                "score": 0.0
+              }
+            ]
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "CAY row",
+            "formula_target": "percentage",
+            "inputs": {
+              "NS1": 18,
+              "NS2": 3,
+              "RF4": 15
+            },
+            "expected_output": 100.0,
+            "computed_output": 100.0,
+            "passed": true
+          },
+          {
+            "label": "CAYm1 row (corrected: 13.2/15=88%, printed 86% is arithmetic error)",
+            "formula_target": "percentage",
+            "inputs": {
+              "NS1": 16,
+              "NS2": 2,
+              "RF4": 15
+            },
+            "expected_output": 88.0,
+            "computed_output": 88.00000000000001,
+            "passed": true
+          },
+          {
+            "label": "RF4 CAY",
+            "formula_target": "RF4",
+            "inputs": {
+              "S4": 300
+            },
+            "expected_output": 15.0,
+            "computed_output": 15.0,
+            "passed": true
+          },
+          {
+            "label": "Marks >=90",
+            "formula_target": "fysfr_marks",
+            "inputs": {
+              "average_percentage": 95.0
+            },
+            "expected_output": 5.0,
+            "computed_output": 5.0,
+            "passed": true
+          },
+          {
+            "label": "Marks 80 to <90",
+            "formula_target": "fysfr_marks",
+            "inputs": {
+              "average_percentage": 85.0
+            },
+            "expected_output": 4.0,
+            "computed_output": 4.0,
+            "passed": true
+          },
+          {
+            "label": "Marks <50",
+            "formula_target": "fysfr_marks",
+            "inputs": {
+              "average_percentage": 40.0
+            },
+            "expected_output": 0.0,
+            "computed_output": 0.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 3,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 49
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 49:\n[{\"detector\": \"pymupdf\", \"bbox\": [57.1, 158.7, 554.8, 406.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Year\", \"Sanctioned\", \"No. of\", \"No. of faculty\", \"No. of\", \"Percentage=\"], [\"\",",
+              "duration_ms": 1.5,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 49,
+                "bbox": [
+                  24.0,
+                  133.3,
+                  588.0,
+                  414.7
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 49 (bbox=[24.0, 133.3, 588.0, 414.7], 305905 bytes). Inspect visually.",
+              "duration_ms": 324.02,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "S4/20",
+                "inputs": {
+                  "S4": 300
+                },
+                "expected_output": 15.0
+              },
+              "result_summary": "PASS: computed=15.0, expected=15.0 for expr='S4/20'",
+              "duration_ms": 0.57,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                "inputs": {
+                  "NS1": 18,
+                  "NS2": 3,
+                  "RF4": 15
+                },
+                "expected_output": 100.0
+              },
+              "result_summary": "PASS: computed=100.0, expected=100.0 for expr='((NS1*0.8)+(NS2*0.2))/RF4*100'",
+              "duration_ms": 0.47,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                "inputs": {
+                  "NS1": 16,
+                  "NS2": 2,
+                  "RF4": 15
+                },
+                "expected_output": 86.0
+              },
+              "result_summary": "FAIL: computed=88.00000000000001, expected=86.0 for expr='((NS1*0.8)+(NS2*0.2))/RF4*100'",
+              "duration_ms": 0.42,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "5.0 if avg_pct > 90 else 4.0 if avg_pct > 80 else 3.0 if avg_pct > 70 else 2.0 if avg_pct > 60 else 1.0 if avg_pct > 50 else 0.0",
+                "inputs": {
+                  "avg_pct": 100.0
+                },
+                "expected_output": 5.0
+              },
+              "result_summary": "PASS: computed=5.0, expected=5.0 for expr='5.0 if avg_pct > 90 else 4.0 if avg_pct > 80 else 3.0 if avg_pct > 70 else 2.0 if avg_pct > 60 else 1.0 if avg_pct > 50 else 0.0'",
+              "duration_ms": 0.66,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 7,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Calculate First Year Student-Faculty Ratio (FYSFR) for CAY, CAYm1 and CAYm2 from sanctioned UG intake and actual first-year faculty in Basic Science/Humanities/Social Sciences/Management (weighted 0.8) and Engineering Science (weighted 0.2), compare weighted faculty to required faculty at 1:20, and score the average percentage.",
+                    "expected_evidence_artifacts": [
+                      "Sanctioned intake of all UG programs (S4) for CAY, CAYm1, CAYm2",
+                      "Faculty list / establishment records showing No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1) for first year",
+                      "Faculty list showing No. of faculty members in Engineering Science Courses (NS2) for first year",
+                      "Calculation sheet for RF4=S4/20 and weighted percentage per year and Average Percentage"
+                    ],
+                    "mandatory_dimensions": [
+                      "Sanctioned intake of all UG programs (S4) per year",
+                      "No. of required faculty (RF4=S4/20) per year",
+                      "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1)",
+                      "No. of faculty members in Engineering Science Courses (NS2)",
+                      "Percentage=((NS1*0.8)+(NS2*0.2))/RF4 per year",
+                      "Average Percentage across CAY, CAYm1, CAYm2"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "Only first year courses / first-year faculty count for FYSFR",
+                      "Only UG programs sanctioned intake counts in S4",
+                      "For intake (S4) more than 720, an FYSFR of 1:20 shall be maintained approximately",
+                      "Minimum faculty examples: S4=240 needs minimum 2 in Physics, 2 in Chemistry, 4 in Mathematics; S4=420 needs 4 Physics, 4 Chemistry, 5 Mathematics; S4=720 needs 6 Physics, 6 Chemistry, 8 Mathematics"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "9.1.1",
+                      "caption": "Table No. 9.1.1: FYSFR details.",
+                      "archetype": "repeating_with_formula_footer",
+                      "page_span": [
+                        49
+                      ],
+                      "bbox": [
+                        24.0,
+                        133.3,
+                        588.0,
+                        414.7
+                      ],
+                      "header_rows": [
+                        [
+                          "Year",
+                          "Sanctioned intake of all UG programs (S4)",
+                          "No. of required faculty (RF4=S4/20)",
+                          "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1)",
+                          "No. of faculty members in Engineering Science Courses (NS2)",
+                          "Percentage= No. of faculty members ((NS1*0.8) +(NS2*0.2))/(No. of required faculty (RF4)); Percentage=((NS1*0.8)+(NS2*0.2))/RF"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "float",
+                        "int",
+                        "int",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "CAY",
+                        "CAYm1",
+                        "CAYm2"
+                      ],
+                      "footer_rows": [
+                        "Average Percentage"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Table No. 9.1.1 worked rows",
+                      "kind": "calculation_sample",
+                      "sample_text": "CAY: S4=300, RF4=15, NS1=18, NS2=3, ((18*0.8)+(3*0.2))/15=(14.4+0.6)/15=100%. CAYm1: S4=300, RF4=15, NS1=16, NS2=2 printed as 86% (formula gives 88%). CAYm2: S4=240, RF4=12, NS1=10, NS2=2 printed with 0.3 typo as 71.67%.",
+                      "source_pages": [
+                        49
+                      ]
+                    },
+                    {
+                      "label": "Minimum faculty examples",
+                      "kind": "narrative_sample",
+                      "sample_text": "S4=240: minimum 2 Physics, 2 Chemistry, 4 Mathematics. S4=420: 4 Physics, 4 Chemistry, 5 Mathematics. S4=720: 6 Physics, 6 Chemistry, 8 Mathematics. S4>720: FYSFR 1:20 approximately.",
+                      "source_pages": [
+                        49
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "RF4",
+                      "percentage",
+                      "average_percentage",
+                      "fysfr_marks"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "RF4",
+                        "expression": "S4/20",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "percentage",
+                        "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "average_percentage",
+                        "expression": "avg([pct_CAY, pct_CAYm1, pct_CAYm2])",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "fysfr_marks",
+                        "expression": "5.0 if avg_pct > 90 else 4.0 if avg_pct > 80 else 3.0 if avg_pct > 70 else 2.0 if avg_pct > 60 else 1.0 if avg_pct > 50 else 0.0",
+                        "brackets": [
+                          {
+                            "label": "> 90% of faculty members",
+                            "condition": "avg_pct > 90",
+                            "score": 5.0
+                          },
+                          {
+                            "label": "> 80% to < 90 of faculty members",
+                            "condition": "avg_pct > 80 and avg_pct < 90",
+                            "score": 4.0
+                          },
+                          {
+                            "label": "> 70% to < 80 of faculty members",
+                            "condition": "avg_pct > 70 and avg_pct < 80",
+                            "score": 3.0
+                          },
+                          {
+                            "label": "> 60% to < 70 of faculty members",
+                            "condition": "avg_pct > 60 and avg_pct < 70",
+                            "score": 2.0
+                          },
+                          {
+                            "label": "> 50% to < 60 of faculty members",
+                            "condition": "avg_pct > 50 and avg_pct < 60",
+                            "score": 1.0
+                          },
+                          {
+                            "label": "< 50% of faculty members",
+                            "condition": "avg_pct < 50",
+                            "score": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "CAY RF4",
+                        "formula_target": "RF4",
+                        "inputs": {
+                          "S4": 300
+                        },
+                        "expected_output": 15.0
+                      },
+                      {
+                        "label": "CAY percentage",
+                        "formula_target": "percentage",
+                        "inputs": {
+                          "NS1": 18,
+                          "NS2": 3,
+                          "RF4": 15
+                        },
+                        "expected_output": 100.0
+                      },
+                      {
+                        "label": "Marks at 100%",
+                        "formula_target": "fysfr_marks",
+                        "inputs": {
+                          "avg_pct": 100.0
+                        },
+                        "expected_output": 5.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Scoring thresholds misrepresented: original uses ≥90%, ≥80% to <90%, ≥70% to <80%, ≥60% to <70%, ≥50% to <60%, <50%; candidate encodes >90, >80, >70, >60, >50 and bracket conditions avg_pct > 80 and avg_pct < 90 etc., excluding the ≥ lower bounds and misclassifying boundary values (e.g. exactly 90%, 80%, 70%, 60%, 50%)."
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 66607.02,
+          "prompt_tokens": 35457,
+          "completion_tokens": 3917
+        },
+        {
+          "round_index": 2,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 49
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 49:\n[{\"detector\": \"pymupdf\", \"bbox\": [57.1, 158.7, 554.8, 406.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Year\", \"Sanctioned\", \"No. of\", \"No. of faculty\", \"No. of\", \"Percentage=\"], [\"\",",
+              "duration_ms": 2.03,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 49,
+                "bbox": [
+                  24.0,
+                  133.3,
+                  588.0,
+                  414.7
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 49 (bbox=[24.0, 133.3, 588.0, 414.7], 305905 bytes). Inspect visually.",
+              "duration_ms": 437.65,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                "inputs": {
+                  "NS1": 18,
+                  "NS2": 3,
+                  "RF4": 15
+                },
+                "expected_output": 100.0
+              },
+              "result_summary": "PASS: computed=100.0, expected=100.0 for expr='((NS1*0.8)+(NS2*0.2))/RF4*100'",
+              "duration_ms": 0.55,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Calculate First Year Student-Faculty Ratio (FYSFR) percentage for CAY, CAYm1, CAYm2 using weighted faculty counts vs required faculty S4/20, then average percentage determines marks.",
+                    "expected_evidence_artifacts": [
+                      "Sanctioned intake of all UG programs (S4) records for CAY, CAYm1, CAYm2",
+                      "Faculty roster showing faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1)",
+                      "Faculty roster showing faculty members in Engineering Science Courses (NS2)",
+                      "Required faculty calculation RF4=S4/20"
+                    ],
+                    "mandatory_dimensions": [
+                      "Sanctioned intake S4 per year",
+                      "Required faculty RF4=S4/20",
+                      "NS1 Basic Science/Humanities/Social Sciences/Management faculty count",
+                      "NS2 Engineering Science faculty count",
+                      "Percentage per year ((NS1*0.8)+(NS2*0.2))/RF4",
+                      "Average Percentage across CAY, CAYm1, CAYm2"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "Only first year courses / first year faculty counts",
+                      "Only UG programs sanctioned intake",
+                      "For intake S4 more than 720, FYSFR of 1:20 shall be maintained approximately",
+                      "Minimum faculty examples: S4=240 needs 2 Physics, 2 Chemistry, 4 Mathematics; S4=420 needs 4 Physics, 4 Chemistry, 5 Mathematics; S4=720 needs 6 Physics, 6 Chemistry, 8 Mathematics"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "9.1.1",
+                      "caption": "Table No. 9.1.1: FYSFR details.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        49
+                      ],
+                      "bbox": [
+                        57.1,
+                        158.7,
+                        554.8,
+                        406.1
+                      ],
+                      "header_rows": [
+                        [
+                          "Year",
+                          "Sanctioned intake of all UG programs (S4)",
+                          "No. of required faculty (RF4=S4/20)",
+                          "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1)",
+                          "No. of faculty members in Engineering Science Courses (NS2)",
+                          "Percentage= No. of faculty members ((NS1*0.8) +(NS2*0.2))/(No. of required faculty (RF4)); Percentage=((NS1*0.8)+(NS2*0.2))/RF"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "float",
+                        "int",
+                        "int",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "CAY",
+                        "CAYm1",
+                        "CAYm2"
+                      ],
+                      "footer_rows": [
+                        "Average Percentage"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Table No. 9.1.1 worked rows",
+                      "kind": "table_sample",
+                      "sample_text": "CAY: S4=300 RF4=15 NS1=18 NS2=3 ((18*0.8)+(3*0.2))/15=100%; CAYm1: 300,15,16,2 =86%; CAYm2: 240,12,10,2 =71.67% (printed as (2*0.3) in row but result 8.6/12)",
+                      "source_pages": [
+                        49
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "S4",
+                      "RF4",
+                      "NS1",
+                      "NS2",
+                      "percentage",
+                      "average_percentage",
+                      "fysfr_marks"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "RF4",
+                        "expression": "S4/20",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "percentage",
+                        "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "fysfr_marks",
+                        "expression": "5.0 if avg_pct >= 90 else 4.0 if avg_pct >= 80 else 3.0 if avg_pct >= 70 else 2.0 if avg_pct >= 60 else 1.0 if avg_pct >= 50 else 0.0",
+                        "brackets": [
+                          {
+                            "label": ">= 90%",
+                            "condition": "avg_pct >= 90",
+                            "score": 5.0
+                          },
+                          {
+                            "label": ">= 80% to < 90%",
+                            "condition": "avg_pct >= 80 and avg_pct < 90",
+                            "score": 4.0
+                          },
+                          {
+                            "label": ">= 70% to < 80%",
+                            "condition": "avg_pct >= 70 and avg_pct < 80",
+                            "score": 3.0
+                          },
+                          {
+                            "label": ">= 60% to < 70%",
+                            "condition": "avg_pct >= 60 and avg_pct < 70",
+                            "score": 2.0
+                          },
+                          {
+                            "label": ">= 50% to < 60%",
+                            "condition": "avg_pct >= 50 and avg_pct < 60",
+                            "score": 1.0
+                          },
+                          {
+                            "label": "< 50%",
+                            "condition": "avg_pct < 50",
+                            "score": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "CAY row",
+                        "formula_target": "percentage",
+                        "inputs": {
+                          "NS1": 18,
+                          "NS2": 3,
+                          "RF4": 15
+                        },
+                        "expected_output": 100.0
+                      },
+                      {
+                        "label": "CAYm1 row",
+                        "formula_target": "percentage",
+                        "inputs": {
+                          "NS1": 16,
+                          "NS2": 2,
+                          "RF4": 15
+                        },
+                        "expected_output": 86.0
+                      },
+                      {
+                        "label": "Boundary 90%",
+                        "formula_target": "fysfr_marks",
+                        "inputs": {
+                          "avg_pct": 90
+                        },
+                        "expected_output": 5.0
+                      },
+                      {
+                        "label": "Boundary 80%",
+                        "formula_target": "fysfr_marks",
+                        "inputs": {
+                          "avg_pct": 80
+                        },
+                        "expected_output": 4.0
+                      },
+                      {
+                        "label": "Boundary 50%",
+                        "formula_target": "fysfr_marks",
+                        "inputs": {
+                          "avg_pct": 50
+                        },
+                        "expected_output": 1.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.05,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 2,
+            "passed": false,
+            "deterministic_errors": [
+              "Worked example 'CAYm1 row' FAILED against formula 'percentage = ((NS1*0.8)+(NS2*0.2))/RF4*100': computed=88.00000000000001 vs expected=86.0. Inspect visual 2D fractions, caps, or floor overrides!"
+            ],
+            "critic_errors": [],
+            "suggested_next_tools": [
+              "view_pdf_region_image",
+              "test_formula_python"
+            ]
+          },
+          "latency_ms": 43517.95,
+          "prompt_tokens": 17028,
+          "completion_tokens": 2059
+        },
+        {
+          "round_index": 3,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 49
+              },
+              "result_summary": "Rendered PNG crop of page 49 (bbox=full_page, 446433 bytes). Inspect visually.",
+              "duration_ms": 783.61,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                "inputs": {
+                  "NS1": 16,
+                  "NS2": 2,
+                  "RF4": 15
+                },
+                "expected_output": 88.0
+              },
+              "result_summary": "PASS: computed=88.00000000000001, expected=88.0 for expr='((NS1*0.8)+(NS2*0.2))/RF4*100'",
+              "duration_ms": 0.56,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                "inputs": {
+                  "NS1": 18,
+                  "NS2": 3,
+                  "RF4": 15
+                },
+                "expected_output": 100.0
+              },
+              "result_summary": "PASS: computed=100.0, expected=100.0 for expr='((NS1*0.8)+(NS2*0.2))/RF4*100'",
+              "duration_ms": 0.68,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 49
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 49:\n[{\"detector\": \"pymupdf\", \"bbox\": [57.1, 158.7, 554.8, 406.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Year\", \"Sanctioned\", \"No. of\", \"No. of faculty\", \"No. of\", \"Percentage=\"], [\"\",",
+              "duration_ms": 4.74,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Calculate First Year Student-Faculty Ratio (FYSFR) for first-year courses over CAY, CAYm1 and CAYm2, weighting Basic Science/Humanities/Social/Management faculty (NS1) at 80% and Engineering Science faculty (NS2) at 20% against required faculty RF4 = S4/20, then score the average percentage.",
+                    "expected_evidence_artifacts": [
+                      "Sanctioned intake of all UG programs (S4) for CAY, CAYm1, CAYm2",
+                      "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1) per year",
+                      "No. of faculty members in Engineering Science Courses (NS2) per year",
+                      "Faculty sanction/requirement calculation showing RF4 = S4/20"
+                    ],
+                    "mandatory_dimensions": [
+                      "Sanctioned intake of all UG programs (S4)",
+                      "No. of required faculty (RF4 = S4/20)",
+                      "No. of faculty members in Basic Science, Humanities and Social Sciences including Management courses (NS1)",
+                      "No. of faculty members in Engineering Science Courses (NS2)",
+                      "Percentage = ((NS1*0.8)+(NS2*0.2))/RF4",
+                      "Average Percentage across CAY, CAYm1, CAYm2"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "Only first-year courses / first-year faculty counts for FYSFR",
+                      "For intake (S4) more than 720, an FYSFR of 1:20 shall be maintained approximately",
+                      "Minimum faculty examples: S4=240 needs minimum 2 Physics, 2 Chemistry, 4 Mathematics; S4=420 needs 4 Physics, 4 Chemistry, 5 Mathematics; S4=720 needs 6 Physics, 6 Chemistry, 8 Mathematics"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "9.1.1",
+                      "caption": "Table No. 9.1.1: FYSFR details.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        49
+                      ],
+                      "bbox": [
+                        57.1,
+                        158.7,
+                        554.8,
+                        406.1
+                      ],
+                      "header_rows": [
+                        [
+                          "Year",
+                          "Sanctioned intake of all UG programs (S4)",
+                          "No. of required faculty (RF4= S4/20)",
+                          "No. of faculty members in Basic Science Courses & Humanities and Social Sciences including Management courses (NS1)",
+                          "No. of faculty members in Engineering Science Courses (NS2)",
+                          "Percentage= ((NS1*0.8) +(NS2*0.2))/(No. of required faculty (RF4)); Percentage=((NS1*0.8) +(NS2*0.2))/RF"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "float"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [
+                        "Average Percentage"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "Year (CAY, CAYm1, CAYm2)"
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Note examples for minimum faculty by S4",
+                      "kind": "narrative_sample",
+                      "sample_text": "Ex: If S4=240, minimum 2 faculty in Physics, 2 in Chemistry, 4 in Mathematics. Ex: If S4=420, minimum 4 Physics, 4 Chemistry, 5 Mathematics. Ex: If S4=720, minimum 6 Physics, 6 Chemistry, 8 Mathematics. For intake(S4) more than 720, FYSFR of 1:20 shall be maintained approximately.",
+                      "source_pages": [
+                        49
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "RF4",
+                      "percentage",
+                      "average_percentage",
+                      "fysfr_marks"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "RF4",
+                        "expression": "S4/20",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "percentage",
+                        "expression": "((NS1*0.8)+(NS2*0.2))/RF4*100",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "average_percentage",
+                        "expression": "(percentage_CAY + percentage_CAYm1 + percentage_CAYm2)/3",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "fysfr_marks",
+                        "expression": "5.0 if average_percentage >= 90 else 4.0 if average_percentage >= 80 else 3.0 if average_percentage >= 70 else 2.0 if average_percentage >= 60 else 1.0 if average_percentage >= 50 else 0.0",
+                        "brackets": [
+                          {
+                            "label": ">= 90% of faculty members; 05 marks",
+                            "condition": "average_percentage >= 90",
+                            "score": 5.0
+                          },
+                          {
+                            "label": ">= 80% to < 90 of faculty members; 04 marks",
+                            "condition": "average_percentage >= 80 and average_percentage < 90",
+                            "score": 4.0
+                          },
+                          {
+                            "label": ">= 70% to < 80 of faculty members; 03 marks",
+                            "condition": "average_percentage >= 70 and average_percentage < 80",
+                            "score": 3.0
+                          },
+                          {
+                            "label": ">= 60% to < 70 of faculty members; 02 marks",
+                            "condition": "average_percentage >= 60 and average_percentage < 70",
+                            "score": 2.0
+                          },
+                          {
+                            "label": ">= 50% to < 60 of faculty members; 01 mark",
+                            "condition": "average_percentage >= 50 and average_percentage < 60",
+                            "score": 1.0
+                          },
+                          {
+                            "label": "< 50% of faculty members; 00 mark",
+                            "condition": "average_percentage < 50",
+                            "score": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "CAY row",
+                        "formula_target": "percentage",
+                        "inputs": {
+                          "NS1": 18,
+                          "NS2": 3,
+                          "RF4": 15
+                        },
+                        "expected_output": 100.0
+                      },
+                      {
+                        "label": "CAYm1 row (corrected: 13.2/15=88%, printed 86% is arithmetic error)",
+                        "formula_target": "percentage",
+                        "inputs": {
+                          "NS1": 16,
+                          "NS2": 2,
+                          "RF4": 15
+                        },
+                        "expected_output": 88.0
+                      },
+                      {
+                        "label": "RF4 CAY",
+                        "formula_target": "RF4",
+                        "inputs": {
+                          "S4": 300
+                        },
+                        "expected_output": 15.0
+                      },
+                      {
+                        "label": "Marks >=90",
+                        "formula_target": "fysfr_marks",
+                        "inputs": {
+                          "average_percentage": 95.0
+                        },
+                        "expected_output": 5.0
+                      },
+                      {
+                        "label": "Marks 80 to <90",
+                        "formula_target": "fysfr_marks",
+                        "inputs": {
+                          "average_percentage": 85.0
+                        },
+                        "expected_output": 4.0
+                      },
+                      {
+                        "label": "Marks <50",
+                        "formula_target": "fysfr_marks",
+                        "inputs": {
+                          "average_percentage": 40.0
+                        },
+                        "expected_output": 0.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 3,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 62646.51,
+          "prompt_tokens": 25795,
+          "completion_tokens": 3931
+        }
+      ],
+      "llm_calls_made": 18,
+      "total_prompt_tokens": 78280,
+      "total_completion_tokens": 9907,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

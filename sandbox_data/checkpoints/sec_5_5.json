@@ -1,0 +1,544 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "5.5",
+      "parent_code": "5",
+      "title": "Faculty Retention",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        36,
+        37,
+        38
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Measure faculty retention by experience-weighted available faculty relative to required faculty at 20:1 ratio over CAYm1-CAYm3, capped at 10 marks.",
+        "expected_evidence_artifacts": [
+          "Department faculty list with years of experience at current institute for CAYm1, CAYm2, CAYm3 including allied Departments",
+          "Student numbers S from section 5.1 for RF=S/20 calculation",
+          "Faculty strength / HR records showing A-E experience bands and AF total"
+        ],
+        "mandatory_dimensions": [
+          "RF required faculty (S/20) including allied Departments",
+          "AF available faculty including allied Departments",
+          "A: <1 year experience",
+          "B: >1 and <2 years experience",
+          "C: >2 and <3 years experience",
+          "D: >3 and <4 years experience",
+          "E: >4 years experience",
+          "FR per year capped at 10 and Average FR capped at 10"
+        ],
+        "entity_grain": "DEPARTMENT",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "All students S as defined in section 5.1 in the department need to be considered for RDF/RF",
+          "Programs such as MCA, BCA and other non-engineering programs in Department or allied Departments need sufficient faculty to support them and exclude faculty members listed in Table No.5.5.1 (AF)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "5.5.1",
+          "caption": "Table No.5.5.1: Faculty retention ratio.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            36,
+            37
+          ],
+          "bbox": [
+            72.2,
+            494.4,
+            539.9,
+            768.0
+          ],
+          "header_rows": [
+            [
+              "Item",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAYm1",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "CAYm2",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "CAYm3",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "RF=No. of required faculty in the Department including allied Departments to adhere to the 20:1 Student-Faculty ratio, with calculations based on both student numbers and faculty requirements as per section 5.1 of SAR; (RF=S/20).",
+            "AF=The no. of available faculty members in the Department including allied Departments",
+            "A= The no. of faculty members at the current institute with less than 1 year of experience (A in AF)",
+            "B= The no. of faculty members at the current institute with more than 1 year and less than 2 years of experience (B in AF)",
+            "C= The no. of faculty members at the current institute with more than 2 years and less than 3 years of experience (C in AF)",
+            "D= The no. of faculty members at the current institute with more than 3 years and less than 4 years of experience (D in AF)",
+            "E= The no. of faculty members at the current institute with more than 4 years of experience (E in AF)",
+            "FR=(((A*0) +(B*1)+(C*2)+(D*3)+(E*4))/RF) *2.50 (points limited to 10)",
+            "Average FR= ((FR_1+ FR_2+ FR_3)/3) (marks limited to 10)"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [
+        {
+          "label": "Example for Table No.5.5.1: Faculty retention ratio.",
+          "kind": "table_sample",
+          "sample_text": "CAYm1: RF 2357/20=117, AF 120, A1 B2 C1 D1 E115, FR_1=((0+2+2+3+460)/117)*2.50=9.98; CAYm2: RF 2345/20=117, AF 124, A0 B3 C2 D0 E119, FR_2=((0+3+4+0+476)/117)*2.50=10 (10.32); CAYm3: RF 2307/20=115, AF 125, A2 B10 C2 D1 E110, FR_3=((0+10+4+3+440)/115)*2.5=9.93; Average FR=(9.98+10+9.93)/3=29.04/3=9.97",
+          "source_pages": [
+            37,
+            38
+          ]
+        }
+      ],
+      "math": {
+        "exports_variables": [
+          "RF",
+          "AF",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "FR_1",
+          "FR_2",
+          "FR_3",
+          "Average_FR"
+        ],
+        "imports_variables": [
+          {
+            "symbol": "S",
+            "provider_section_code": "5.1",
+            "hint": "S = student numbers as defined in section 5.1; RF=S/20"
+          }
+        ],
+        "formulas": [
+          {
+            "target_symbol": "RF",
+            "expression": "S/20",
+            "brackets": []
+          },
+          {
+            "target_symbol": "FR",
+            "expression": "min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "Average_FR",
+            "expression": "min(10.0, (FR_1+FR_2+FR_3)/3)",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "FR_1 CAYm1",
+            "formula_target": "FR",
+            "inputs": {
+              "A": 1,
+              "B": 2,
+              "C": 1,
+              "D": 1,
+              "E": 115,
+              "RF": 117
+            },
+            "expected_output": 9.98,
+            "computed_output": 9.978632478632479,
+            "passed": true
+          },
+          {
+            "label": "FR_2 CAYm2",
+            "formula_target": "FR",
+            "inputs": {
+              "A": 0,
+              "B": 3,
+              "C": 2,
+              "D": 0,
+              "E": 119,
+              "RF": 117
+            },
+            "expected_output": 10.0,
+            "computed_output": 10.0,
+            "passed": true
+          },
+          {
+            "label": "FR_3 CAYm3",
+            "formula_target": "FR",
+            "inputs": {
+              "A": 2,
+              "B": 10,
+              "C": 2,
+              "D": 1,
+              "E": 110,
+              "RF": 115
+            },
+            "expected_output": 9.93,
+            "computed_output": 9.934782608695652,
+            "passed": true
+          },
+          {
+            "label": "Average FR",
+            "formula_target": "Average_FR",
+            "inputs": {
+              "FR_1": 9.98,
+              "FR_2": 10.0,
+              "FR_3": 9.93
+            },
+            "expected_output": 9.97,
+            "computed_output": 9.97,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "5.5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 36
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 36:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 131.2, 539.9, 449.3], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"\", \"Name of the\", \"\", \"\", \"Designation &\", \"\", \"\", \"Name of the\", \"\", \"",
+              "duration_ms": 3.13,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 37
+              },
+              "result_summary": "Rendered PNG crop of page 37 (bbox=full_page, 371751 bytes). Inspect visually.",
+              "duration_ms": 384.15,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 38
+              },
+              "result_summary": "Rendered PNG crop of page 38 (bbox=full_page, 136385 bytes). Inspect visually.",
+              "duration_ms": 675.44,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)",
+                "inputs": {
+                  "A": 1,
+                  "B": 2,
+                  "C": 1,
+                  "D": 1,
+                  "E": 115,
+                  "RF": 117
+                },
+                "expected_output": 9.98
+              },
+              "result_summary": "PASS: computed=9.978632478632479, expected=9.98 for expr='min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)'",
+              "duration_ms": 0.4,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)",
+                "inputs": {
+                  "A": 0,
+                  "B": 3,
+                  "C": 2,
+                  "D": 0,
+                  "E": 119,
+                  "RF": 117
+                },
+                "expected_output": 10.0
+              },
+              "result_summary": "PASS: computed=10.0, expected=10.0 for expr='min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)'",
+              "duration_ms": 0.45,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 6,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)",
+                "inputs": {
+                  "A": 2,
+                  "B": 10,
+                  "C": 2,
+                  "D": 1,
+                  "E": 110,
+                  "RF": 115
+                },
+                "expected_output": 9.93
+              },
+              "result_summary": "PASS: computed=9.934782608695652, expected=9.93 for expr='min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)'",
+              "duration_ms": 1.22,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 7,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "min(10.0, (FR_1+FR_2+FR_3)/3)",
+                "inputs": {
+                  "FR_1": 9.98,
+                  "FR_2": 10.0,
+                  "FR_3": 9.93
+                },
+                "expected_output": 9.97
+              },
+              "result_summary": "PASS: computed=9.97, expected=9.97 for expr='min(10.0, (FR_1+FR_2+FR_3)/3)'",
+              "duration_ms": 0.29,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 8,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Measure faculty retention by experience-weighted available faculty relative to required faculty at 20:1 ratio over CAYm1-CAYm3, capped at 10 marks.",
+                    "expected_evidence_artifacts": [
+                      "Department faculty list with years of experience at current institute for CAYm1, CAYm2, CAYm3 including allied Departments",
+                      "Student numbers S from section 5.1 for RF=S/20 calculation",
+                      "Faculty strength / HR records showing A-E experience bands and AF total"
+                    ],
+                    "mandatory_dimensions": [
+                      "RF required faculty (S/20) including allied Departments",
+                      "AF available faculty including allied Departments",
+                      "A: <1 year experience",
+                      "B: >1 and <2 years experience",
+                      "C: >2 and <3 years experience",
+                      "D: >3 and <4 years experience",
+                      "E: >4 years experience",
+                      "FR per year capped at 10 and Average FR capped at 10"
+                    ],
+                    "entity_grain": "DEPARTMENT",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "All students S as defined in section 5.1 in the department need to be considered for RDF/RF",
+                      "Programs such as MCA, BCA and other non-engineering programs in Department or allied Departments need sufficient faculty to support them and exclude faculty members listed in Table No.5.5.1 (AF)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "5.5.1",
+                      "caption": "Table No.5.5.1: Faculty retention ratio.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        36,
+                        37
+                      ],
+                      "bbox": [
+                        72.2,
+                        494.4,
+                        539.9,
+                        768.0
+                      ],
+                      "header_rows": [
+                        [
+                          "Item",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "RF=No. of required faculty in the Department including allied Departments to adhere to the 20:1 Student-Faculty ratio, with calculations based on both student numbers and faculty requirements as per section 5.1 of SAR; (RF=S/20).",
+                        "AF=The no. of available faculty members in the Department including allied Departments",
+                        "A= The no. of faculty members at the current institute with less than 1 year of experience (A in AF)",
+                        "B= The no. of faculty members at the current institute with more than 1 year and less than 2 years of experience (B in AF)",
+                        "C= The no. of faculty members at the current institute with more than 2 years and less than 3 years of experience (C in AF)",
+                        "D= The no. of faculty members at the current institute with more than 3 years and less than 4 years of experience (D in AF)",
+                        "E= The no. of faculty members at the current institute with more than 4 years of experience (E in AF)",
+                        "FR=(((A*0) +(B*1)+(C*2)+(D*3)+(E*4))/RF) *2.50 (points limited to 10)",
+                        "Average FR= ((FR_1+ FR_2+ FR_3)/3) (marks limited to 10)"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Example for Table No.5.5.1: Faculty retention ratio.",
+                      "kind": "table_sample",
+                      "sample_text": "CAYm1: RF 2357/20=117, AF 120, A1 B2 C1 D1 E115, FR_1=((0+2+2+3+460)/117)*2.50=9.98; CAYm2: RF 2345/20=117, AF 124, A0 B3 C2 D0 E119, FR_2=((0+3+4+0+476)/117)*2.50=10 (10.32); CAYm3: RF 2307/20=115, AF 125, A2 B10 C2 D1 E110, FR_3=((0+10+4+3+440)/115)*2.5=9.93; Average FR=(9.98+10+9.93)/3=29.04/3=9.97",
+                      "source_pages": [
+                        37,
+                        38
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "RF",
+                      "AF",
+                      "A",
+                      "B",
+                      "C",
+                      "D",
+                      "E",
+                      "FR_1",
+                      "FR_2",
+                      "FR_3",
+                      "Average_FR"
+                    ],
+                    "imports_variables": [
+                      {
+                        "symbol": "S",
+                        "provider_section_code": "5.1",
+                        "hint": "S = student numbers as defined in section 5.1; RF=S/20"
+                      }
+                    ],
+                    "formulas": [
+                      {
+                        "target_symbol": "RF",
+                        "expression": "S/20",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "FR",
+                        "expression": "min(10.0, (((A*0)+(B*1)+(C*2)+(D*3)+(E*4))/RF)*2.50)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Average_FR",
+                        "expression": "min(10.0, (FR_1+FR_2+FR_3)/3)",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "FR_1 CAYm1",
+                        "formula_target": "FR",
+                        "inputs": {
+                          "A": 1,
+                          "B": 2,
+                          "C": 1,
+                          "D": 1,
+                          "E": 115,
+                          "RF": 117
+                        },
+                        "expected_output": 9.98
+                      },
+                      {
+                        "label": "FR_2 CAYm2",
+                        "formula_target": "FR",
+                        "inputs": {
+                          "A": 0,
+                          "B": 3,
+                          "C": 2,
+                          "D": 0,
+                          "E": 119,
+                          "RF": 117
+                        },
+                        "expected_output": 10.0
+                      },
+                      {
+                        "label": "FR_3 CAYm3",
+                        "formula_target": "FR",
+                        "inputs": {
+                          "A": 2,
+                          "B": 10,
+                          "C": 2,
+                          "D": 1,
+                          "E": 110,
+                          "RF": 115
+                        },
+                        "expected_output": 9.93
+                      },
+                      {
+                        "label": "Average FR",
+                        "formula_target": "Average_FR",
+                        "inputs": {
+                          "FR_1": 9.98,
+                          "FR_2": 10.0,
+                          "FR_3": 9.93
+                        },
+                        "expected_output": 9.97
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 65187.58,
+          "prompt_tokens": 51610,
+          "completion_tokens": 3933
+        }
+      ],
+      "llm_calls_made": 9,
+      "total_prompt_tokens": 51610,
+      "total_completion_tokens": 3933,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

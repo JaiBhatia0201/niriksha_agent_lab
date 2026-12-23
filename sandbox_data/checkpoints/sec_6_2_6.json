@@ -1,0 +1,668 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.2.6",
+      "parent_code": "6.2",
+      "title": "Institution Seed Money or Internal Research Grant to its Faculty for Research",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        45
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of faculty members who received institution seed money / internal research grants, cumulative funding received and utilized during CAYm1, CAYm2 and CAYm3, and project outcomes.",
+        "expected_evidence_artifacts": [
+          "Table No. 6.2.6.1 list of faculty members received seed money or internal research grant from the institution",
+          "Institution seed money / internal grant sanction and disbursement records for CAYm1, CAYm2, CAYm3",
+          "Project-wise amount received and amount utilized records (Lacs / Rs.)",
+          "Project outcome records: publications, working models/prototypes, Ph.D. students graduated, M.E. students graduated, amount generated"
+        ],
+        "mandatory_dimensions": [
+          "Faculty name",
+          "Project title / Support for Activity",
+          "Duration",
+          "Amount (Lacs) received per year",
+          "Amount Utilized (Lacs)",
+          "Outcomes of the project",
+          "Amount received (Rs.) for CAYm1",
+          "Amount received (Rs.) for CAYm2",
+          "Amount received (Rs.) for CAYm3",
+          "Total amount (Lacs) received for the past 3 years"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Do not give duplicate data from sections 6.2.4 and 6.2.5",
+          "Only institution seed money / internal research grants to its faculty for research work"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.2.6.1",
+          "caption": "Table No. 6.2.6.1: List of faculty members received seed money or internal research grant from the institution.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            45
+          ],
+          "bbox": [
+            72.2,
+            434.9,
+            539.9,
+            709.5
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Faculty name",
+              "Project title/ Support for Activity",
+              "Duration",
+              "Amount (Lacs)",
+              "Amount Utilized (Lacs)",
+              "Outcomes of the project"
+            ],
+            [
+              "CAYm1",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "CAYm2",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "CAYm3",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N. - CAYm1 - CAYm2 - CAYm3",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Faculty name",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Project title/ Support for Activity",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Duration",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Amount (Lacs)",
+              "data_type": "float"
+            },
+            {
+              "index": 5,
+              "label": "Amount Utilized (Lacs)",
+              "data_type": "float"
+            },
+            {
+              "index": 6,
+              "label": "Outcomes of the project",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [
+            "Amount received (Rs.) - CAYm1",
+            "Amount received (Rs.) - CAYm2",
+            "Amount received (Rs.) - CAYm3",
+            "Total amount (Lacs) received for the past 3 years"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3 - repeat 1.. rows per year under each year parent header",
+            "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "amount_received_marks",
+          "amount_utilized_marks"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "amount_received_marks",
+            "expression": "3.0 if amount_received >= 6 else 2.0 if amount_received >= 4 else 1.0 if amount_received >= 2 else 0.0",
+            "brackets": [
+              {
+                "label": ">= 6 Lacs",
+                "condition": "amount_received >= 6",
+                "score": 3.0
+              },
+              {
+                "label": ">= 4 Lacs and < 6 Lacs",
+                "condition": "amount_received >= 4 and amount_received < 6",
+                "score": 2.0
+              },
+              {
+                "label": ">= 2 Lacs and < 4 Lacs",
+                "condition": "amount_received >= 2 and amount_received < 4",
+                "score": 1.0
+              },
+              {
+                "label": "< 1 Lac",
+                "condition": "amount_received < 1",
+                "score": 0.0
+              }
+            ]
+          },
+          {
+            "target_symbol": "amount_utilized_marks",
+            "expression": "2.0",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "Boundary 6 Lacs",
+            "formula_target": "amount_received_marks",
+            "inputs": {
+              "amount_received": 6
+            },
+            "expected_output": 3.0,
+            "computed_output": 3.0,
+            "passed": true
+          },
+          {
+            "label": "Boundary 4 Lacs",
+            "formula_target": "amount_received_marks",
+            "inputs": {
+              "amount_received": 4
+            },
+            "expected_output": 2.0,
+            "computed_output": 2.0,
+            "passed": true
+          },
+          {
+            "label": "Boundary 2 Lacs",
+            "formula_target": "amount_received_marks",
+            "inputs": {
+              "amount_received": 2
+            },
+            "expected_output": 1.0,
+            "computed_output": 1.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 2,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.2.6",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 45
+              },
+              "result_summary": "Detected 3 table candidate(s) on page 45:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 70.1, 539.9, 185.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Amount received (Rs.)\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"CAYm3\", \"\", \"\", \"\", \"\", \"",
+              "duration_ms": 1.35,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 45,
+                "bbox": [
+                  24.0,
+                  404.3,
+                  588.0,
+                  768.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 45 (bbox=[24.0, 404.3, 588.0, 768.0], 168183 bytes). Inspect visually.",
+              "duration_ms": 562.51,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "3.0 if total_received_lacs > 6 else (2.0 if (total_received_lacs > 4 and total_received_lacs < 6) else (1.0 if (total_received_lacs > 2 and total_received_lacs < 4) else (0.0 if total_received_lacs < 1 else 0.0)))",
+                "inputs": {
+                  "total_received_lacs": 7.0
+                },
+                "expected_output": 3.0
+              },
+              "result_summary": "PASS: computed=3.0, expected=3.0 for expr='3.0 if total_received_lacs > 6 else (2.0 if (total_received_lacs > 4 and total_received_lacs < 6) else (1.0 if (total_received_lacs > 2 and total_received_lacs < 4) else (0.0 if total_received_lacs",
+              "duration_ms": 0.81,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of faculty members who received institution seed money / internal research grants for research work, with cumulative funding received and utilized during CAYm1, CAYm2 and CAYm3 and project outcomes.",
+                    "expected_evidence_artifacts": [
+                      "Institution seed money / internal research grant sanction orders and disbursement records by faculty member",
+                      "Faculty-wise project list with project title, support activity, duration, amount received and amount utilized for CAYm1, CAYm2 and CAYm3",
+                      "Project outcome records: publications, working models/prototypes, Ph.D. students graduated, M.E. students graduated, amount generated"
+                    ],
+                    "mandatory_dimensions": [
+                      "Faculty name",
+                      "Project title / Support for Activity",
+                      "Duration",
+                      "Amount received (Lacs) per year CAYm1, CAYm2, CAYm3",
+                      "Amount utilized (Lacs)",
+                      "Outcomes of the project",
+                      "Cumulative / total amount received for past 3 years"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Do not give duplicate data from sections 6.2.4 and 6.2.5",
+                      "Only institution seed money / internal research grants to faculty for research work"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.2.6.1",
+                      "caption": "Table No. 6.2.6.1: List of faculty members received seed money or internal research grant from the institution.",
+                      "archetype": "repeating_with_formula_footer",
+                      "page_span": [
+                        45
+                      ],
+                      "bbox": [
+                        24.0,
+                        404.3,
+                        588.0,
+                        768.0
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Faculty name",
+                          "Project title/ Support for Activity",
+                          "Duration",
+                          "Amount (Lacs)",
+                          "Amount Utilized (Lacs)",
+                          "Outcomes of the project"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "float",
+                        "float",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [
+                        "Amount received (Rs.)",
+                        "Total amount (Lacs) received for the past 3 years"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+                        "repeat_table_instances_for": "each faculty member per year (CAYm1, CAYm2, CAYm3)"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "total_received_lacs"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "amount_received_marks",
+                        "expression": "3.0 if total_received_lacs > 6 else (2.0 if (total_received_lacs > 4 and total_received_lacs < 6) else (1.0 if (total_received_lacs > 2 and total_received_lacs < 4) else (0.0 if total_received_lacs < 1 else 0.0)))",
+                        "brackets": [
+                          {
+                            "label": "Amount > 6 Lacs",
+                            "condition": "total_received_lacs > 6",
+                            "score": 3.0
+                          },
+                          {
+                            "label": "Amount > 4 Lacs and < 6 lacs",
+                            "condition": "total_received_lacs > 4 and total_received_lacs < 6",
+                            "score": 2.0
+                          },
+                          {
+                            "label": "Amount > 2 Lacs and < 4 lacs",
+                            "condition": "total_received_lacs > 2 and total_received_lacs < 4",
+                            "score": 1.0
+                          },
+                          {
+                            "label": "Amount < 1 Lac",
+                            "condition": "total_received_lacs < 1",
+                            "score": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Amount > 6 Lacs",
+                        "formula_target": "amount_received_marks",
+                        "inputs": {
+                          "total_received_lacs": 7.0
+                        },
+                        "expected_output": 3.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": false,
+            "deterministic_errors": [],
+            "critic_errors": [
+              "Math brackets use strict > instead of original ≥ thresholds: original is Amount ≥ 6 Lacs – 3 Marks, Amount ≥ 4 Lacs and < 6 lacs – 2 Marks, Amount ≥ 2 Lacs and < 4 lacs – 1 Mark; candidate encodes > 6, > 4 and < 6, > 2 and < 4, so boundary values 6, 4, and 2 are scored incorrectly.",
+              "Table 6.2.6.1 merged parent->child structure is broken: original repeats the 7-column header block under separate merged parent rows CAYm1, CAYm2, and CAYm3, each followed by its own 'Amount received (Rs.)' row, then a final 'Total amount (Lacs) received for the past 3 years' row. Candidate collapses this to a single header_rows entry and only two footer_rows, losing the three per-year Amount received (Rs.) rows and the CAYm1/CAYm2/CAYm3 parent headers."
+            ],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 41631.73,
+          "prompt_tokens": 18996,
+          "completion_tokens": 2106
+        },
+        {
+          "round_index": 2,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 45
+              },
+              "result_summary": "Detected 3 table candidate(s) on page 45:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 70.1, 539.9, 185.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Amount received (Rs.)\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"CAYm3\", \"\", \"\", \"\", \"\", \"",
+              "duration_ms": 3.06,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 45,
+                "bbox": [
+                  24.0,
+                  404.3,
+                  588.0,
+                  768.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 45 (bbox=[24.0, 404.3, 588.0, 768.0], 168183 bytes). Inspect visually.",
+              "duration_ms": 585.02,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "3.0 if amount_received >= 6 else 2.0 if amount_received >= 4 else 1.0 if amount_received >= 2 else 0.0",
+                "inputs": {
+                  "amount_received": 6
+                },
+                "expected_output": 3.0
+              },
+              "result_summary": "PASS: computed=3.0, expected=3.0 for expr='3.0 if amount_received >= 6 else 2.0 if amount_received >= 4 else 1.0 if amount_received >= 2 else 0.0'",
+              "duration_ms": 0.87,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of faculty members who received institution seed money / internal research grants, cumulative funding received and utilized during CAYm1, CAYm2 and CAYm3, and project outcomes.",
+                    "expected_evidence_artifacts": [
+                      "Table No. 6.2.6.1 list of faculty members received seed money or internal research grant from the institution",
+                      "Institution seed money / internal grant sanction and disbursement records for CAYm1, CAYm2, CAYm3",
+                      "Project-wise amount received and amount utilized records (Lacs / Rs.)",
+                      "Project outcome records: publications, working models/prototypes, Ph.D. students graduated, M.E. students graduated, amount generated"
+                    ],
+                    "mandatory_dimensions": [
+                      "Faculty name",
+                      "Project title / Support for Activity",
+                      "Duration",
+                      "Amount (Lacs) received per year",
+                      "Amount Utilized (Lacs)",
+                      "Outcomes of the project",
+                      "Amount received (Rs.) for CAYm1",
+                      "Amount received (Rs.) for CAYm2",
+                      "Amount received (Rs.) for CAYm3",
+                      "Total amount (Lacs) received for the past 3 years"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Do not give duplicate data from sections 6.2.4 and 6.2.5",
+                      "Only institution seed money / internal research grants to its faculty for research work"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.2.6.1",
+                      "caption": "Table No. 6.2.6.1: List of faculty members received seed money or internal research grant from the institution.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        45
+                      ],
+                      "bbox": [
+                        72.2,
+                        434.9,
+                        539.9,
+                        709.5
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Faculty name",
+                          "Project title/ Support for Activity",
+                          "Duration",
+                          "Amount (Lacs)",
+                          "Amount Utilized (Lacs)",
+                          "Outcomes of the project"
+                        ],
+                        [
+                          "CAYm1",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          ""
+                        ],
+                        [
+                          "CAYm2",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          ""
+                        ],
+                        [
+                          "CAYm3",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          ""
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "float",
+                        "float",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [
+                        "Amount received (Rs.) - CAYm1",
+                        "Amount received (Rs.) - CAYm2",
+                        "Amount received (Rs.) - CAYm3",
+                        "Total amount (Lacs) received for the past 3 years"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3 - repeat 1.. rows per year under each year parent header",
+                        "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "amount_received_marks",
+                      "amount_utilized_marks"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "amount_received_marks",
+                        "expression": "3.0 if amount_received >= 6 else 2.0 if amount_received >= 4 else 1.0 if amount_received >= 2 else 0.0",
+                        "brackets": [
+                          {
+                            "label": ">= 6 Lacs",
+                            "condition": "amount_received >= 6",
+                            "score": 3.0
+                          },
+                          {
+                            "label": ">= 4 Lacs and < 6 Lacs",
+                            "condition": "amount_received >= 4 and amount_received < 6",
+                            "score": 2.0
+                          },
+                          {
+                            "label": ">= 2 Lacs and < 4 Lacs",
+                            "condition": "amount_received >= 2 and amount_received < 4",
+                            "score": 1.0
+                          },
+                          {
+                            "label": "< 1 Lac",
+                            "condition": "amount_received < 1",
+                            "score": 0.0
+                          }
+                        ]
+                      },
+                      {
+                        "target_symbol": "amount_utilized_marks",
+                        "expression": "2.0",
+                        "brackets": []
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Boundary 6 Lacs",
+                        "formula_target": "amount_received_marks",
+                        "inputs": {
+                          "amount_received": 6
+                        },
+                        "expected_output": 3.0
+                      },
+                      {
+                        "label": "Boundary 4 Lacs",
+                        "formula_target": "amount_received_marks",
+                        "inputs": {
+                          "amount_received": 4
+                        },
+                        "expected_output": 2.0
+                      },
+                      {
+                        "label": "Boundary 2 Lacs",
+                        "formula_target": "amount_received_marks",
+                        "inputs": {
+                          "amount_received": 2
+                        },
+                        "expected_output": 1.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.04,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 2,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 41964.72,
+          "prompt_tokens": 20122,
+          "completion_tokens": 2345
+        }
+      ],
+      "llm_calls_made": 10,
+      "total_prompt_tokens": 39118,
+      "total_completion_tokens": 4451,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

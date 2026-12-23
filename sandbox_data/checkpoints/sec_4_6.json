@@ -1,0 +1,419 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4.6",
+      "parent_code": "4",
+      "title": "Placement, Higher Studies and Entrepreneurship",
+      "scope": "PROGRAM",
+      "marks": 30.0,
+      "source_pages": [
+        26
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Measure placement, higher studies and entrepreneurship outcomes of final-year students over three years (LYG, LYGm1, LYGm2) via Placement Index P and average placement index, scored at 0.3 per point.",
+        "expected_evidence_artifacts": [
+          "Placement records / placement cell register listing final-year students placed",
+          "Higher studies admission letters / university admission records for final-year students",
+          "Entrepreneurship records / startup registration evidence for final-year students taking up entrepreneurship",
+          "Final-year enrolment / strength list to establish FS",
+          "Sanctioned intake (N) and lateral entry including leftover seats (N2) records for FS floor check"
+        ],
+        "mandatory_dimensions": [
+          "FS = total no. of final year students",
+          "X = no. of students placed",
+          "Y = no. of students admitted to higher studies",
+          "Z = no. of students taking up entrepreneurship",
+          "X+Y+Z total",
+          "Placement Index P = ((X+Y+Z)/FS)*100 for each of LYG, LYGm1, LYGm2",
+          "Average placement index = (P_1+P_2+P_3)/3"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "LYG, LYGm1, LYGm2",
+        "scope_and_exclusion_rules": [
+          "If FS in Table 4.6.1 is less than sanctioned intake (N) plus lateral entry including leftover seats (N2), FS should be taken as N+N2 (floor rule)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4.6.1",
+          "caption": "Table No. 4.6.1: Placement, higher studies, and entrepreneurship details.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            26
+          ],
+          "bbox": [
+            72.4,
+            348.7,
+            539.7,
+            532.5
+          ],
+          "header_rows": [
+            [
+              "Item",
+              "LYG",
+              "LYGm1",
+              "LYGm2"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "LYG",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "LYGm1",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "LYGm2",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "FS*=Total no. of final year students",
+            "X= No. of students placed",
+            "Y= No. of students admitted to higher studies",
+            "Z= No. of students taking up entrepreneurship",
+            "X + Y + Z =",
+            "Placement Index (P) = (((X + Y + Z)/FS) * 100)",
+            "Average placement index = (P_1 + P_2 + P_3)/3"
+          ],
+          "footer_rows": [
+            "Average placement index = (P_1 + P_2 + P_3)/3"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [
+          "P",
+          "P_1",
+          "P_2",
+          "P_3",
+          "average_placement_index",
+          "placement_index_points"
+        ],
+        "imports_variables": [
+          {
+            "symbol": "N",
+            "provider_section_code": "4.1",
+            "hint": "sanctioned intake"
+          },
+          {
+            "symbol": "N2",
+            "provider_section_code": "4.1",
+            "hint": "lateral entry including leftover seats"
+          }
+        ],
+        "formulas": [
+          {
+            "target_symbol": "P",
+            "expression": "((X + Y + Z) / FS) * 100",
+            "brackets": []
+          },
+          {
+            "target_symbol": "average_placement_index",
+            "expression": "(P_1 + P_2 + P_3) / 3",
+            "brackets": []
+          },
+          {
+            "target_symbol": "placement_index_points",
+            "expression": "0.3 * ((P_1 + P_2 + P_3) / 3)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "FS_effective",
+            "expression": "max(FS, N + N2)",
+            "brackets": []
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "Placement Index test",
+            "formula_target": "P",
+            "inputs": {
+              "X": 10,
+              "Y": 5,
+              "Z": 5,
+              "FS": 40
+            },
+            "expected_output": 50.0,
+            "computed_output": 50.0,
+            "passed": true
+          },
+          {
+            "label": "Placement index points test",
+            "formula_target": "placement_index_points",
+            "inputs": {
+              "P_1": 50.0,
+              "P_2": 60.0,
+              "P_3": 70.0
+            },
+            "expected_output": 18.0,
+            "computed_output": 18.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4.6",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 26
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 26:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 99.7, 553.5, 274.3], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Academic Performance\", \"CAYm1\", \"CAYm2\", \"CAYm3\"], [\"X= (Mean of 3rd year grade ",
+              "duration_ms": 3.37,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 26,
+                "bbox": [
+                  72.4,
+                  348.7,
+                  539.7,
+                  532.5
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 26 (bbox=[72.4, 348.7, 539.7, 532.5], 45294 bytes). Inspect visually.",
+              "duration_ms": 60.68,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "((X + Y + Z) / FS) * 100",
+                "inputs": {
+                  "X": 10,
+                  "Y": 5,
+                  "Z": 5,
+                  "FS": 40
+                },
+                "expected_output": 50.0
+              },
+              "result_summary": "PASS: computed=50.0, expected=50.0 for expr='((X + Y + Z) / FS) * 100'",
+              "duration_ms": 1.22,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "0.3 * ((P_1 + P_2 + P_3) / 3)",
+                "inputs": {
+                  "P_1": 50.0,
+                  "P_2": 60.0,
+                  "P_3": 70.0
+                },
+                "expected_output": 18.0
+              },
+              "result_summary": "PASS: computed=18.0, expected=18.0 for expr='0.3 * ((P_1 + P_2 + P_3) / 3)'",
+              "duration_ms": 0.86,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 5,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 30.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Measure placement, higher studies and entrepreneurship outcomes of final-year students over three years (LYG, LYGm1, LYGm2) via Placement Index P and average placement index, scored at 0.3 per point.",
+                    "expected_evidence_artifacts": [
+                      "Placement records / placement cell register listing final-year students placed",
+                      "Higher studies admission letters / university admission records for final-year students",
+                      "Entrepreneurship records / startup registration evidence for final-year students taking up entrepreneurship",
+                      "Final-year enrolment / strength list to establish FS",
+                      "Sanctioned intake (N) and lateral entry including leftover seats (N2) records for FS floor check"
+                    ],
+                    "mandatory_dimensions": [
+                      "FS = total no. of final year students",
+                      "X = no. of students placed",
+                      "Y = no. of students admitted to higher studies",
+                      "Z = no. of students taking up entrepreneurship",
+                      "X+Y+Z total",
+                      "Placement Index P = ((X+Y+Z)/FS)*100 for each of LYG, LYGm1, LYGm2",
+                      "Average placement index = (P_1+P_2+P_3)/3"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "LYG, LYGm1, LYGm2",
+                    "scope_and_exclusion_rules": [
+                      "If FS in Table 4.6.1 is less than sanctioned intake (N) plus lateral entry including leftover seats (N2), FS should be taken as N+N2 (floor rule)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4.6.1",
+                      "caption": "Table No. 4.6.1: Placement, higher studies, and entrepreneurship details.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        26
+                      ],
+                      "bbox": [
+                        72.4,
+                        348.7,
+                        539.7,
+                        532.5
+                      ],
+                      "header_rows": [
+                        [
+                          "Item",
+                          "LYG",
+                          "LYGm1",
+                          "LYGm2"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "FS*=Total no. of final year students",
+                        "X= No. of students placed",
+                        "Y= No. of students admitted to higher studies",
+                        "Z= No. of students taking up entrepreneurship",
+                        "X + Y + Z =",
+                        "Placement Index (P) = (((X + Y + Z)/FS) * 100)",
+                        "Average placement index = (P_1 + P_2 + P_3)/3"
+                      ],
+                      "footer_rows": [
+                        "Average placement index = (P_1 + P_2 + P_3)/3"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [
+                      "P",
+                      "P_1",
+                      "P_2",
+                      "P_3",
+                      "average_placement_index",
+                      "placement_index_points"
+                    ],
+                    "imports_variables": [
+                      {
+                        "symbol": "N",
+                        "provider_section_code": "4.1",
+                        "hint": "sanctioned intake"
+                      },
+                      {
+                        "symbol": "N2",
+                        "provider_section_code": "4.1",
+                        "hint": "lateral entry including leftover seats"
+                      }
+                    ],
+                    "formulas": [
+                      {
+                        "target_symbol": "P",
+                        "expression": "((X + Y + Z) / FS) * 100"
+                      },
+                      {
+                        "target_symbol": "average_placement_index",
+                        "expression": "(P_1 + P_2 + P_3) / 3"
+                      },
+                      {
+                        "target_symbol": "placement_index_points",
+                        "expression": "0.3 * ((P_1 + P_2 + P_3) / 3)"
+                      },
+                      {
+                        "target_symbol": "FS_effective",
+                        "expression": "max(FS, N + N2)"
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Placement Index test",
+                        "formula_target": "P",
+                        "inputs": {
+                          "X": 10,
+                          "Y": 5,
+                          "Z": 5,
+                          "FS": 40
+                        },
+                        "expected_output": 50.0
+                      },
+                      {
+                        "label": "Placement index points test",
+                        "formula_target": "placement_index_points",
+                        "inputs": {
+                          "P_1": 50.0,
+                          "P_2": 60.0,
+                          "P_3": 70.0
+                        },
+                        "expected_output": 18.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.04,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 35260.67,
+          "prompt_tokens": 22266,
+          "completion_tokens": 2126
+        }
+      ],
+      "llm_calls_made": 6,
+      "total_prompt_tokens": 22266,
+      "total_completion_tokens": 2126,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

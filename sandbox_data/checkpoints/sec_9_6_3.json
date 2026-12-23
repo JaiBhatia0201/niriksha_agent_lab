@@ -1,0 +1,133 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.6.3",
+      "parent_code": "9.6",
+      "title": "Transparency",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        50,
+        51
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Demonstrate that information on policies, rules, processes, delegation of financial powers, faculty and student matters, and dissemination to stakeholders is made available on the Institute website, including agendas and minutes of Governing Body, Academic Council and Senate, and state extent of stakeholder awareness.",
+        "expected_evidence_artifacts": [
+          "Institute website screenshots / URLs showing policies, rules and processes",
+          "Website pages showing delegation of financial powers",
+          "Website pages showing faculty and student information",
+          "Uploaded agendas and minutes of Governing Body, Academic Council and Senate on website",
+          "Evidence of dissemination of information to stakeholders",
+          "Survey / feedback / records evidencing extent of awareness among stakeholders"
+        ],
+        "mandatory_dimensions": [
+          "Policies, rules and processes published on Institute website",
+          "Delegation of financial powers published",
+          "Faculty information published",
+          "Student information published",
+          "Dissemination of information to stakeholders",
+          "Agendas of Governing Body, Academic Council and Senate uploaded on website",
+          "Minutes of Governing Body, Academic Council and Senate uploaded on website",
+          "Extent of awareness among stakeholders"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Information must be available on the Institute's website, not only in offline documents",
+          "Agendas and minutes required for all three bodies: Governing Body, Academic Council and Senate"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.6.3",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Demonstrate that information on policies, rules, processes, delegation of financial powers, faculty and student matters, and dissemination to stakeholders is made available on the Institute website, including agendas and minutes of Governing Body, Academic Council and Senate, and state extent of stakeholder awareness.",
+                    "expected_evidence_artifacts": [
+                      "Institute website screenshots / URLs showing policies, rules and processes",
+                      "Website pages showing delegation of financial powers",
+                      "Website pages showing faculty and student information",
+                      "Uploaded agendas and minutes of Governing Body, Academic Council and Senate on website",
+                      "Evidence of dissemination of information to stakeholders",
+                      "Survey / feedback / records evidencing extent of awareness among stakeholders"
+                    ],
+                    "mandatory_dimensions": [
+                      "Policies, rules and processes published on Institute website",
+                      "Delegation of financial powers published",
+                      "Faculty information published",
+                      "Student information published",
+                      "Dissemination of information to stakeholders",
+                      "Agendas of Governing Body, Academic Council and Senate uploaded on website",
+                      "Minutes of Governing Body, Academic Council and Senate uploaded on website",
+                      "Extent of awareness among stakeholders"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Information must be available on the Institute's website, not only in offline documents",
+                      "Agendas and minutes required for all three bodies: Governing Body, Academic Council and Senate"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 8780.08,
+          "prompt_tokens": 2757,
+          "completion_tokens": 442
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2757,
+      "total_completion_tokens": 442,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

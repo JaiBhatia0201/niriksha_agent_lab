@@ -1,0 +1,112 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.3.2",
+      "parent_code": "9.3",
+      "title": "Feedback on Academic Facilities",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        50
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of the feedback collection process on academic facilities, its analysis and corrective actions taken during the assessment period.",
+        "expected_evidence_artifacts": [
+          "Feedback collection process documentation for academic facilities",
+          "Facility feedback forms / surveys collected during the assessment period",
+          "Analysis report of facility feedback",
+          "Records of corrective actions taken in response to facility feedback"
+        ],
+        "mandatory_dimensions": [
+          "Feedback collection process on facilities",
+          "Analysis of facility feedback",
+          "Corrective actions taken during the assessment period"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "assessment period",
+        "scope_and_exclusion_rules": []
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.3.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of the feedback collection process on academic facilities, its analysis and corrective actions taken during the assessment period.",
+                    "expected_evidence_artifacts": [
+                      "Feedback collection process documentation for academic facilities",
+                      "Facility feedback forms / surveys collected during the assessment period",
+                      "Analysis report of facility feedback",
+                      "Records of corrective actions taken in response to facility feedback"
+                    ],
+                    "mandatory_dimensions": [
+                      "Feedback collection process on facilities",
+                      "Analysis of facility feedback",
+                      "Corrective actions taken during the assessment period"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "assessment period",
+                    "scope_and_exclusion_rules": []
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 11134.12,
+          "prompt_tokens": 2710,
+          "completion_tokens": 515
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2710,
+      "total_completion_tokens": 515,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

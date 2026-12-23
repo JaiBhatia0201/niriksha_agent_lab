@@ -1,0 +1,498 @@
+{
+  "page_number": 8,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n8 \n \nNATIONAL BOARD OF ACCREDITATION \n \nPART B: Criteria Summary \n \n \nName of the Program:  ____________________________________ \n \nTitle of the Degree:  ______________________________________ \n \nCriteria No. \nName of the Criteria  \nMarks/ \nWeightage \nProgram Level Criteria \n1 \nOutcome-Based Curriculum  \n120 \n2 \nOutcome-Based Teaching Learning \n120 \n3 \nOutcome-Based Assessment \n120 \n4 \nStudents’ Performance \n120 \n5 \nFaculty Information \n100 \n6 \nFaculty Contributions \n120 \n7 \nFacilities and Technical Support \n100 \n8 \nContinuous Improvement \n80 \nInstitution Level Criteria \n9 \nStudent Support and Governance  \n120 \nTotal Marks/Weights  \n1000 \n \n \n \n \n \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "PART B: Criteria Summary",
+      "bbox": [
+        217.9,
+        84.7,
+        398.4,
+        99.2
+      ]
+    },
+    {
+      "text": "Name of the Program:  ____________________________________",
+      "bbox": [
+        72.0,
+        128.4,
+        540.9,
+        142.9
+      ]
+    },
+    {
+      "text": "Title of the Degree:  ______________________________________",
+      "bbox": [
+        72.0,
+        157.5,
+        539.1,
+        172.1
+      ]
+    },
+    {
+      "text": "Criteria No.",
+      "bbox": [
+        80.5,
+        187.4,
+        148.1,
+        199.5
+      ]
+    },
+    {
+      "text": "Name of the Criteria",
+      "bbox": [
+        158.4,
+        187.4,
+        279.2,
+        199.5
+      ]
+    },
+    {
+      "text": "Marks/",
+      "bbox": [
+        462.1,
+        187.4,
+        506.1,
+        199.5
+      ]
+    },
+    {
+      "text": "Weightage",
+      "bbox": [
+        452.1,
+        211.7,
+        515.9,
+        223.7
+      ]
+    },
+    {
+      "text": "Program Level Criteria",
+      "bbox": [
+        242.7,
+        236.5,
+        372.8,
+        248.6
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        109.1,
+        261.4,
+        119.6,
+        273.4
+      ]
+    },
+    {
+      "text": "Outcome-Based Curriculum",
+      "bbox": [
+        158.4,
+        261.4,
+        303.7,
+        273.4
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        472.8,
+        261.4,
+        495.4,
+        273.4
+      ]
+    },
+    {
+      "text": "2",
+      "bbox": [
+        109.1,
+        286.2,
+        119.6,
+        298.3
+      ]
+    },
+    {
+      "text": "Outcome-Based Teaching Learning",
+      "bbox": [
+        158.4,
+        286.2,
+        337.3,
+        298.3
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        472.8,
+        286.2,
+        495.4,
+        298.3
+      ]
+    },
+    {
+      "text": "3",
+      "bbox": [
+        109.1,
+        310.9,
+        119.6,
+        323.0
+      ]
+    },
+    {
+      "text": "Outcome-Based Assessment",
+      "bbox": [
+        158.4,
+        310.9,
+        304.9,
+        323.0
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        472.8,
+        310.9,
+        495.4,
+        323.0
+      ]
+    },
+    {
+      "text": "4",
+      "bbox": [
+        109.1,
+        335.8,
+        119.6,
+        347.8
+      ]
+    },
+    {
+      "text": "Students’ Performance",
+      "bbox": [
+        158.4,
+        335.8,
+        276.3,
+        347.8
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        472.8,
+        335.8,
+        495.4,
+        347.8
+      ]
+    },
+    {
+      "text": "5",
+      "bbox": [
+        109.1,
+        360.6,
+        119.6,
+        372.7
+      ]
+    },
+    {
+      "text": "Faculty Information",
+      "bbox": [
+        158.4,
+        360.6,
+        260.6,
+        372.7
+      ]
+    },
+    {
+      "text": "100",
+      "bbox": [
+        472.8,
+        360.6,
+        495.4,
+        372.7
+      ]
+    },
+    {
+      "text": "6",
+      "bbox": [
+        109.1,
+        385.4,
+        119.6,
+        397.5
+      ]
+    },
+    {
+      "text": "Faculty Contributions",
+      "bbox": [
+        158.4,
+        385.4,
+        268.5,
+        397.5
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        472.8,
+        385.4,
+        495.4,
+        397.5
+      ]
+    },
+    {
+      "text": "7",
+      "bbox": [
+        109.1,
+        410.2,
+        119.6,
+        422.3
+      ]
+    },
+    {
+      "text": "Facilities and Technical Support",
+      "bbox": [
+        158.4,
+        410.2,
+        320.7,
+        422.3
+      ]
+    },
+    {
+      "text": "100",
+      "bbox": [
+        472.8,
+        410.2,
+        495.4,
+        422.3
+      ]
+    },
+    {
+      "text": "8",
+      "bbox": [
+        109.1,
+        435.0,
+        119.6,
+        447.1
+      ]
+    },
+    {
+      "text": "Continuous Improvement",
+      "bbox": [
+        158.4,
+        435.0,
+        290.2,
+        447.1
+      ]
+    },
+    {
+      "text": "80",
+      "bbox": [
+        476.0,
+        435.0,
+        492.2,
+        447.1
+      ]
+    },
+    {
+      "text": "Institution Level Criteria",
+      "bbox": [
+        236.8,
+        459.9,
+        378.8,
+        471.9
+      ]
+    },
+    {
+      "text": "9",
+      "bbox": [
+        109.1,
+        484.6,
+        119.6,
+        496.7
+      ]
+    },
+    {
+      "text": "Student Support and Governance",
+      "bbox": [
+        158.4,
+        484.6,
+        333.8,
+        496.7
+      ]
+    },
+    {
+      "text": "120",
+      "bbox": [
+        472.8,
+        484.6,
+        495.4,
+        496.7
+      ]
+    },
+    {
+      "text": "Total Marks/Weights",
+      "bbox": [
+        301.0,
+        509.4,
+        426.3,
+        521.5
+      ]
+    },
+    {
+      "text": "1000",
+      "bbox": [
+        468.1,
+        509.4,
+        499.9,
+        521.5
+      ]
+    },
+    {
+      "text": "8",
+      "bbox": [
+        303.3,
+        731.4,
+        311.3,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [
+    {
+      "page": 8,
+      "bbox": [
+        72.3,
+        187.1,
+        539.9,
+        533.9
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Criteria No.",
+          "",
+          "Name of the Criteria",
+          "",
+          "Marks/",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Weightage",
+          ""
+        ],
+        [
+          "",
+          "Program Level Criteria",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "",
+          "Outcome-Based Curriculum",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "Outcome-Based Teaching Learning",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "Outcome-Based Assessment",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "",
+          "Students’ Performance",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "5",
+          "",
+          "Faculty Information",
+          "100",
+          "",
+          ""
+        ],
+        [
+          "6",
+          "",
+          "Faculty Contributions",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "7",
+          "",
+          "Facilities and Technical Support",
+          "100",
+          "",
+          ""
+        ],
+        [
+          "8",
+          "",
+          "Continuous Improvement",
+          "80",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Institution Level Criteria",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "9",
+          "",
+          "Student Support and Governance",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "Total Marks/Weights",
+          "",
+          "",
+          "1000",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    }
+  ],
+  "has_math_signal": true
+}

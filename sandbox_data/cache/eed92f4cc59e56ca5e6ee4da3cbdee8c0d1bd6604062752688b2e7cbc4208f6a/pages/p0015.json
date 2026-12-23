@@ -1,0 +1,407 @@
+{
+  "page_number": 15,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n15 \n \nNATIONAL BOARD OF ACCREDITATION \nCriterion 3: Outcome-Based Assessment (120) \n \n3.1. \nEvaluation of Continuous Assessment: Assignments, Unit Tests, Mid-Term, \netc. (10) \n \n(Describe the process of evaluation followed during continuous assessment to maintain \nquality of assessment; constructive alignment of questions with COs and hence POs/ \nPSOs. Details to be kept in course files for evaluation.) \n \n3.2.  Evaluation of the Semester End Exam (SEE) Question Paper (10) \n \n(Describe the process of setting of SEE papers & their evaluation to maintain quality \nof assessment, constructive alignment of questions with COs and POs/PSOs. Details to \nbe kept in course files for evaluation.) \n \n3.3.  Evaluation of Laboratory Work and Workshop (Continuous and SEE) (10) \n \n(Provide details of rubrics used to assess learnings in laboratories and workshops \nlinking with COs and POs/PSOs targeted. Evidence of student assessments through \nrubrics to be kept in course files for evaluation.) \n \n3.4. \nEvaluation of Industrial Training/ Internship (Continuous and SEE) (10) \n \n(Provide details of rubrics used to assess learnings in internships/industrial trainings \nlinking POs/PSOs targeted for attainment. Evidence of student assessments through \nrubrics to be kept in course files for evaluation.) \n \n3.5. \nEvaluation of Projects (20) \n \n(Provide details of rubrics used to assess learnings in projects linking POs/PSOs \ntargeted for attainment.  Evidence of student assessments through rubrics to be kept \nin course files for evaluation.) \n \n3.6. \nEvidence of Addressing Sustainable Development Goals (SDG) (10) \n(Provide details of student work carried out to meet sustainable development goals \nsuch as research work, project work, student activities etc. Evidence in the form of a \nportfolio to be made available during the visit.) \n \n3.7. \nAttainment of Course Outcomes (25) \n \n3.7.1. Describe the Assessment Tools and Processes Used to Gather the Data for the \nEvaluation of Course Outcome (05) \n \n(Describe different assessment tools (semester end examinations, mid-semester tests, \nlaboratory examinations, student portfolios etc.,) to measure the student learning and \nhence attainment of course outcomes.) \n \n3.7.2. Record the Attainment of Course Outcomes of all Courses with Respect to Set \nAttainment Levels (20) \n \n(Program shall set course outcome attainment levels for each course. Measuring CO \nattainment through Continuous Internal Examinations (CIE) and Semester End \nExamination (SEE) needs to be detailed. \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Criterion 3: Outcome-Based Assessment (120)",
+      "bbox": [
+        72.0,
+        70.0,
+        469.7,
+        88.2
+      ]
+    },
+    {
+      "text": "3.1.",
+      "bbox": [
+        72.0,
+        100.5,
+        96.9,
+        112.6
+      ]
+    },
+    {
+      "text": "Evaluation of Continuous Assessment: Assignments, Unit Tests, Mid-Term,",
+      "bbox": [
+        108.0,
+        100.5,
+        529.7,
+        112.6
+      ]
+    },
+    {
+      "text": "etc. (10)",
+      "bbox": [
+        108.0,
+        112.7,
+        160.6,
+        124.7
+      ]
+    },
+    {
+      "text": "(Describe the process of evaluation followed during continuous assessment to maintain",
+      "bbox": [
+        108.0,
+        132.1,
+        543.2,
+        144.2
+      ]
+    },
+    {
+      "text": "quality of assessment; constructive alignment of questions with COs and hence POs/",
+      "bbox": [
+        108.0,
+        144.2,
+        543.6,
+        156.3
+      ]
+    },
+    {
+      "text": "PSOs. Details to be kept in course files for evaluation.)",
+      "bbox": [
+        108.0,
+        156.5,
+        387.7,
+        168.5
+      ]
+    },
+    {
+      "text": "3.2.  Evaluation of the Semester End Exam (SEE) Question Paper (10)",
+      "bbox": [
+        72.0,
+        180.7,
+        475.2,
+        192.8
+      ]
+    },
+    {
+      "text": "(Describe the process of setting of SEE papers & their evaluation to maintain quality",
+      "bbox": [
+        108.0,
+        200.1,
+        543.4,
+        212.2
+      ]
+    },
+    {
+      "text": "of assessment, constructive alignment of questions with COs and POs/PSOs. Details to",
+      "bbox": [
+        108.0,
+        212.3,
+        543.1,
+        224.3
+      ]
+    },
+    {
+      "text": "be kept in course files for evaluation.)",
+      "bbox": [
+        108.0,
+        224.5,
+        303.2,
+        236.6
+      ]
+    },
+    {
+      "text": "3.3.  Evaluation of Laboratory Work and Workshop (Continuous and SEE) (10)",
+      "bbox": [
+        72.0,
+        248.8,
+        522.4,
+        260.8
+      ]
+    },
+    {
+      "text": "(Provide details of rubrics used to assess learnings in laboratories and workshops",
+      "bbox": [
+        108.0,
+        268.2,
+        543.2,
+        280.3
+      ]
+    },
+    {
+      "text": "linking with COs and POs/PSOs targeted. Evidence of student assessments through",
+      "bbox": [
+        108.0,
+        280.4,
+        543.1,
+        292.5
+      ]
+    },
+    {
+      "text": "rubrics to be kept in course files for evaluation.)",
+      "bbox": [
+        108.0,
+        292.6,
+        354.6,
+        304.6
+      ]
+    },
+    {
+      "text": "3.4.",
+      "bbox": [
+        72.0,
+        316.8,
+        96.9,
+        328.9
+      ]
+    },
+    {
+      "text": "Evaluation of Industrial Training/ Internship (Continuous and SEE) (10)",
+      "bbox": [
+        108.0,
+        316.8,
+        518.7,
+        328.9
+      ]
+    },
+    {
+      "text": "(Provide details of rubrics used to assess learnings in internships/industrial trainings",
+      "bbox": [
+        108.0,
+        336.2,
+        536.5,
+        348.3
+      ]
+    },
+    {
+      "text": "linking POs/PSOs targeted for attainment. Evidence of student assessments through",
+      "bbox": [
+        108.0,
+        348.5,
+        536.0,
+        360.6
+      ]
+    },
+    {
+      "text": "rubrics to be kept in course files for evaluation.)",
+      "bbox": [
+        108.0,
+        360.6,
+        354.6,
+        372.7
+      ]
+    },
+    {
+      "text": "3.5.",
+      "bbox": [
+        72.0,
+        385.0,
+        96.9,
+        397.0
+      ]
+    },
+    {
+      "text": "Evaluation of Projects (20)",
+      "bbox": [
+        108.0,
+        385.0,
+        263.3,
+        397.0
+      ]
+    },
+    {
+      "text": "(Provide details of rubrics used to assess learnings in projects linking POs/PSOs",
+      "bbox": [
+        108.0,
+        401.9,
+        543.3,
+        414.0
+      ]
+    },
+    {
+      "text": "targeted for attainment.  Evidence of student assessments through rubrics to be kept",
+      "bbox": [
+        108.0,
+        414.1,
+        543.5,
+        426.2
+      ]
+    },
+    {
+      "text": "in course files for evaluation.)",
+      "bbox": [
+        108.0,
+        426.3,
+        261.9,
+        438.3
+      ]
+    },
+    {
+      "text": "3.6.",
+      "bbox": [
+        72.0,
+        450.5,
+        96.9,
+        462.6
+      ]
+    },
+    {
+      "text": "Evidence of Addressing Sustainable Development Goals (SDG) (10)",
+      "bbox": [
+        108.0,
+        450.5,
+        489.7,
+        462.6
+      ]
+    },
+    {
+      "text": "(Provide details of student work carried out to meet sustainable development goals",
+      "bbox": [
+        108.0,
+        471.6,
+        543.1,
+        483.7
+      ]
+    },
+    {
+      "text": "such as research work, project work, student activities etc. Evidence in the form of a",
+      "bbox": [
+        108.0,
+        483.9,
+        543.4,
+        495.9
+      ]
+    },
+    {
+      "text": "portfolio to be made available during the visit.)",
+      "bbox": [
+        108.0,
+        496.0,
+        349.4,
+        508.1
+      ]
+    },
+    {
+      "text": "3.7.",
+      "bbox": [
+        72.0,
+        520.3,
+        96.9,
+        532.4
+      ]
+    },
+    {
+      "text": "Attainment of Course Outcomes (25)",
+      "bbox": [
+        108.0,
+        520.3,
+        319.3,
+        532.4
+      ]
+    },
+    {
+      "text": "3.7.1. Describe the Assessment Tools and Processes Used to Gather the Data for the",
+      "bbox": [
+        72.0,
+        544.6,
+        543.5,
+        556.7
+      ]
+    },
+    {
+      "text": "Evaluation of Course Outcome (05)",
+      "bbox": [
+        108.0,
+        556.7,
+        309.5,
+        568.8
+      ]
+    },
+    {
+      "text": "(Describe different assessment tools (semester end examinations, mid-semester tests,",
+      "bbox": [
+        108.0,
+        576.1,
+        543.5,
+        588.2
+      ]
+    },
+    {
+      "text": "laboratory examinations, student portfolios etc.,) to measure the student learning and",
+      "bbox": [
+        108.0,
+        588.4,
+        543.4,
+        600.5
+      ]
+    },
+    {
+      "text": "hence attainment of course outcomes.)",
+      "bbox": [
+        108.0,
+        600.5,
+        309.6,
+        612.6
+      ]
+    },
+    {
+      "text": "3.7.2. Record the Attainment of Course Outcomes of all Courses with Respect to Set",
+      "bbox": [
+        72.0,
+        624.9,
+        543.5,
+        637.0
+      ]
+    },
+    {
+      "text": "Attainment Levels (20)",
+      "bbox": [
+        108.0,
+        637.0,
+        241.9,
+        649.1
+      ]
+    },
+    {
+      "text": "(Program shall set course outcome attainment levels for each course. Measuring CO",
+      "bbox": [
+        108.0,
+        656.5,
+        543.3,
+        668.5
+      ]
+    },
+    {
+      "text": "attainment through Continuous Internal Examinations (CIE) and Semester End",
+      "bbox": [
+        108.0,
+        668.6,
+        543.4,
+        680.6
+      ]
+    },
+    {
+      "text": "Examination (SEE) needs to be detailed.",
+      "bbox": [
+        108.0,
+        680.7,
+        315.1,
+        692.8
+      ]
+    },
+    {
+      "text": "15",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [],
+  "has_math_signal": true
+}

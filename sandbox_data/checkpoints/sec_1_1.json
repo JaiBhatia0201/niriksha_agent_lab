@@ -1,0 +1,116 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.1",
+      "parent_code": "1",
+      "title": "Vision, Mission and Program Educational Objectives (PEOs)",
+      "scope": "PROGRAM",
+      "marks": 35.0,
+      "source_pages": [
+        9
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of the institution/program vision and mission and the Program Educational Objectives (PEOs) as the high-level foundation for the program, summarising the child sub-sections under 1.1.",
+        "expected_evidence_artifacts": [
+          "Approved vision and mission statement document",
+          "Program Educational Objectives (PEOs) document approved by the institution/program",
+          "Board of Studies / competent authority approval records for vision, mission and PEOs"
+        ],
+        "mandatory_dimensions": [
+          "Vision statement",
+          "Mission statement",
+          "Program Educational Objectives (PEOs)"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Parent summary heading only - child sub-sections own their own tables and formulas; do not duplicate child tables or formulas here",
+          "No table captions spotted on this page"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of the institution/program vision and mission and the Program Educational Objectives (PEOs) as the high-level foundation for the program, summarising the child sub-sections under 1.1.",
+                    "expected_evidence_artifacts": [
+                      "Approved vision and mission statement document",
+                      "Program Educational Objectives (PEOs) document approved by the institution/program",
+                      "Board of Studies / competent authority approval records for vision, mission and PEOs"
+                    ],
+                    "mandatory_dimensions": [
+                      "Vision statement",
+                      "Mission statement",
+                      "Program Educational Objectives (PEOs)"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Parent summary heading only - child sub-sections own their own tables and formulas; do not duplicate child tables or formulas here",
+                      "No table captions spotted on this page"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 10544.18,
+          "prompt_tokens": 2744,
+          "completion_tokens": 502
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2744,
+      "total_completion_tokens": 502,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

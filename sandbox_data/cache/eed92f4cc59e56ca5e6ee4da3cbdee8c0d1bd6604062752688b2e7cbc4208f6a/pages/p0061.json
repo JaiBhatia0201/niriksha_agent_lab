@@ -1,0 +1,398 @@
+{
+  "page_number": 61,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n61 \n \nNATIONAL BOARD OF ACCREDITATION \n❖ Bio Electronics \n❖ Nano-Bio Electronics \n❖ Any other as approved by AICTE as per AICTE Gazette notification 28 \nApril,2017 and its amendment \n \n3. Electrical Engineering Allied Departments/Cluster (Corresponding \nProgram (s) of Engineering / Technology)-Major programs: \n❖ Electrical Engineering \n❖ Electrical and Computer Engineering,  \n❖ Electrical and Electronics (Power System)  \n❖ Electrical and Electronics Engineering,  \n❖ Electrical and Electronics Engineering (Sandwich),  \n❖ Electrical and Instrumentation Engineering  \n❖ Electrical and Mechanical Engineering,  \n❖ Electrical and Power Engineering,  \n❖ Electrical Engineering (Electronics & Power),  \n❖ Electrical Engineering Industrial Control,  \n❖ Electrical Instrumentation and Control Engineering,  \n❖ Electrical,  \n❖ Electronics and Power,  \n❖ Electronics & Computer Science,  \n❖ Electronics and Electrical Engineering,  \n❖ Electronics and Power Engineering \n❖ Electric Vehicle \n❖ Smart Grid and Energy system  \n❖ Energy System Engineering \n❖ Any other as approved by AICTE as per AICTE Gazette notification 28 \nApril, 2017 and its amendment \n \n4.  Mechanical \nEngineering \nAllied \nDepartments/Cluster \n(Corresponding Programs (s) of Engineering / Technology)-Major \nprograms: \n❖ Mechanical Engineering \n❖ Electrical and Mechanical Engineering \n❖ Mechanical Engineering (industry integrated) \n❖ Mechanical Engineering (Sandwich Pattern) \n❖ Mechanical Engineering (Repair and Maintenance) \n❖ Power Engineering \n❖ Production Engineering \n❖ Machine Engineering \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "❖ Bio Electronics",
+      "bbox": [
+        90.0,
+        70.0,
+        200.1,
+        84.6
+      ]
+    },
+    {
+      "text": "❖ Nano-Bio Electronics",
+      "bbox": [
+        90.0,
+        85.9,
+        236.6,
+        100.4
+      ]
+    },
+    {
+      "text": "❖ Any other as approved by AICTE as per AICTE Gazette notification 28",
+      "bbox": [
+        90.0,
+        101.6,
+        544.0,
+        116.1
+      ]
+    },
+    {
+      "text": "April,2017 and its amendment",
+      "bbox": [
+        108.0,
+        117.3,
+        296.0,
+        131.9
+      ]
+    },
+    {
+      "text": "3. Electrical Engineering Allied Departments/Cluster (Corresponding",
+      "bbox": [
+        72.0,
+        148.8,
+        543.9,
+        163.3
+      ]
+    },
+    {
+      "text": "Program (s) of Engineering / Technology)-Major programs:",
+      "bbox": [
+        90.0,
+        164.5,
+        496.8,
+        179.0
+      ]
+    },
+    {
+      "text": "❖ Electrical Engineering",
+      "bbox": [
+        90.0,
+        180.3,
+        242.0,
+        194.9
+      ]
+    },
+    {
+      "text": "❖ Electrical and Computer Engineering,",
+      "bbox": [
+        90.0,
+        196.0,
+        340.8,
+        210.6
+      ]
+    },
+    {
+      "text": "❖ Electrical and Electronics (Power System)",
+      "bbox": [
+        90.0,
+        211.8,
+        367.3,
+        226.3
+      ]
+    },
+    {
+      "text": "❖ Electrical and Electronics Engineering,",
+      "bbox": [
+        90.0,
+        227.5,
+        346.2,
+        242.0
+      ]
+    },
+    {
+      "text": "❖ Electrical and Electronics Engineering (Sandwich),",
+      "bbox": [
+        90.0,
+        243.2,
+        418.8,
+        257.8
+      ]
+    },
+    {
+      "text": "❖ Electrical and Instrumentation Engineering",
+      "bbox": [
+        90.0,
+        259.0,
+        374.5,
+        273.5
+      ]
+    },
+    {
+      "text": "❖ Electrical and Mechanical Engineering,",
+      "bbox": [
+        90.0,
+        274.7,
+        347.4,
+        289.2
+      ]
+    },
+    {
+      "text": "❖ Electrical and Power Engineering,",
+      "bbox": [
+        90.0,
+        290.5,
+        318.0,
+        305.1
+      ]
+    },
+    {
+      "text": "❖ Electrical Engineering (Electronics & Power),",
+      "bbox": [
+        90.0,
+        306.2,
+        384.3,
+        320.8
+      ]
+    },
+    {
+      "text": "❖ Electrical Engineering Industrial Control,",
+      "bbox": [
+        90.0,
+        322.0,
+        360.3,
+        336.5
+      ]
+    },
+    {
+      "text": "❖ Electrical Instrumentation and Control Engineering,",
+      "bbox": [
+        90.0,
+        337.7,
+        427.0,
+        352.2
+      ]
+    },
+    {
+      "text": "❖ Electrical,",
+      "bbox": [
+        90.0,
+        353.4,
+        175.0,
+        367.9
+      ]
+    },
+    {
+      "text": "❖ Electronics and Power,",
+      "bbox": [
+        90.0,
+        369.1,
+        253.0,
+        383.7
+      ]
+    },
+    {
+      "text": "❖ Electronics & Computer Science,",
+      "bbox": [
+        90.0,
+        385.0,
+        312.3,
+        399.5
+      ]
+    },
+    {
+      "text": "❖ Electronics and Electrical Engineering,",
+      "bbox": [
+        90.0,
+        400.7,
+        346.1,
+        415.2
+      ]
+    },
+    {
+      "text": "❖ Electronics and Power Engineering",
+      "bbox": [
+        90.0,
+        416.4,
+        320.0,
+        431.0
+      ]
+    },
+    {
+      "text": "❖ Electric Vehicle",
+      "bbox": [
+        90.0,
+        432.1,
+        203.1,
+        446.7
+      ]
+    },
+    {
+      "text": "❖ Smart Grid and Energy system",
+      "bbox": [
+        90.0,
+        447.9,
+        303.0,
+        462.4
+      ]
+    },
+    {
+      "text": "❖ Energy System Engineering",
+      "bbox": [
+        90.0,
+        463.6,
+        279.2,
+        478.1
+      ]
+    },
+    {
+      "text": "❖ Any other as approved by AICTE as per AICTE Gazette notification 28",
+      "bbox": [
+        90.0,
+        479.3,
+        544.0,
+        493.8
+      ]
+    },
+    {
+      "text": "April, 2017 and its amendment",
+      "bbox": [
+        108.0,
+        495.1,
+        300.2,
+        509.7
+      ]
+    },
+    {
+      "text": "4.  Mechanical",
+      "bbox": [
+        72.0,
+        526.6,
+        173.0,
+        541.2
+      ]
+    },
+    {
+      "text": "Engineering",
+      "bbox": [
+        205.1,
+        526.6,
+        289.8,
+        541.1
+      ]
+    },
+    {
+      "text": "Allied",
+      "bbox": [
+        322.1,
+        526.6,
+        364.1,
+        541.1
+      ]
+    },
+    {
+      "text": "Departments/Cluster",
+      "bbox": [
+        396.2,
+        526.6,
+        544.0,
+        541.1
+      ]
+    },
+    {
+      "text": "(Corresponding Programs (s) of Engineering / Technology)-Major",
+      "bbox": [
+        90.0,
+        542.3,
+        544.2,
+        556.8
+      ]
+    },
+    {
+      "text": "programs:",
+      "bbox": [
+        90.0,
+        558.0,
+        163.8,
+        572.6
+      ]
+    },
+    {
+      "text": "❖ Mechanical Engineering",
+      "bbox": [
+        90.0,
+        573.7,
+        253.9,
+        588.3
+      ]
+    },
+    {
+      "text": "❖ Electrical and Mechanical Engineering",
+      "bbox": [
+        90.0,
+        589.6,
+        338.7,
+        604.1
+      ]
+    },
+    {
+      "text": "❖ Mechanical Engineering (industry integrated)",
+      "bbox": [
+        90.0,
+        605.3,
+        384.3,
+        619.9
+      ]
+    },
+    {
+      "text": "❖ Mechanical Engineering (Sandwich Pattern)",
+      "bbox": [
+        90.0,
+        621.0,
+        374.4,
+        635.6
+      ]
+    },
+    {
+      "text": "❖ Mechanical Engineering (Repair and Maintenance)",
+      "bbox": [
+        90.0,
+        636.8,
+        414.1,
+        651.3
+      ]
+    },
+    {
+      "text": "❖ Power Engineering",
+      "bbox": [
+        90.0,
+        652.5,
+        224.5,
+        667.0
+      ]
+    },
+    {
+      "text": "❖ Production Engineering",
+      "bbox": [
+        90.0,
+        668.2,
+        251.7,
+        682.7
+      ]
+    },
+    {
+      "text": "❖ Machine Engineering",
+      "bbox": [
+        90.0,
+        684.0,
+        237.0,
+        698.6
+      ]
+    },
+    {
+      "text": "61",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [],
+  "has_math_signal": true
+}

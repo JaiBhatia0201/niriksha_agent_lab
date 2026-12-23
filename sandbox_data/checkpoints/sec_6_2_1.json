@@ -1,0 +1,264 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.2.1",
+      "parent_code": "6.2",
+      "title": "Academic Research",
+      "scope": "DEPARTMENT",
+      "marks": 10.0,
+      "source_pages": [
+        42,
+        43
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide compiled list of faculty academic research publications (journal papers, conference papers, books/book chapters) from reputable Scopus/WoS publishers, with affiliation aligned to the current institution, to count publications in CAYm1-CAYm3.",
+        "expected_evidence_artifacts": [
+          "Compiled list of faculty publications available online or in hard-copy",
+          "Scopus/WoS indexed publication records",
+          "Publication entries with DOI, publisher, and month/year of publication",
+          "Evidence of faculty member affiliation aligned with the current institution for each entry"
+        ],
+        "mandatory_dimensions": [
+          "No. of peer reviewed journal papers published",
+          "No. of peer reviewed conference papers published",
+          "No. of books/book chapters published"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Only papers with the faculty member's affiliation aligned with the current institution are considered",
+          "Only publications from reputable publishers and listed in Scopus/WoS are considered",
+          "Each entry must include DOI, publisher, and month/year of publication"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.2.1.1",
+          "caption": "Table No. 6.2.1.1: Faculty publication details.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            43
+          ],
+          "bbox": [
+            72.2,
+            82.6,
+            539.9,
+            173.8
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Item",
+              "CAYm1",
+              "CAYm2",
+              "CAYm3"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Item",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "CAYm1",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "CAYm2",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "CAYm3",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "No. of peer reviewed journal papers published",
+            "No. of peer reviewed conference papers published",
+            "No. of books/book chapters published"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.2.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 42
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 42:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 421.3, 539.9, 528.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"\", \"Name of\", \"\", \"\", \"Name of the\", \"\", \"\", \"Name of the\", \"\", \"Durati",
+              "duration_ms": 1.33,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 43
+              },
+              "result_summary": "Detected 6 table candidate(s) on page 43:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 82.6, 539.9, 173.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"Item\", \"CAYm1\", \"CAYm2\", \"CAYm3\"], [\"1\", \"No. of peer reviewed journal p",
+              "duration_ms": 5.28,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 43,
+                "bbox": [
+                  24.0,
+                  64.0,
+                  588.0,
+                  182.2
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 43 (bbox=[24.0, 64.0, 588.0, 182.2], 82954 bytes). Inspect visually.",
+              "duration_ms": 155.18,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide compiled list of faculty academic research publications (journal papers, conference papers, books/book chapters) from reputable Scopus/WoS publishers, with affiliation aligned to the current institution, to count publications in CAYm1-CAYm3.",
+                    "expected_evidence_artifacts": [
+                      "Compiled list of faculty publications available online or in hard-copy",
+                      "Scopus/WoS indexed publication records",
+                      "Publication entries with DOI, publisher, and month/year of publication",
+                      "Evidence of faculty member affiliation aligned with the current institution for each entry"
+                    ],
+                    "mandatory_dimensions": [
+                      "No. of peer reviewed journal papers published",
+                      "No. of peer reviewed conference papers published",
+                      "No. of books/book chapters published"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Only papers with the faculty member's affiliation aligned with the current institution are considered",
+                      "Only publications from reputable publishers and listed in Scopus/WoS are considered",
+                      "Each entry must include DOI, publisher, and month/year of publication"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.2.1.1",
+                      "caption": "Table No. 6.2.1.1: Faculty publication details.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        43
+                      ],
+                      "bbox": [
+                        72.2,
+                        82.6,
+                        539.9,
+                        173.8
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Item",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm3"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "No. of peer reviewed journal papers published",
+                        "No. of peer reviewed conference papers published",
+                        "No. of books/book chapters published"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 32061.77,
+          "prompt_tokens": 16429,
+          "completion_tokens": 1485
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 16429,
+      "total_completion_tokens": 1485,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

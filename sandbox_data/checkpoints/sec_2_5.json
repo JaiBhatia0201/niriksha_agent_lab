@@ -1,0 +1,118 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "2.5",
+      "parent_code": "2",
+      "title": "Case Studies and Real-Life Examples",
+      "scope": "PROGRAM",
+      "marks": 10.0,
+      "source_pages": [
+        14
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Demonstrate use of case studies and real-life examples in teaching/learning, evidencing their type and complexity and the Programme Outcomes (POs) / Programme Specific Outcomes (PSOs) they address.",
+        "expected_evidence_artifacts": [
+          "Course files / lesson plans showing case studies and real-life examples used in teaching",
+          "Case study documents with type and complexity classification",
+          "Mapping matrix linking each case study / real-life example to POs and PSOs addressed"
+        ],
+        "mandatory_dimensions": [
+          "Type of case studies and real-life examples used",
+          "Complexity of case studies and real-life examples",
+          "POs addressed by the case studies / real-life examples",
+          "PSOs addressed by the case studies / real-life examples"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Only case studies and real-life examples actually used in teaching in the CAY should be claimed",
+          "Each example must be mapped to the POs/PSOs it addresses; unmapped examples do not evidence outcome attainment"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "2.5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Demonstrate use of case studies and real-life examples in teaching/learning, evidencing their type and complexity and the Programme Outcomes (POs) / Programme Specific Outcomes (PSOs) they address.",
+                    "expected_evidence_artifacts": [
+                      "Course files / lesson plans showing case studies and real-life examples used in teaching",
+                      "Case study documents with type and complexity classification",
+                      "Mapping matrix linking each case study / real-life example to POs and PSOs addressed"
+                    ],
+                    "mandatory_dimensions": [
+                      "Type of case studies and real-life examples used",
+                      "Complexity of case studies and real-life examples",
+                      "POs addressed by the case studies / real-life examples",
+                      "PSOs addressed by the case studies / real-life examples"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Only case studies and real-life examples actually used in teaching in the CAY should be claimed",
+                      "Each example must be mapped to the POs/PSOs it addresses; unmapped examples do not evidence outcome attainment"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 7947.1,
+          "prompt_tokens": 2698,
+          "completion_tokens": 494
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2698,
+      "total_completion_tokens": 494,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

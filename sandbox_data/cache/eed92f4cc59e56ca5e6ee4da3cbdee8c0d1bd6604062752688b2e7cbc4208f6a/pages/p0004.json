@@ -1,0 +1,862 @@
+{
+  "page_number": 4,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n4 \n \nNATIONAL BOARD OF ACCREDITATION \n7. \nDetails of all the Programs being Offered by the Institution: \n \nTable No. A7: Details of all the programs being offered by the Institution. \nS. \nN\n. \nProgram \nName \nYear  \nof \nstart \nSanctio\nned \nIntake \n \nIncrease/ \ndecrease in \nintake, \nif \nany \nYear \nof \nincrease/ \ndecrease \nAICTE/ \nApprova\nl details  \nAccreditat\nion \nStatus* \nNo. \nof \ntimes \nprogram \naccredite\nd  \n1\n. \n.. \n      Add rows as needed \n*Write applicable one: \n❖ Applying first time \n❖ Granted accreditation for 2/3 years for the period (specify period) \n❖ Granted accreditation for 5/6 years for the period (specify period) \n❖ Not accredited (specify visit dates, year). \n❖ Withdrawn (specify visit dates, year) \n❖ Not eligible for accreditation. \n❖ Eligible but not applied. \n \n8. \nPrograms to be Considered for Accreditation vide this Application: \n \nTable No. A8.1: List of programs to be considered for accreditation. \nS. N. \nName of the Department  \nName of the Program \n1. \n… \n \n \n \nNote:  \n❖ Keep a list of programs applying for NBA accreditation through this application. \n \nTable No. A8.2: Allied Department(s) to the Department of the programs \nconsidered for accreditation as above. \nS. N. \nName of the Department \n(in table no. A8.1) \nName of allied Departments/Cluster \n(for table no. A8.1) \n1. \n… \n \n \n \nNote:  \n❖ Keep a list of all allied departments/cluster programs with respect to Table No. \nA8.1. \n❖ See the Allied Departments/Cluster programs information in Annexure-III. \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "7.",
+      "bbox": [
+        72.0,
+        70.0,
+        85.1,
+        82.1
+      ]
+    },
+    {
+      "text": "Details of all the Programs being Offered by the Institution:",
+      "bbox": [
+        108.0,
+        70.0,
+        446.4,
+        82.1
+      ]
+    },
+    {
+      "text": "Table No. A7: Details of all the programs being offered by the Institution.",
+      "bbox": [
+        135.3,
+        91.7,
+        514.2,
+        103.7
+      ]
+    },
+    {
+      "text": "S.",
+      "bbox": [
+        75.5,
+        105.2,
+        89.6,
+        117.3
+      ]
+    },
+    {
+      "text": "Program",
+      "bbox": [
+        90.5,
+        105.2,
+        142.2,
+        117.3
+      ]
+    },
+    {
+      "text": "Year",
+      "bbox": [
+        145.9,
+        105.2,
+        178.4,
+        117.3
+      ]
+    },
+    {
+      "text": "Sanctio",
+      "bbox": [
+        181.0,
+        105.2,
+        222.5,
+        117.3
+      ]
+    },
+    {
+      "text": "Increase/",
+      "bbox": [
+        233.4,
+        105.2,
+        293.2,
+        117.3
+      ]
+    },
+    {
+      "text": "Year",
+      "bbox": [
+        301.8,
+        105.2,
+        330.8,
+        117.3
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        348.5,
+        105.2,
+        363.1,
+        117.3
+      ]
+    },
+    {
+      "text": "AICTE/",
+      "bbox": [
+        364.1,
+        105.2,
+        408.6,
+        117.3
+      ]
+    },
+    {
+      "text": "Accreditat",
+      "bbox": [
+        418.8,
+        105.2,
+        476.0,
+        117.3
+      ]
+    },
+    {
+      "text": "No.",
+      "bbox": [
+        480.9,
+        105.2,
+        503.3,
+        117.3
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        527.4,
+        105.2,
+        542.0,
+        117.3
+      ]
+    },
+    {
+      "text": "N",
+      "bbox": [
+        75.5,
+        117.3,
+        83.9,
+        129.4
+      ]
+    },
+    {
+      "text": "Name",
+      "bbox": [
+        91.5,
+        117.3,
+        127.3,
+        129.4
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        146.1,
+        117.3,
+        160.5,
+        129.4
+      ]
+    },
+    {
+      "text": "ned",
+      "bbox": [
+        181.0,
+        117.3,
+        205.0,
+        129.4
+      ]
+    },
+    {
+      "text": "decrease in",
+      "bbox": [
+        233.4,
+        117.3,
+        300.5,
+        129.4
+      ]
+    },
+    {
+      "text": "increase/",
+      "bbox": [
+        301.8,
+        117.3,
+        359.3,
+        129.4
+      ]
+    },
+    {
+      "text": "Approva",
+      "bbox": [
+        364.1,
+        117.3,
+        410.9,
+        129.4
+      ]
+    },
+    {
+      "text": "ion",
+      "bbox": [
+        418.8,
+        117.3,
+        439.6,
+        129.4
+      ]
+    },
+    {
+      "text": "times",
+      "bbox": [
+        480.9,
+        117.3,
+        515.4,
+        129.4
+      ]
+    },
+    {
+      "text": ".",
+      "bbox": [
+        75.5,
+        129.5,
+        82.5,
+        141.5
+      ]
+    },
+    {
+      "text": "start",
+      "bbox": [
+        145.9,
+        129.5,
+        176.0,
+        141.5
+      ]
+    },
+    {
+      "text": "Intake",
+      "bbox": [
+        181.0,
+        129.5,
+        221.6,
+        141.5
+      ]
+    },
+    {
+      "text": "intake,",
+      "bbox": [
+        234.1,
+        129.5,
+        276.1,
+        141.5
+      ]
+    },
+    {
+      "text": "if",
+      "bbox": [
+        289.5,
+        129.5,
+        300.5,
+        141.5
+      ]
+    },
+    {
+      "text": "decrease",
+      "bbox": [
+        301.8,
+        129.5,
+        355.6,
+        141.5
+      ]
+    },
+    {
+      "text": "l details",
+      "bbox": [
+        364.1,
+        129.5,
+        415.5,
+        141.5
+      ]
+    },
+    {
+      "text": "Status*",
+      "bbox": [
+        418.8,
+        129.5,
+        465.3,
+        141.5
+      ]
+    },
+    {
+      "text": "program",
+      "bbox": [
+        480.9,
+        129.5,
+        532.3,
+        141.5
+      ]
+    },
+    {
+      "text": "any",
+      "bbox": [
+        234.1,
+        141.6,
+        257.7,
+        153.6
+      ]
+    },
+    {
+      "text": "accredite",
+      "bbox": [
+        480.9,
+        141.6,
+        532.5,
+        153.6
+      ]
+    },
+    {
+      "text": "d",
+      "bbox": [
+        480.9,
+        153.8,
+        494.8,
+        165.9
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        78.0,
+        166.4,
+        85.1,
+        178.5
+      ]
+    },
+    {
+      "text": ".",
+      "bbox": [
+        78.0,
+        178.5,
+        85.0,
+        190.6
+      ]
+    },
+    {
+      "text": "..",
+      "bbox": [
+        78.0,
+        191.3,
+        88.6,
+        203.3
+      ]
+    },
+    {
+      "text": "Add rows as needed",
+      "bbox": [
+        72.0,
+        214.8,
+        197.1,
+        226.8
+      ]
+    },
+    {
+      "text": "*Write applicable one:",
+      "bbox": [
+        105.6,
+        233.0,
+        222.2,
+        245.1
+      ]
+    },
+    {
+      "text": "❖ Applying first time",
+      "bbox": [
+        114.0,
+        251.5,
+        228.0,
+        263.6
+      ]
+    },
+    {
+      "text": "❖ Granted accreditation for 2/3 years for the period (specify period)",
+      "bbox": [
+        114.0,
+        268.9,
+        467.9,
+        281.0
+      ]
+    },
+    {
+      "text": "❖ Granted accreditation for 5/6 years for the period (specify period)",
+      "bbox": [
+        114.0,
+        286.4,
+        467.9,
+        298.5
+      ]
+    },
+    {
+      "text": "❖ Not accredited (specify visit dates, year).",
+      "bbox": [
+        114.0,
+        304.0,
+        343.7,
+        316.0
+      ]
+    },
+    {
+      "text": "❖ Withdrawn (specify visit dates, year)",
+      "bbox": [
+        114.0,
+        321.5,
+        321.1,
+        333.6
+      ]
+    },
+    {
+      "text": "❖ Not eligible for accreditation.",
+      "bbox": [
+        114.0,
+        339.0,
+        281.0,
+        351.1
+      ]
+    },
+    {
+      "text": "❖ Eligible but not applied.",
+      "bbox": [
+        114.0,
+        356.6,
+        254.5,
+        368.7
+      ]
+    },
+    {
+      "text": "8.",
+      "bbox": [
+        72.0,
+        379.1,
+        85.1,
+        391.2
+      ]
+    },
+    {
+      "text": "Programs to be Considered for Accreditation vide this Application:",
+      "bbox": [
+        108.0,
+        379.1,
+        482.5,
+        391.2
+      ]
+    },
+    {
+      "text": "Table No. A8.1: List of programs to be considered for accreditation.",
+      "bbox": [
+        108.0,
+        401.0,
+        452.1,
+        413.1
+      ]
+    },
+    {
+      "text": "S. N.",
+      "bbox": [
+        122.4,
+        418.8,
+        152.1,
+        430.9
+      ]
+    },
+    {
+      "text": "Name of the Department",
+      "bbox": [
+        176.7,
+        418.8,
+        322.6,
+        430.9
+      ]
+    },
+    {
+      "text": "Name of the Program",
+      "bbox": [
+        339.4,
+        418.8,
+        463.3,
+        430.9
+      ]
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        131.5,
+        440.9,
+        145.6,
+        453.0
+      ]
+    },
+    {
+      "text": "…",
+      "bbox": [
+        131.2,
+        457.8,
+        145.0,
+        469.9
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        108.0,
+        492.6,
+        145.4,
+        504.7
+      ]
+    },
+    {
+      "text": "❖ Keep a list of programs applying for NBA accreditation through this application.",
+      "bbox": [
+        130.6,
+        504.7,
+        543.5,
+        516.8
+      ]
+    },
+    {
+      "text": "Table No. A8.2: Allied Department(s) to the Department of the programs",
+      "bbox": [
+        136.1,
+        529.1,
+        515.4,
+        541.2
+      ]
+    },
+    {
+      "text": "considered for accreditation as above.",
+      "bbox": [
+        228.5,
+        541.2,
+        423.0,
+        553.3
+      ]
+    },
+    {
+      "text": "S. N.",
+      "bbox": [
+        83.1,
+        559.0,
+        112.7,
+        571.1
+      ]
+    },
+    {
+      "text": "Name of the Department",
+      "bbox": [
+        135.7,
+        559.0,
+        278.0,
+        571.1
+      ]
+    },
+    {
+      "text": "Name of allied Departments/Cluster",
+      "bbox": [
+        292.3,
+        559.0,
+        499.7,
+        571.1
+      ]
+    },
+    {
+      "text": "(in table no. A8.1)",
+      "bbox": [
+        135.7,
+        571.1,
+        242.4,
+        583.2
+      ]
+    },
+    {
+      "text": "(for table no. A8.1)",
+      "bbox": [
+        339.9,
+        571.1,
+        452.1,
+        583.2
+      ]
+    },
+    {
+      "text": "1.",
+      "bbox": [
+        91.3,
+        589.4,
+        105.4,
+        601.4
+      ]
+    },
+    {
+      "text": "…",
+      "bbox": [
+        91.0,
+        606.4,
+        104.8,
+        618.5
+      ]
+    },
+    {
+      "text": "Note:",
+      "bbox": [
+        108.0,
+        641.2,
+        145.6,
+        653.3
+      ]
+    },
+    {
+      "text": "❖ Keep a list of all allied departments/cluster programs with respect to Table No.",
+      "bbox": [
+        130.6,
+        653.3,
+        543.3,
+        665.4
+      ]
+    },
+    {
+      "text": "A8.1.",
+      "bbox": [
+        148.6,
+        665.5,
+        179.0,
+        677.5
+      ]
+    },
+    {
+      "text": "❖ See the Allied Departments/Cluster programs information in Annexure-III.",
+      "bbox": [
+        130.6,
+        677.7,
+        527.7,
+        689.8
+      ]
+    },
+    {
+      "text": "4",
+      "bbox": [
+        303.3,
+        731.4,
+        311.3,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No. A7: Details of all the programs being offered by the Institution.",
+    "Table No. A8.1: List of programs to be considered for accreditation.",
+    "Table No. A8.2: Allied Department(s) to the Department of the programs"
+  ],
+  "tables": [
+    {
+      "page": 4,
+      "bbox": [
+        72.3,
+        105.0,
+        539.8,
+        214.5
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "S.",
+          "Program",
+          "Year",
+          "Sanctio",
+          "Increase/",
+          "Year of",
+          "AICTE/",
+          "Accreditat",
+          "No. of"
+        ],
+        [
+          "N",
+          "Name",
+          "of",
+          "ned",
+          "decrease in",
+          "increase/",
+          "Approva",
+          "ion",
+          "times"
+        ],
+        [
+          ".",
+          "",
+          "start",
+          "Intake",
+          "intake, if",
+          "decrease",
+          "l details",
+          "Status*",
+          "program"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "any",
+          "",
+          "",
+          "",
+          "accredite"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "d"
+        ],
+        [
+          "1 .",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "..",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 4,
+      "bbox": [
+        111.7,
+        413.4,
+        500.5,
+        480.2
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "S. N.",
+          "Name of the Department",
+          "Name of the Program"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.",
+          "",
+          ""
+        ],
+        [
+          "…",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 4,
+      "bbox": [
+        72.3,
+        553.7,
+        539.8,
+        628.8
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "S. N.",
+          "Name of the Department",
+          "Name of allied Departments/Cluster"
+        ],
+        [
+          "",
+          "(in table no. A8.1)",
+          "(for table no. A8.1)"
+        ],
+        [
+          "1.",
+          "",
+          ""
+        ],
+        [
+          "…",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 4,
+      "bbox": [
+        24.0,
+        85.7,
+        588.0,
+        397.0
+      ],
+      "caption": "Table No. A7: Details of all the programs being offered by the Institution.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 4,
+      "bbox": [
+        24.0,
+        395.0,
+        588.0,
+        488.6
+      ],
+      "caption": "Table No. A8.1: List of programs to be considered for accreditation.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 4,
+      "bbox": [
+        24.0,
+        523.1,
+        588.0,
+        637.2
+      ],
+      "caption": "Table No. A8.2: Allied Department(s) to the Department of the programs",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

@@ -1,0 +1,335 @@
+{
+  "page_number": 55,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n55 \n \nNATIONAL BOARD OF ACCREDITATION \nAnnexure I: Knowledge and Attitude Profile (WK) \n \nWK1: A systematic, theory-based understanding of the natural sciences applicable to the \ndiscipline and awareness of relevant social sciences. \nWK2: Conceptually-based mathematics, numerical analysis, data analysis, statistics and \nformal aspects of computer and information science to support detailed analysis and \nmodelling applicable to the discipline. \nWK3: A systematic, theory-based formulation of engineering fundamentals required in the \nengineering discipline. \nWK4: Engineering specialist knowledge that provides theoretical frameworks and bodies of \nknowledge for the accepted practice areas in the engineering discipline; much is at the \nforefront of the discipline. \nWK5: Knowledge, including efficient resource use, environmental impacts, whole-life cost, re-\nuse of resources, net zero carbon, and similar concepts, that supports engineering \ndesign and operations in a practice area. \nWK6: Knowledge of engineering practice (technology) in the practice areas in the engineering \ndiscipline. \nWK7: Knowledge of the role of engineering in society and identified issues in engineering \npractice in the discipline, such as the professional responsibility of an engineer to public \nsafety and sustainable development. \nWK8: Engagement with selected knowledge in the current research literature of the discipline, \nawareness of the power of critical thinking and creative approaches to evaluate \nemerging issues. \nWK9: Ethics, \ninclusive \nbehavior \nand \nconduct. \nKnowledge \nof \nprofessional \nethics, \nresponsibilities, and norms of engineering practice. Awareness of the need for diversity \nby reason of ethnicity, gender, age, physical ability etc. with mutual understanding \nand respect, and of inclusive attitudes. \n \n \n \n \n \n \n \n \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Annexure I: Knowledge and Attitude Profile (WK)",
+      "bbox": [
+        72.0,
+        70.1,
+        410.8,
+        84.7
+      ]
+    },
+    {
+      "text": "WK1: A systematic, theory-based understanding of the natural sciences applicable to the",
+      "bbox": [
+        72.0,
+        107.0,
+        543.6,
+        119.1
+      ]
+    },
+    {
+      "text": "discipline and awareness of relevant social sciences.",
+      "bbox": [
+        108.0,
+        120.1,
+        374.4,
+        132.2
+      ]
+    },
+    {
+      "text": "WK2: Conceptually-based mathematics, numerical analysis, data analysis, statistics and",
+      "bbox": [
+        72.0,
+        141.2,
+        543.6,
+        153.3
+      ]
+    },
+    {
+      "text": "formal aspects of computer and information science to support detailed analysis and",
+      "bbox": [
+        108.0,
+        154.3,
+        543.6,
+        166.4
+      ]
+    },
+    {
+      "text": "modelling applicable to the discipline.",
+      "bbox": [
+        108.0,
+        167.4,
+        300.2,
+        179.4
+      ]
+    },
+    {
+      "text": "WK3: A systematic, theory-based formulation of engineering fundamentals required in the",
+      "bbox": [
+        72.0,
+        188.5,
+        543.6,
+        200.6
+      ]
+    },
+    {
+      "text": "engineering discipline.",
+      "bbox": [
+        108.0,
+        201.7,
+        223.7,
+        213.8
+      ]
+    },
+    {
+      "text": "WK4: Engineering specialist knowledge that provides theoretical frameworks and bodies of",
+      "bbox": [
+        72.0,
+        222.8,
+        543.6,
+        234.9
+      ]
+    },
+    {
+      "text": "knowledge for the accepted practice areas in the engineering discipline; much is at the",
+      "bbox": [
+        108.0,
+        235.9,
+        543.6,
+        248.0
+      ]
+    },
+    {
+      "text": "forefront of the discipline.",
+      "bbox": [
+        108.0,
+        249.0,
+        241.6,
+        261.1
+      ]
+    },
+    {
+      "text": "WK5: Knowledge, including efficient resource use, environmental impacts, whole-life cost, re-",
+      "bbox": [
+        72.0,
+        270.1,
+        540.1,
+        282.2
+      ]
+    },
+    {
+      "text": "use of resources, net zero carbon, and similar concepts, that supports engineering",
+      "bbox": [
+        108.0,
+        283.3,
+        543.6,
+        295.4
+      ]
+    },
+    {
+      "text": "design and operations in a practice area.",
+      "bbox": [
+        108.0,
+        296.4,
+        316.9,
+        308.5
+      ]
+    },
+    {
+      "text": "WK6: Knowledge of engineering practice (technology) in the practice areas in the engineering",
+      "bbox": [
+        72.0,
+        317.5,
+        543.6,
+        329.6
+      ]
+    },
+    {
+      "text": "discipline.",
+      "bbox": [
+        108.0,
+        330.6,
+        161.3,
+        342.7
+      ]
+    },
+    {
+      "text": "WK7: Knowledge of the role of engineering in society and identified issues in engineering",
+      "bbox": [
+        72.0,
+        351.7,
+        543.6,
+        363.8
+      ]
+    },
+    {
+      "text": "practice in the discipline, such as the professional responsibility of an engineer to public",
+      "bbox": [
+        108.0,
+        364.8,
+        543.6,
+        376.9
+      ]
+    },
+    {
+      "text": "safety and sustainable development.",
+      "bbox": [
+        108.0,
+        378.0,
+        296.3,
+        390.1
+      ]
+    },
+    {
+      "text": "WK8: Engagement with selected knowledge in the current research literature of the discipline,",
+      "bbox": [
+        72.0,
+        399.1,
+        543.5,
+        411.2
+      ]
+    },
+    {
+      "text": "awareness of the power of critical thinking and creative approaches to evaluate",
+      "bbox": [
+        108.0,
+        412.2,
+        543.6,
+        424.3
+      ]
+    },
+    {
+      "text": "emerging issues.",
+      "bbox": [
+        108.0,
+        425.3,
+        196.8,
+        437.4
+      ]
+    },
+    {
+      "text": "WK9: Ethics,",
+      "bbox": [
+        72.0,
+        446.4,
+        144.9,
+        458.5
+      ]
+    },
+    {
+      "text": "inclusive",
+      "bbox": [
+        152.9,
+        446.4,
+        199.6,
+        458.5
+      ]
+    },
+    {
+      "text": "behavior",
+      "bbox": [
+        207.6,
+        446.4,
+        254.7,
+        458.5
+      ]
+    },
+    {
+      "text": "and",
+      "bbox": [
+        262.7,
+        446.4,
+        285.0,
+        458.5
+      ]
+    },
+    {
+      "text": "conduct.",
+      "bbox": [
+        293.2,
+        446.4,
+        339.6,
+        458.5
+      ]
+    },
+    {
+      "text": "Knowledge",
+      "bbox": [
+        347.7,
+        446.4,
+        405.8,
+        458.5
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        413.9,
+        446.4,
+        427.0,
+        458.5
+      ]
+    },
+    {
+      "text": "professional",
+      "bbox": [
+        435.1,
+        446.4,
+        498.9,
+        458.5
+      ]
+    },
+    {
+      "text": "ethics,",
+      "bbox": [
+        507.0,
+        446.4,
+        543.6,
+        458.5
+      ]
+    },
+    {
+      "text": "responsibilities, and norms of engineering practice. Awareness of the need for diversity",
+      "bbox": [
+        108.0,
+        459.5,
+        543.6,
+        471.6
+      ]
+    },
+    {
+      "text": "by reason of ethnicity, gender, age, physical ability etc. with mutual understanding",
+      "bbox": [
+        108.0,
+        472.7,
+        543.3,
+        484.8
+      ]
+    },
+    {
+      "text": "and respect, and of inclusive attitudes.",
+      "bbox": [
+        108.0,
+        485.8,
+        304.3,
+        497.9
+      ]
+    },
+    {
+      "text": "55",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [],
+  "has_math_signal": true
+}

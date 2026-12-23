@@ -1,0 +1,618 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "5.1",
+      "parent_code": "5",
+      "title": "Student-Faculty Ratio",
+      "scope": "DEPARTMENT",
+      "marks": 30.0,
+      "source_pages": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Calculate Student-Faculty Ratio at Department level for all UG and PG engineering programs including allied departments/clusters over CAY, CAYm1, CAYm2, excluding first-year-only faculty and supernumerary students, and award marks proportionally for average SFR 15-25.",
+        "expected_evidence_artifacts": [
+          "Department program-wise sanctioned intake (SA) records",
+          "Actual admitted students records for UG 2nd/3rd/4th years and PG 1st/2nd years including lateral entry / leftover seats",
+          "Faculty strength records (regular/contractual full-time) for Department and allied departments, with first-year 100% teaching load identification",
+          "Table No. 5.1.2 completed for CAY, CAYm1, CAYm2"
+        ],
+        "mandatory_dimensions": [
+          "UG program-wise B (2nd year), C (3rd year), D (4th year) student counts",
+          "PG program-wise A (1st year), B (2nd year) student counts",
+          "DS, AS, S totals and DF, AF, F totals",
+          "FF first-year 100% load faculty exclusion",
+          "SFR1, SFR2, SFR3 and Average SFR for 3 years",
+          "Lateral entry / leftover seats capped at 10% of SA"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY, CAYm1, CAYm2",
+        "scope_and_exclusion_rules": [
+          "Exclude supernumerary quota (SNQ, EWS, etc.) students from SFR",
+          "Exclude faculty with 100% teaching load in first-year courses from denominator (F-FF)",
+          "Exclude MCA, BCA and other non-engineering programs' students and faculty from Table No. 5.1.2",
+          "Lateral entry including leftover seats (L) limited to 10% of SA; ST = SA+L capped at 110% of SA",
+          "Include allied department programs/clusters in Department-level SFR"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "5.1.2",
+          "caption": "Table No. 5.1.2: Student-faculty ratio",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            31,
+            32
+          ],
+          "bbox": [
+            56.3,
+            557.2,
+            555.7,
+            704.2
+          ],
+          "header_rows": [
+            [
+              "Year",
+              "CAY",
+              "CAYm1",
+              "CAYm2"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Year",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAY",
+              "data_type": "int"
+            },
+            {
+              "index": 2,
+              "label": "CAYm1",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "CAYm2",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            "UG1. B",
+            "UG1. C",
+            "UG1. D",
+            "UG1",
+            "...",
+            "UGn. B",
+            "UGn. C",
+            "UGn. D",
+            "UGn",
+            "PG1. A",
+            "PG1. B",
+            "PG1",
+            ".....",
+            "PGm. A",
+            "PGm. B",
+            "PGm",
+            "DS=Total no. of students in all UG and PG programs in the Department",
+            "AS=Total no. of students of all UG and PG programs in allied departments",
+            "S=Total no. of students in the Department (DS) and allied departments (AS)",
+            "DF=Total no. of faculty members in the Department",
+            "AF=Total no. of faculty members in the allied Departments",
+            "F=Total no. of faculty members in the Department (DF) and allied Departments (AF)",
+            "FF=The faculty members in F who have a 100% teaching load in the first-year courses",
+            "Student Faculty Ratio (SFR)=S/(F-FF)",
+            "Average SFR for 3 years"
+          ],
+          "footer_rows": [
+            "Average SFR for 3 years"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "UG programs UG1..UGn and PG programs PG1..PGm including allied departments/clusters",
+            "repeat_table_instances_for": "each UG and PG program"
+          }
+        }
+      ],
+      "reference_examples": [
+        {
+          "label": "Example for Table No. 5.1.1: Calculation of no. of students admitted via lateral entry or left-over seats",
+          "kind": "calculation_sample",
+          "sample_text": "SA=120: Case1 L=0 ST=120; Case2 L=12 ST=132; Case3 L=6 ST=126; Case4 SA=60+60 leftover ST=120; Case7 L=44* capped ST=132 (120+12). ST cannot exceed 110% of SA.",
+          "source_pages": [
+            30,
+            31
+          ]
+        },
+        {
+          "label": "Example 1: Computer Science and Engineering Department (Cluster Programs) - Table No. 5.1.2",
+          "kind": "table_sample",
+          "sample_text": "6 UG programs (UG1 CSE, UG2 CSE-AI, UG3 CSE-AI&ML, UG4 CSE-Cyber Security, UG5 CSE-Data Science, UG6 IT allied) + PG1 CSE. CAY: S1=2357, F1=120, FF1=0, SFR1=19.64; CAYm1: S2=2345, F2=124, SFR2=18.91; CAYm2: S3=2307, F3=125, SFR3=18.46; Average SFR=19.00",
+          "source_pages": [
+            32,
+            33
+          ]
+        }
+      ],
+      "math": {
+        "exports_variables": [
+          "SFR1",
+          "SFR2",
+          "SFR3",
+          "Average_SFR",
+          "SFR",
+          "ST",
+          "cadre_marks"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "ST",
+            "expression": "SA + min(L, 0.1 * SA)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "SFR1",
+            "expression": "S1 / (F1 - FF1)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "SFR2",
+            "expression": "S2 / (F2 - FF2)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "SFR3",
+            "expression": "S3 / (F3 - FF3)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "SFR",
+            "expression": "S / (F - FF)",
+            "brackets": []
+          },
+          {
+            "target_symbol": "Average_SFR",
+            "expression": "(SFR1 + SFR2 + SFR3) / 3",
+            "brackets": []
+          },
+          {
+            "target_symbol": "cadre_marks",
+            "expression": "30.0 if avg_sfr < 15 else 26.0 if avg_sfr < 17 else 22.0 if avg_sfr < 19 else 18.0 if avg_sfr < 21 else 14.0 if avg_sfr < 23 else 10.0 if avg_sfr < 25 else 0.0",
+            "brackets": [
+              {
+                "label": "< 15",
+                "condition": "avg_sfr < 15",
+                "score": 30.0
+              },
+              {
+                "label": "< 17",
+                "condition": "avg_sfr < 17",
+                "score": 26.0
+              },
+              {
+                "label": "< 19",
+                "condition": "avg_sfr < 19",
+                "score": 22.0
+              },
+              {
+                "label": "< 21",
+                "condition": "avg_sfr < 21",
+                "score": 18.0
+              },
+              {
+                "label": "< 23",
+                "condition": "avg_sfr < 23",
+                "score": 14.0
+              },
+              {
+                "label": "< 25",
+                "condition": "avg_sfr < 25",
+                "score": 10.0
+              },
+              {
+                "label": "> 25",
+                "condition": "avg_sfr > 25",
+                "score": 0.0
+              }
+            ]
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "Table 5.1.1 Case 2",
+            "formula_target": "ST",
+            "inputs": {
+              "SA": 120,
+              "L": 12
+            },
+            "expected_output": 132.0,
+            "computed_output": 132.0,
+            "passed": true
+          },
+          {
+            "label": "Table 5.1.1 Case 7 capped",
+            "formula_target": "ST",
+            "inputs": {
+              "SA": 120,
+              "L": 44
+            },
+            "expected_output": 132.0,
+            "computed_output": 132.0,
+            "passed": true
+          },
+          {
+            "label": "SFR1 CSE example",
+            "formula_target": "SFR1",
+            "inputs": {
+              "S1": 2357,
+              "F1": 120,
+              "FF1": 0
+            },
+            "expected_output": 19.64,
+            "computed_output": 19.641666666666666,
+            "passed": true
+          },
+          {
+            "label": "Average SFR CSE example",
+            "formula_target": "Average_SFR",
+            "inputs": {
+              "SFR1": 19.64,
+              "SFR2": 18.91,
+              "SFR3": 18.46
+            },
+            "expected_output": 19.0,
+            "computed_output": 19.003333333333334,
+            "passed": true
+          },
+          {
+            "label": "Marks for Average SFR 19.00",
+            "formula_target": "cadre_marks",
+            "inputs": {
+              "avg_sfr": 19.0
+            },
+            "expected_output": 18.0,
+            "computed_output": 18.0,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "5.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 32
+              },
+              "result_summary": "Detected 1 table candidate(s) on page 32:\n[{\"detector\": \"pymupdf\", \"bbox\": [56.3, 557.2, 555.7, 704.2], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"\", \"Student\", \"\", \"\", \"CAY\", \"\", \"\", \"CAYm1\", \"\", \"\", \"CAYm2\", \"\"], [\"UG . B 1\"",
+              "duration_ms": 2.21,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 31
+              },
+              "result_summary": "Rendered PNG crop of page 31 (bbox=full_page, 376528 bytes). Inspect visually.",
+              "duration_ms": 623.25,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "30.0 if avg_sfr < 15 else 26.0 if avg_sfr < 17 else 22.0 if avg_sfr < 19 else 18.0 if avg_sfr < 21 else 14.0 if avg_sfr < 23 else 10.0 if avg_sfr < 25 else 0.0",
+                "inputs": {
+                  "avg_sfr": 19.0
+                },
+                "expected_output": 18.0
+              },
+              "result_summary": "PASS: computed=18.0, expected=18.0 for expr='30.0 if avg_sfr < 15 else 26.0 if avg_sfr < 17 else 22.0 if avg_sfr < 19 else 18.0 if avg_sfr < 21 else 14.0 if avg_sfr < 23 else 10.0 if avg_sfr < 25 else 0.0'",
+              "duration_ms": 0.74,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 30.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Calculate Student-Faculty Ratio at Department level for all UG and PG engineering programs including allied departments/clusters over CAY, CAYm1, CAYm2, excluding first-year-only faculty and supernumerary students, and award marks proportionally for average SFR 15-25.",
+                    "expected_evidence_artifacts": [
+                      "Department program-wise sanctioned intake (SA) records",
+                      "Actual admitted students records for UG 2nd/3rd/4th years and PG 1st/2nd years including lateral entry / leftover seats",
+                      "Faculty strength records (regular/contractual full-time) for Department and allied departments, with first-year 100% teaching load identification",
+                      "Table No. 5.1.2 completed for CAY, CAYm1, CAYm2"
+                    ],
+                    "mandatory_dimensions": [
+                      "UG program-wise B (2nd year), C (3rd year), D (4th year) student counts",
+                      "PG program-wise A (1st year), B (2nd year) student counts",
+                      "DS, AS, S totals and DF, AF, F totals",
+                      "FF first-year 100% load faculty exclusion",
+                      "SFR1, SFR2, SFR3 and Average SFR for 3 years",
+                      "Lateral entry / leftover seats capped at 10% of SA"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "Exclude supernumerary quota (SNQ, EWS, etc.) students from SFR",
+                      "Exclude faculty with 100% teaching load in first-year courses from denominator (F-FF)",
+                      "Exclude MCA, BCA and other non-engineering programs' students and faculty from Table No. 5.1.2",
+                      "Lateral entry including leftover seats (L) limited to 10% of SA; ST = SA+L capped at 110% of SA",
+                      "Include allied department programs/clusters in Department-level SFR"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "5.1.2",
+                      "caption": "Table No. 5.1.2: Student-faculty ratio",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        31,
+                        32
+                      ],
+                      "bbox": [
+                        56.3,
+                        557.2,
+                        555.7,
+                        704.2
+                      ],
+                      "header_rows": [
+                        [
+                          "Year",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        "UG1. B",
+                        "UG1. C",
+                        "UG1. D",
+                        "UG1",
+                        "...",
+                        "UGn. B",
+                        "UGn. C",
+                        "UGn. D",
+                        "UGn",
+                        "PG1. A",
+                        "PG1. B",
+                        "PG1",
+                        ".....",
+                        "PGm. A",
+                        "PGm. B",
+                        "PGm",
+                        "DS=Total no. of students in all UG and PG programs in the Department",
+                        "AS=Total no. of students of all UG and PG programs in allied departments",
+                        "S=Total no. of students in the Department (DS) and allied departments (AS)",
+                        "DF=Total no. of faculty members in the Department",
+                        "AF=Total no. of faculty members in the allied Departments",
+                        "F=Total no. of faculty members in the Department (DF) and allied Departments (AF)",
+                        "FF=The faculty members in F who have a 100% teaching load in the first-year courses",
+                        "Student Faculty Ratio (SFR)=S/(F-FF)",
+                        "Average SFR for 3 years"
+                      ],
+                      "footer_rows": [
+                        "Average SFR for 3 years"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "UG programs UG1..UGn and PG programs PG1..PGm including allied departments/clusters",
+                        "repeat_table_instances_for": "each UG and PG program"
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Example for Table No. 5.1.1: Calculation of no. of students admitted via lateral entry or left-over seats",
+                      "kind": "calculation_sample",
+                      "sample_text": "SA=120: Case1 L=0 ST=120; Case2 L=12 ST=132; Case3 L=6 ST=126; Case4 SA=60+60 leftover ST=120; Case7 L=44* capped ST=132 (120+12). ST cannot exceed 110% of SA.",
+                      "source_pages": [
+                        30,
+                        31
+                      ]
+                    },
+                    {
+                      "label": "Example 1: Computer Science and Engineering Department (Cluster Programs) - Table No. 5.1.2",
+                      "kind": "table_sample",
+                      "sample_text": "6 UG programs (UG1 CSE, UG2 CSE-AI, UG3 CSE-AI&ML, UG4 CSE-Cyber Security, UG5 CSE-Data Science, UG6 IT allied) + PG1 CSE. CAY: S1=2357, F1=120, FF1=0, SFR1=19.64; CAYm1: S2=2345, F2=124, SFR2=18.91; CAYm2: S3=2307, F3=125, SFR3=18.46; Average SFR=19.00",
+                      "source_pages": [
+                        32,
+                        33
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "SFR1",
+                      "SFR2",
+                      "SFR3",
+                      "Average_SFR",
+                      "SFR",
+                      "ST",
+                      "cadre_marks"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "ST",
+                        "expression": "SA + min(L, 0.1 * SA)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "SFR1",
+                        "expression": "S1 / (F1 - FF1)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "SFR2",
+                        "expression": "S2 / (F2 - FF2)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "SFR3",
+                        "expression": "S3 / (F3 - FF3)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "SFR",
+                        "expression": "S / (F - FF)",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Average_SFR",
+                        "expression": "(SFR1 + SFR2 + SFR3) / 3",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "cadre_marks",
+                        "expression": "30.0 if avg_sfr < 15 else 26.0 if avg_sfr < 17 else 22.0 if avg_sfr < 19 else 18.0 if avg_sfr < 21 else 14.0 if avg_sfr < 23 else 10.0 if avg_sfr < 25 else 0.0",
+                        "brackets": [
+                          {
+                            "label": "< 15",
+                            "condition": "avg_sfr < 15",
+                            "score": 30.0
+                          },
+                          {
+                            "label": "< 17",
+                            "condition": "avg_sfr < 17",
+                            "score": 26.0
+                          },
+                          {
+                            "label": "< 19",
+                            "condition": "avg_sfr < 19",
+                            "score": 22.0
+                          },
+                          {
+                            "label": "< 21",
+                            "condition": "avg_sfr < 21",
+                            "score": 18.0
+                          },
+                          {
+                            "label": "< 23",
+                            "condition": "avg_sfr < 23",
+                            "score": 14.0
+                          },
+                          {
+                            "label": "< 25",
+                            "condition": "avg_sfr < 25",
+                            "score": 10.0
+                          },
+                          {
+                            "label": "> 25",
+                            "condition": "avg_sfr > 25",
+                            "score": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "Table 5.1.1 Case 2",
+                        "formula_target": "ST",
+                        "inputs": {
+                          "SA": 120,
+                          "L": 12
+                        },
+                        "expected_output": 132.0
+                      },
+                      {
+                        "label": "Table 5.1.1 Case 7 capped",
+                        "formula_target": "ST",
+                        "inputs": {
+                          "SA": 120,
+                          "L": 44
+                        },
+                        "expected_output": 132.0
+                      },
+                      {
+                        "label": "SFR1 CSE example",
+                        "formula_target": "SFR1",
+                        "inputs": {
+                          "S1": 2357,
+                          "F1": 120,
+                          "FF1": 0
+                        },
+                        "expected_output": 19.64
+                      },
+                      {
+                        "label": "Average SFR CSE example",
+                        "formula_target": "Average_SFR",
+                        "inputs": {
+                          "SFR1": 19.64,
+                          "SFR2": 18.91,
+                          "SFR3": 18.46
+                        },
+                        "expected_output": 19.0
+                      },
+                      {
+                        "label": "Marks for Average SFR 19.00",
+                        "formula_target": "cadre_marks",
+                        "inputs": {
+                          "avg_sfr": 19.0
+                        },
+                        "expected_output": 18.0
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 58003.27,
+          "prompt_tokens": 30374,
+          "completion_tokens": 3181
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 30374,
+      "total_completion_tokens": 3181,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

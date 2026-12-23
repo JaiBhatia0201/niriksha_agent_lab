@@ -1,0 +1,537 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4.1",
+      "parent_code": "4",
+      "title": "Enrolment Ratio in the First Year",
+      "scope": "PROGRAM",
+      "marks": 20.0,
+      "source_pages": [
+        23
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Measure first-year enrolment ratio averaged over CAY, CAYm1 and CAYm2 against sanctioned intake, including supernumerary admissions and net migration.",
+        "expected_evidence_artifacts": [
+          "AICTE/competent authority sanctioned intake letter for the program for CAY, CAYm1 and CAYm2",
+          "First-year admission register / admission list showing total admitted students per year",
+          "Migration records showing students migrated out to other programs/institutions and migrated in to this program",
+          "Supernumerary quota admission list for first year"
+        ],
+        "mandatory_dimensions": [
+          "Sanctioned intake N per year",
+          "Net admitted N1 after migration out/in per year",
+          "Supernumerary admissions N4 per year",
+          "Enrolment Ratio ER=(N1+N4)/N per year",
+          "Average ER over 3 years"
+        ],
+        "entity_grain": "PROGRAM",
+        "required_time_window": "CAY, CAYm1, CAYm2",
+        "scope_and_exclusion_rules": [
+          "Only first-year enrolment counts",
+          "Students migrated out are subtracted and migrated in are added in N1",
+          "Supernumerary quota admissions are counted separately in N4, not in N1"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4.1.1",
+          "caption": "Table No.4.1.1: Student enrolment ratio in the 1st year.",
+          "archetype": "fixed_variable_matrix",
+          "page_span": [
+            23
+          ],
+          "bbox": [
+            72.4,
+            131.2,
+            539.7,
+            292.8
+          ],
+          "header_rows": [
+            [
+              "Item (Students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2))",
+              "CAY",
+              "CAYm1",
+              "CAYm2"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item (Students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2))",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "CAY",
+              "data_type": "float"
+            },
+            {
+              "index": 2,
+              "label": "CAYm1",
+              "data_type": "float"
+            },
+            {
+              "index": 3,
+              "label": "CAYm2",
+              "data_type": "float"
+            }
+          ],
+          "fixed_rows": [
+            "N= Sanctioned intake of the program in the 1st year (as per AICTE/Competent authority)",
+            "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/institutions plus no. of students, who migrated to this program",
+            "N4= Total no. of students admitted in the 1st year via all supernumerary quotas",
+            "Enrolment Ratio (ER)= (N1+N4)/N"
+          ],
+          "footer_rows": [
+            "Average ER= (ER_1+ ER_2+ ER_3)/3"
+          ],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "PROGRAM"
+          }
+        },
+        {
+          "table_id": "4.1.2",
+          "caption": "Table No. 4.1.2: The marks distribution for enrolment ratio in the 1st year.",
+          "archetype": "banded_repeating_table",
+          "page_span": [
+            23
+          ],
+          "bbox": [
+            72.4,
+            512.4,
+            539.7,
+            711.9
+          ],
+          "header_rows": [
+            [
+              "Item (Students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2))",
+              "Marks"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Item (Students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2))",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Marks",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [
+            ">= 90% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+            ">= 80% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+            ">= 70% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+            ">= 60% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+            ">= 50% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+            ">= 40% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)"
+          ],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [
+        {
+          "label": "Example for Table No.4.1.1: Student enrolment ratio in the 1st year.",
+          "kind": "table_sample",
+          "sample_text": "CAY 2023-24: N=120, N1=120, N4=00, ER=100; CAYm1 2022-23: N=120, N1=120, N4=01, ER=100.83; CAYm2 2021-22: N=120, N1=116, N4=00, ER=96.67; Average ER=99.17%",
+          "source_pages": [
+            23
+          ]
+        }
+      ],
+      "math": {
+        "exports_variables": [
+          "ER",
+          "Average_ER",
+          "ER_Points"
+        ],
+        "imports_variables": [],
+        "formulas": [
+          {
+            "target_symbol": "ER",
+            "expression": "((N1 + N4) / N) * 100",
+            "brackets": []
+          },
+          {
+            "target_symbol": "Average_ER",
+            "expression": "(ER_1 + ER_2 + ER_3) / 3",
+            "brackets": []
+          },
+          {
+            "target_symbol": "ER_Points",
+            "expression": "20 * (Average_ER / 100)",
+            "brackets": [
+              {
+                "label": ">= 90%",
+                "condition": "Average_ER >= 90",
+                "score": 20.0
+              },
+              {
+                "label": ">= 80%",
+                "condition": "Average_ER >= 80",
+                "score": 17.0
+              },
+              {
+                "label": ">= 70%",
+                "condition": "Average_ER >= 70",
+                "score": 14.0
+              },
+              {
+                "label": ">= 60%",
+                "condition": "Average_ER >= 60",
+                "score": 11.0
+              },
+              {
+                "label": ">= 50%",
+                "condition": "Average_ER >= 50",
+                "score": 8.0
+              },
+              {
+                "label": ">= 40%",
+                "condition": "Average_ER >= 40",
+                "score": 5.0
+              }
+            ]
+          }
+        ],
+        "worked_example_tests": [
+          {
+            "label": "CAYm1 ER",
+            "formula_target": "ER",
+            "inputs": {
+              "N1": 120,
+              "N4": 1,
+              "N": 120
+            },
+            "expected_output": 100.83,
+            "computed_output": 100.83333333333333,
+            "passed": true
+          },
+          {
+            "label": "Average ER",
+            "formula_target": "Average_ER",
+            "inputs": {
+              "ER_1": 100,
+              "ER_2": 100.83,
+              "ER_3": 96.67
+            },
+            "expected_output": 99.17,
+            "computed_output": 99.16666666666667,
+            "passed": true
+          },
+          {
+            "label": "ER Points",
+            "formula_target": "ER_Points",
+            "inputs": {
+              "Average_ER": 99.17
+            },
+            "expected_output": 19.834,
+            "computed_output": 19.834,
+            "passed": true
+          }
+        ]
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 23
+              },
+              "result_summary": "Detected 6 table candidate(s) on page 23:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 131.2, 539.7, 292.8], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"\", \"Item (Students enrolled in the First Year on average\", \"\", \"\", \"CAY\", \"\", \"",
+              "duration_ms": 5.23,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "20 * (Average_ER / 100)",
+                "inputs": {
+                  "Average_ER": 99.17
+                },
+                "expected_output": 19.834
+              },
+              "result_summary": "PASS: computed=19.834, expected=19.834 for expr='20 * (Average_ER / 100)'",
+              "duration_ms": 0.29,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "test_formula_python",
+              "arguments": {
+                "expression": "((N1 + N4) / N) * 100",
+                "inputs": {
+                  "N1": 120,
+                  "N4": 1,
+                  "N": 120
+                },
+                "expected_output": 100.83
+              },
+              "result_summary": "PASS: computed=100.83333333333333, expected=100.83 for expr='((N1 + N4) / N) * 100'",
+              "duration_ms": 1.15,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 20.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Measure first-year enrolment ratio averaged over CAY, CAYm1 and CAYm2 against sanctioned intake, including supernumerary admissions and net migration.",
+                    "expected_evidence_artifacts": [
+                      "AICTE/competent authority sanctioned intake letter for the program for CAY, CAYm1 and CAYm2",
+                      "First-year admission register / admission list showing total admitted students per year",
+                      "Migration records showing students migrated out to other programs/institutions and migrated in to this program",
+                      "Supernumerary quota admission list for first year"
+                    ],
+                    "mandatory_dimensions": [
+                      "Sanctioned intake N per year",
+                      "Net admitted N1 after migration out/in per year",
+                      "Supernumerary admissions N4 per year",
+                      "Enrolment Ratio ER=(N1+N4)/N per year",
+                      "Average ER over 3 years"
+                    ],
+                    "entity_grain": "PROGRAM",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "Only first-year enrolment counts",
+                      "Students migrated out are subtracted and migrated in are added in N1",
+                      "Supernumerary quota admissions are counted separately in N4, not in N1"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4.1.1",
+                      "caption": "Table No.4.1.1: Student enrolment ratio in the 1st year.",
+                      "archetype": "fixed_variable_matrix",
+                      "page_span": [
+                        23
+                      ],
+                      "bbox": [
+                        72.4,
+                        131.2,
+                        539.7,
+                        292.8
+                      ],
+                      "header_rows": [
+                        [
+                          "Item (Students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2))",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm2"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "float",
+                        "float",
+                        "float"
+                      ],
+                      "fixed_rows": [
+                        "N= Sanctioned intake of the program in the 1st year (as per AICTE/Competent authority)",
+                        "N1= Total no. of students admitted in the 1st year minus the no. of students, who migrated to other programs/institutions plus no. of students, who migrated to this program",
+                        "N4= Total no. of students admitted in the 1st year via all supernumerary quotas",
+                        "Enrolment Ratio (ER)= (N1+N4)/N"
+                      ],
+                      "footer_rows": [
+                        "Average ER= (ER_1+ ER_2+ ER_3)/3"
+                      ],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "PROGRAM"
+                      }
+                    },
+                    {
+                      "table_id": "4.1.2",
+                      "caption": "Table No. 4.1.2: The marks distribution for enrolment ratio in the 1st year.",
+                      "archetype": "banded_repeating_table",
+                      "page_span": [
+                        23
+                      ],
+                      "bbox": [
+                        72.4,
+                        512.4,
+                        539.7,
+                        711.9
+                      ],
+                      "header_rows": [
+                        [
+                          "Item (Students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2))",
+                          "Marks"
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "int"
+                      ],
+                      "fixed_rows": [
+                        ">= 90% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+                        ">= 80% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+                        ">= 70% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+                        ">= 60% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+                        ">= 50% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)",
+                        ">= 40% students enrolled in the First Year on average over 3 academic years (CAY, CAYm1 and CAYm2)"
+                      ],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [
+                    {
+                      "label": "Example for Table No.4.1.1: Student enrolment ratio in the 1st year.",
+                      "kind": "table_sample",
+                      "sample_text": "CAY 2023-24: N=120, N1=120, N4=00, ER=100; CAYm1 2022-23: N=120, N1=120, N4=01, ER=100.83; CAYm2 2021-22: N=120, N1=116, N4=00, ER=96.67; Average ER=99.17%",
+                      "source_pages": [
+                        23
+                      ]
+                    }
+                  ],
+                  "math": {
+                    "exports_variables": [
+                      "ER",
+                      "Average_ER",
+                      "ER_Points"
+                    ],
+                    "imports_variables": [],
+                    "formulas": [
+                      {
+                        "target_symbol": "ER",
+                        "expression": "((N1 + N4) / N) * 100",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "Average_ER",
+                        "expression": "(ER_1 + ER_2 + ER_3) / 3",
+                        "brackets": []
+                      },
+                      {
+                        "target_symbol": "ER_Points",
+                        "expression": "20 * (Average_ER / 100)",
+                        "brackets": [
+                          {
+                            "label": ">= 90%",
+                            "condition": "Average_ER >= 90",
+                            "score": 20.0
+                          },
+                          {
+                            "label": ">= 80%",
+                            "condition": "Average_ER >= 80",
+                            "score": 17.0
+                          },
+                          {
+                            "label": ">= 70%",
+                            "condition": "Average_ER >= 70",
+                            "score": 14.0
+                          },
+                          {
+                            "label": ">= 60%",
+                            "condition": "Average_ER >= 60",
+                            "score": 11.0
+                          },
+                          {
+                            "label": ">= 50%",
+                            "condition": "Average_ER >= 50",
+                            "score": 8.0
+                          },
+                          {
+                            "label": ">= 40%",
+                            "condition": "Average_ER >= 40",
+                            "score": 5.0
+                          }
+                        ]
+                      }
+                    ],
+                    "worked_example_tests": [
+                      {
+                        "label": "CAYm1 ER",
+                        "formula_target": "ER",
+                        "inputs": {
+                          "N1": 120,
+                          "N4": 1,
+                          "N": 120
+                        },
+                        "expected_output": 100.83
+                      },
+                      {
+                        "label": "Average ER",
+                        "formula_target": "Average_ER",
+                        "inputs": {
+                          "ER_1": 100,
+                          "ER_2": 100.83,
+                          "ER_3": 96.67
+                        },
+                        "expected_output": 99.17
+                      },
+                      {
+                        "label": "ER Points",
+                        "formula_target": "ER_Points",
+                        "inputs": {
+                          "Average_ER": 99.17
+                        },
+                        "expected_output": 19.834
+                      }
+                    ]
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.01,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 34325.65,
+          "prompt_tokens": 21620,
+          "completion_tokens": 2835
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 21620,
+      "total_completion_tokens": 2835,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

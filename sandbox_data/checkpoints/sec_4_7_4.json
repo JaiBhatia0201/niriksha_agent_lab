@@ -1,0 +1,252 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "4.7.4",
+      "parent_code": "4.7",
+      "title": "Student Publications",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        28
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of student publications in journals, conferences, etc., for the past 3 years.",
+        "expected_evidence_artifacts": [
+          "Student publication list with student name and semester",
+          "Publisher details for each publication",
+          "Journal/conference name with volume and issue number",
+          "Award details if any"
+        ],
+        "mandatory_dimensions": [
+          "Name of the Student & Semester",
+          "Name of the Publisher",
+          "Name of the Journal/Conference, etc.",
+          "Volume No. & Issue No.",
+          "Name of the Award if any"
+        ],
+        "entity_grain": "STUDENT_BATCH",
+        "required_time_window": "CAYm1, CAYm2, CAYm3",
+        "scope_and_exclusion_rules": [
+          "Only student publications in journals, conferences, etc. for the past 3 years (CAYm1-CAYm3)"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "4.7.4.1",
+          "caption": "Table No. 4.7.4.1: List of student publications.",
+          "archetype": "banded_repeating_table",
+          "page_span": [
+            28
+          ],
+          "bbox": [
+            72.3,
+            456.9,
+            539.8,
+            700.0
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Student & Semester",
+              "Name of the Publisher",
+              "Name of the Journal/ Conference, etc.",
+              "Volume No. & Issue No.",
+              "Name of the Award if any"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Student & Semester",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Name of the Publisher",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Name of the Journal/ Conference, etc.",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Volume No. & Issue No.",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Name of the Award if any",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+            "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "4.7.4",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 28
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 28:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.3, 162.8, 539.8, 388.3], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"\", \"\", \"Name of the\", \"\", \"Name of the Editor\", \"\", \"Name of the\", \"\", ",
+              "duration_ms": 1.64,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 28,
+                "bbox": [
+                  60.0,
+                  430.0,
+                  550.0,
+                  710.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 28 (bbox=[60.0, 430.0, 550.0, 710.0], 43226 bytes). Inspect visually.",
+              "duration_ms": 183.54,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of student publications in journals, conferences, etc., for the past 3 years.",
+                    "expected_evidence_artifacts": [
+                      "Student publication list with student name and semester",
+                      "Publisher details for each publication",
+                      "Journal/conference name with volume and issue number",
+                      "Award details if any"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the Student & Semester",
+                      "Name of the Publisher",
+                      "Name of the Journal/Conference, etc.",
+                      "Volume No. & Issue No.",
+                      "Name of the Award if any"
+                    ],
+                    "entity_grain": "STUDENT_BATCH",
+                    "required_time_window": "CAYm1, CAYm2, CAYm3",
+                    "scope_and_exclusion_rules": [
+                      "Only student publications in journals, conferences, etc. for the past 3 years (CAYm1-CAYm3)"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "4.7.4.1",
+                      "caption": "Table No. 4.7.4.1: List of student publications.",
+                      "archetype": "banded_repeating_table",
+                      "page_span": [
+                        28
+                      ],
+                      "bbox": [
+                        72.3,
+                        456.9,
+                        539.8,
+                        700.0
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Student & Semester",
+                          "Name of the Publisher",
+                          "Name of the Journal/ Conference, etc.",
+                          "Volume No. & Issue No.",
+                          "Name of the Award if any"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": "CAYm1, CAYm2, CAYm3",
+                        "repeat_table_instances_for": "CAYm1, CAYm2, CAYm3"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 21592.53,
+          "prompt_tokens": 13058,
+          "completion_tokens": 936
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 13058,
+      "total_completion_tokens": 936,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

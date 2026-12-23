@@ -1,0 +1,436 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "A.9",
+      "parent_code": "PART_A",
+      "title": "Total Number of Faculty Members in Various Departments",
+      "scope": "DEPARTMENT",
+      "marks": null,
+      "source_pages": [
+        6
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Report total number of faculty members by designation (Professor, Associate Professor, Assistant Professor) for each department (UG and PG) for CAY, CAYm1 and CAYm2, counting regular and eligible contractual full-time faculty.",
+        "expected_evidence_artifacts": [
+          "Department-wise faculty strength sheet / HR faculty list by designation for CAY, CAYm1 and CAYm2",
+          "Faculty appointment orders and AICTE qualification/experience records",
+          "Teaching/practical load records showing departmental teaching load",
+          "Selection process records for contractual faculty"
+        ],
+        "mandatory_dimensions": [
+          "S. N.",
+          "Name of the Department",
+          "No. of Professors",
+          "No. of Associate Professors",
+          "No. of Assistant Professors",
+          "Total faculty members",
+          "Counts for each of CAY, CAYm1 and CAYm2"
+        ],
+        "entity_grain": "DEPARTMENT",
+        "required_time_window": "CAY, CAYm1, CAYm2",
+        "scope_and_exclusion_rules": [
+          "All faculty whether regular or contractual (except part-time or hourly based) will be considered",
+          "Contractual faculty must have taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis",
+          "Contractual faculty shall have AICTE prescribed qualifications and experience and go through appropriate selection process",
+          "Faculty members in the Department who do not have teaching, or practical loads, will not be counted",
+          "Director/Principal/Dean/other academic/administrative posts who has teaching/practical load in the Department will be counted",
+          "Visiting faculty/adjunct faculty, who are working on hourly based faculty will not be counted"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "A9",
+          "caption": "Table No. A9: No. of faculty members in various departments.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            6
+          ],
+          "bbox": [
+            24.0,
+            83.6,
+            588.0,
+            339.0
+          ],
+          "header_rows": [
+            [
+              "S. N.",
+              "Name of the Department",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)",
+              "Number of faculty members in the Department (UG and PG)"
+            ],
+            [
+              "S. N.",
+              "Name of the Department",
+              "CAY",
+              "CAY",
+              "CAY",
+              "CAY",
+              "CAYm1",
+              "CAYm1",
+              "CAYm1",
+              "CAYm1",
+              "CAYm2",
+              "CAYm2",
+              "CAYm2",
+              "CAYm2"
+            ],
+            [
+              "S. N.",
+              "Name of the Department",
+              "No. of Professors",
+              "No. of Associate Professors",
+              "No. of Assistant Professors",
+              "Total faculty members",
+              "No. of Professors",
+              "No. of Associate Professors",
+              "No. of Assistant Professors",
+              "Total faculty members",
+              "No. of Professors",
+              "No. of Associate Professors",
+              "No. of Assistant Professors",
+              "Total faculty members"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S. N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Department",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Number of faculty members in the Department (UG and PG) - CAY - No. of Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 3,
+              "label": "Number of faculty members in the Department (UG and PG) - CAY - No. of Associate Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 4,
+              "label": "Number of faculty members in the Department (UG and PG) - CAY - No. of Assistant Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 5,
+              "label": "Number of faculty members in the Department (UG and PG) - CAY - Total faculty members",
+              "data_type": "int"
+            },
+            {
+              "index": 6,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm1 - No. of Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 7,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm1 - No. of Associate Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 8,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm1 - No. of Assistant Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 9,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm1 - Total faculty members",
+              "data_type": "int"
+            },
+            {
+              "index": 10,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm2 - No. of Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 11,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm2 - No. of Associate Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 12,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm2 - No. of Assistant Professors",
+              "data_type": "int"
+            },
+            {
+              "index": 13,
+              "label": "Number of faculty members in the Department (UG and PG) - CAYm2 - Total faculty members",
+              "data_type": "int"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "Department"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [
+      {
+        "rule_code": "PQ_A9_CONTRACTUAL_FACULTY",
+        "title": "Contractual faculty counted only after 2 consecutive full-time semesters",
+        "category": "FACULTY",
+        "mandatory": true,
+        "linked_variables": [],
+        "pass_expression": "consecutive_semesters >= 2 and full_time == True",
+        "gap_expression": null,
+        "applicability_condition": "Contractual faculty appointed with any terminology whatsoever",
+        "provenance": {
+          "pdf_filename": "2-SAR-UG-EG-T1_1 August 2024_revised_Format_20240801144723 (3)_0450.pdf",
+          "page_number": 6,
+          "verbatim_quote": "taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered"
+        },
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "trace": {
+      "section_code": "A.9",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 6
+              },
+              "result_summary": "Detected 1 table candidate(s) on page 6:\n[{\"detector\": \"caption_region\", \"bbox\": [24.0, 83.6, 588.0, 339.0], \"caption\": \"Table No. A9: No. of faculty members in various departments.\", \"is_example\": false, \"rows_preview\": []}]",
+              "duration_ms": 3.32,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 6,
+                "bbox": [
+                  24.0,
+                  83.6,
+                  588.0,
+                  339.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 6 (bbox=[24.0, 83.6, 588.0, 339.0], 222387 bytes). Inspect visually.",
+              "duration_ms": 231.98,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "verify_verbatim_quote",
+              "arguments": {
+                "page_number": 6,
+                "quote": "taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered"
+              },
+              "result_summary": "VERIFIED on page 6",
+              "duration_ms": 5.11,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 4,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Report total number of faculty members by designation (Professor, Associate Professor, Assistant Professor) for each department (UG and PG) for CAY, CAYm1 and CAYm2, counting regular and eligible contractual full-time faculty.",
+                    "expected_evidence_artifacts": [
+                      "Department-wise faculty strength sheet / HR faculty list by designation for CAY, CAYm1 and CAYm2",
+                      "Faculty appointment orders and AICTE qualification/experience records",
+                      "Teaching/practical load records showing departmental teaching load",
+                      "Selection process records for contractual faculty"
+                    ],
+                    "mandatory_dimensions": [
+                      "S. N.",
+                      "Name of the Department",
+                      "No. of Professors",
+                      "No. of Associate Professors",
+                      "No. of Assistant Professors",
+                      "Total faculty members",
+                      "Counts for each of CAY, CAYm1 and CAYm2"
+                    ],
+                    "entity_grain": "DEPARTMENT",
+                    "required_time_window": "CAY, CAYm1, CAYm2",
+                    "scope_and_exclusion_rules": [
+                      "All faculty whether regular or contractual (except part-time or hourly based) will be considered",
+                      "Contractual faculty must have taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis",
+                      "Contractual faculty shall have AICTE prescribed qualifications and experience and go through appropriate selection process",
+                      "Faculty members in the Department who do not have teaching, or practical loads, will not be counted",
+                      "Director/Principal/Dean/other academic/administrative posts who has teaching/practical load in the Department will be counted",
+                      "Visiting faculty/adjunct faculty, who are working on hourly based faculty will not be counted"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "A9",
+                      "caption": "Table No. A9: No. of faculty members in various departments.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        6
+                      ],
+                      "bbox": [
+                        24.0,
+                        83.6,
+                        588.0,
+                        339.0
+                      ],
+                      "header_rows": [
+                        [
+                          "S. N.",
+                          "Name of the Department",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)",
+                          "Number of faculty members in the Department (UG and PG)"
+                        ],
+                        [
+                          "S. N.",
+                          "Name of the Department",
+                          "CAY",
+                          "CAY",
+                          "CAY",
+                          "CAY",
+                          "CAYm1",
+                          "CAYm1",
+                          "CAYm1",
+                          "CAYm1",
+                          "CAYm2",
+                          "CAYm2",
+                          "CAYm2",
+                          "CAYm2"
+                        ],
+                        [
+                          "S. N.",
+                          "Name of the Department",
+                          "No. of Professors",
+                          "No. of Associate Professors",
+                          "No. of Assistant Professors",
+                          "Total faculty members",
+                          "No. of Professors",
+                          "No. of Associate Professors",
+                          "No. of Assistant Professors",
+                          "Total faculty members",
+                          "No. of Professors",
+                          "No. of Associate Professors",
+                          "No. of Assistant Professors",
+                          "Total faculty members"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int",
+                        "int"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "Department"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": [
+                  {
+                    "rule_code": "PQ_A9_CONTRACTUAL_FACULTY",
+                    "title": "Contractual faculty counted only after 2 consecutive full-time semesters",
+                    "category": "FACULTY",
+                    "mandatory": true,
+                    "linked_variables": [],
+                    "pass_expression": "consecutive_semesters >= 2 and full_time == True",
+                    "gap_expression": null,
+                    "applicability_condition": "Contractual faculty appointed with any terminology whatsoever",
+                    "page_number": 6,
+                    "verbatim_quote": "taught for 2 consecutive semesters with or without break between the 2 semesters in corresponding academic year on full-time basis shall be considered"
+                  }
+                ]
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 36461.6,
+          "prompt_tokens": 18355,
+          "completion_tokens": 1959
+        }
+      ],
+      "llm_calls_made": 5,
+      "total_prompt_tokens": 18355,
+      "total_completion_tokens": 1959,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

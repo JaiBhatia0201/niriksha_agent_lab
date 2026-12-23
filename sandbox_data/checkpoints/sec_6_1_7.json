@@ -1,0 +1,252 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "6.1.7",
+      "parent_code": "6.1",
+      "title": "Faculty Internship/Training/Collaboration with Industry",
+      "scope": "INSTITUTION",
+      "marks": 10.0,
+      "source_pages": [
+        42
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of faculty members who have undergone internships or training in industry and research organizations, or who are actively collaborating with industry, and report outcomes for the assessment period.",
+        "expected_evidence_artifacts": [
+          "Faculty internship/training/collaboration details table (Table No. 6.1.7.1) listing each faculty member, internship/training/collaboration, company and place, and duration",
+          "Internship/training certificates or collaboration agreements / MoUs with industry and research organizations",
+          "Evidence of outcomes: programs organized for students and faculty, working models and prototypes developed, joint research papers published, funded projects received"
+        ],
+        "mandatory_dimensions": [
+          "Name of the faculty member",
+          "Name of the internship/training/collaboration",
+          "Name of the company and place",
+          "Duration of internship/training/collaboration",
+          "Outcomes of internship/training/collaboration including number of programs organized for students and faculty, development of working models and prototypes, publication of joint research papers, number of funded projects received"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "assessment period (CAY)",
+        "scope_and_exclusion_rules": [
+          "Only faculty members who have undergone internships/training in industry and research organizations, or are actively collaborating with industry, should be listed",
+          "Outcomes must relate to the internship/training/collaboration for the assessment period"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "6.1.7.1",
+          "caption": "Table No. 6.1.7.1: Faculty internship/training/collaboration details.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            42
+          ],
+          "bbox": [
+            72.2,
+            421.3,
+            539.9,
+            528.9
+          ],
+          "header_rows": [
+            [
+              "S.N.",
+              "Name of the Faculty",
+              "Name of the Internship/Training/Collaboration",
+              "Name of the Company & Place",
+              "Duration",
+              "Outcomes of Internship/Training/Collaboration"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S.N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Faculty",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Name of the Internship/Training/Collaboration",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Name of the Company & Place",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Duration",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Outcomes of Internship/Training/Collaboration",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": "FACULTY_MEMBER"
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "6.1.7",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 42
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 42:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.2, 421.3, 539.9, 528.9], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S.N.\", \"\", \"Name of\", \"\", \"\", \"Name of the\", \"\", \"\", \"Name of the\", \"\", \"Durati",
+              "duration_ms": 3.36,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 42,
+                "bbox": [
+                  24.0,
+                  402.7,
+                  588.0,
+                  561.7
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 42 (bbox=[24.0, 402.7, 588.0, 561.7], 130942 bytes). Inspect visually.",
+              "duration_ms": 166.01,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of faculty members who have undergone internships or training in industry and research organizations, or who are actively collaborating with industry, and report outcomes for the assessment period.",
+                    "expected_evidence_artifacts": [
+                      "Faculty internship/training/collaboration details table (Table No. 6.1.7.1) listing each faculty member, internship/training/collaboration, company and place, and duration",
+                      "Internship/training certificates or collaboration agreements / MoUs with industry and research organizations",
+                      "Evidence of outcomes: programs organized for students and faculty, working models and prototypes developed, joint research papers published, funded projects received"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the faculty member",
+                      "Name of the internship/training/collaboration",
+                      "Name of the company and place",
+                      "Duration of internship/training/collaboration",
+                      "Outcomes of internship/training/collaboration including number of programs organized for students and faculty, development of working models and prototypes, publication of joint research papers, number of funded projects received"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "assessment period (CAY)",
+                    "scope_and_exclusion_rules": [
+                      "Only faculty members who have undergone internships/training in industry and research organizations, or are actively collaborating with industry, should be listed",
+                      "Outcomes must relate to the internship/training/collaboration for the assessment period"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "6.1.7.1",
+                      "caption": "Table No. 6.1.7.1: Faculty internship/training/collaboration details.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        42
+                      ],
+                      "bbox": [
+                        72.2,
+                        421.3,
+                        539.9,
+                        528.9
+                      ],
+                      "header_rows": [
+                        [
+                          "S.N.",
+                          "Name of the Faculty",
+                          "Name of the Internship/Training/Collaboration",
+                          "Name of the Company & Place",
+                          "Duration",
+                          "Outcomes of Internship/Training/Collaboration"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": "FACULTY_MEMBER"
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.05,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 19059.14,
+          "prompt_tokens": 12512,
+          "completion_tokens": 957
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 12512,
+      "total_completion_tokens": 957,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

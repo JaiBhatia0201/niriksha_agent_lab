@@ -1,0 +1,122 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "3.1",
+      "parent_code": "3",
+      "title": "Evaluation of Continuous Assessment: Assignments, Unit Tests, Mid-Term,",
+      "scope": "PROGRAM",
+      "marks": 10.0,
+      "source_pages": [
+        15
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Describe the process of evaluation followed during continuous assessment (assignments, unit tests, mid-term, etc.) to maintain quality of assessment, including constructive alignment of questions with COs and hence POs/PSOs.",
+        "expected_evidence_artifacts": [
+          "Course files for evaluation containing continuous assessment records",
+          "Assignment question papers / assignment sheets with CO mapping",
+          "Unit test and mid-term question papers with CO mapping",
+          "Continuous assessment evaluation / marking records and answer scripts"
+        ],
+        "mandatory_dimensions": [
+          "Process of evaluation followed during continuous assessment",
+          "Quality maintenance of assessment",
+          "Constructive alignment of questions with COs",
+          "Alignment of COs with POs/PSOs",
+          "Details kept in course files for evaluation"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Details must be kept in course files for evaluation",
+          "Evidence should cover assignments, unit tests, mid-term and other continuous assessment components"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "3.1",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Describe the process of evaluation followed during continuous assessment (assignments, unit tests, mid-term, etc.) to maintain quality of assessment, including constructive alignment of questions with COs and hence POs/PSOs.",
+                    "expected_evidence_artifacts": [
+                      "Course files for evaluation containing continuous assessment records",
+                      "Assignment question papers / assignment sheets with CO mapping",
+                      "Unit test and mid-term question papers with CO mapping",
+                      "Continuous assessment evaluation / marking records and answer scripts"
+                    ],
+                    "mandatory_dimensions": [
+                      "Process of evaluation followed during continuous assessment",
+                      "Quality maintenance of assessment",
+                      "Constructive alignment of questions with COs",
+                      "Alignment of COs with POs/PSOs",
+                      "Details kept in course files for evaluation"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Details must be kept in course files for evaluation",
+                      "Evidence should cover assignments, unit tests, mid-term and other continuous assessment components"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 5028.36,
+          "prompt_tokens": 2744,
+          "completion_tokens": 365
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2744,
+      "total_completion_tokens": 365,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

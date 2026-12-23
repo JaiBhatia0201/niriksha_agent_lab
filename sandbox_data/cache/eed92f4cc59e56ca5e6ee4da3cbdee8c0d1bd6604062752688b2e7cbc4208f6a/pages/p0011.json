@@ -1,0 +1,643 @@
+{
+  "page_number": 11,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n11 \n \nNATIONAL BOARD OF ACCREDITATION \n1.2.3. Components of Curriculum (05) \n \n(Provide details of Curriculum components for all relevant Years.)  \n \nTable No.1.3.3.1: Program curriculum grouping based on curriculum components. \nCurriculum \nComponent \nCurriculum Content \n(% of total number \nof credits of the \nprogram) \nTotal number of \ncontact hours \nTotal \nnumber \nof \ncredits \nBasic Sciences \nBasic Engineering \nHumanities and Social \nSciences \nProgram Core \nProgram Electives \nOpen Electives \nProject(s) \nInternships/Seminars \nAny \nother \n(Please \nspecify) \nTotal number of Credits:\nAdd more rows, if required \n \n1.2.4. Strategies for Education Reforms (05)  \n \n(A brief explanation of the plans to implement and map activities in curriculum design \nwith multidisciplinary and interdisciplinary programs, the establishment of an \nacademic bank of credits system, APAAR etc.) \n \n1.3.  PO, PSO and their Mapping with Courses (20) \n \n1.3.1. POs and PSOs (05) \n \n(Program Specific Outcomes (PSOs) are defined by the program, with up to 3 PSOs \nspecified.) \n \nList of POs as Defined by NBA in Annexure II. \n \n           List of PSOs (up to 3)   \n \n(Provide details of the PSOs for the program currently seeking accreditation.) \n \n1.3.2. Mapping between the Courses and POs/PSOs (15) \n \n \n \n(Mention the courses relevant to the POs/PSOs.) \n \nTable No.1.3.1: Connection of courses with POs/PSOs. \nPO Number  \nList of Courses \nPO1: \nPO2: \nPON: \nAdd more rows for PSOs \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "1.2.3. Components of Curriculum (05)",
+      "bbox": [
+        72.0,
+        70.0,
+        289.4,
+        82.1
+      ]
+    },
+    {
+      "text": "(Provide details of Curriculum components for all relevant Years.)",
+      "bbox": [
+        108.0,
+        89.6,
+        445.6,
+        101.7
+      ]
+    },
+    {
+      "text": "Table No.1.3.3.1: Program curriculum grouping based on curriculum components.",
+      "bbox": [
+        96.6,
+        109.1,
+        518.9,
+        121.1
+      ]
+    },
+    {
+      "text": "Curriculum",
+      "bbox": [
+        76.7,
+        121.7,
+        141.9,
+        133.7
+      ]
+    },
+    {
+      "text": "Curriculum Content",
+      "bbox": [
+        193.4,
+        121.7,
+        309.2,
+        133.7
+      ]
+    },
+    {
+      "text": "Total number of",
+      "bbox": [
+        310.3,
+        121.7,
+        413.4,
+        133.7
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        414.5,
+        121.7,
+        445.6,
+        133.7
+      ]
+    },
+    {
+      "text": "number",
+      "bbox": [
+        464.0,
+        121.7,
+        510.3,
+        133.7
+      ]
+    },
+    {
+      "text": "of",
+      "bbox": [
+        528.6,
+        121.7,
+        543.0,
+        133.7
+      ]
+    },
+    {
+      "text": "Component",
+      "bbox": [
+        76.7,
+        133.8,
+        143.2,
+        145.8
+      ]
+    },
+    {
+      "text": "(% of total number",
+      "bbox": [
+        193.4,
+        133.8,
+        309.2,
+        145.8
+      ]
+    },
+    {
+      "text": "contact hours",
+      "bbox": [
+        310.3,
+        133.8,
+        389.4,
+        145.8
+      ]
+    },
+    {
+      "text": "credits",
+      "bbox": [
+        414.5,
+        133.8,
+        455.5,
+        145.8
+      ]
+    },
+    {
+      "text": "of credits of the",
+      "bbox": [
+        193.4,
+        146.0,
+        284.3,
+        158.1
+      ]
+    },
+    {
+      "text": "program)",
+      "bbox": [
+        193.6,
+        158.1,
+        249.7,
+        170.2
+      ]
+    },
+    {
+      "text": "Basic Sciences",
+      "bbox": [
+        76.7,
+        173.9,
+        152.1,
+        185.9
+      ]
+    },
+    {
+      "text": "Basic Engineering",
+      "bbox": [
+        76.7,
+        191.9,
+        167.4,
+        203.9
+      ]
+    },
+    {
+      "text": "Humanities and Social",
+      "bbox": [
+        76.7,
+        209.9,
+        189.7,
+        221.9
+      ]
+    },
+    {
+      "text": "Sciences",
+      "bbox": [
+        76.7,
+        222.0,
+        122.8,
+        234.0
+      ]
+    },
+    {
+      "text": "Program Core",
+      "bbox": [
+        76.7,
+        234.7,
+        148.4,
+        246.8
+      ]
+    },
+    {
+      "text": "Program Electives",
+      "bbox": [
+        76.7,
+        254.9,
+        168.6,
+        267.0
+      ]
+    },
+    {
+      "text": "Open Electives",
+      "bbox": [
+        76.7,
+        272.9,
+        152.7,
+        285.0
+      ]
+    },
+    {
+      "text": "Project(s)",
+      "bbox": [
+        76.7,
+        290.9,
+        128.4,
+        303.0
+      ]
+    },
+    {
+      "text": "Internships/Seminars",
+      "bbox": [
+        76.7,
+        308.9,
+        186.6,
+        321.0
+      ]
+    },
+    {
+      "text": "Any",
+      "bbox": [
+        76.7,
+        326.9,
+        98.9,
+        339.0
+      ]
+    },
+    {
+      "text": "other",
+      "bbox": [
+        111.3,
+        326.9,
+        140.8,
+        339.0
+      ]
+    },
+    {
+      "text": "(Please",
+      "bbox": [
+        153.0,
+        326.9,
+        192.4,
+        339.0
+      ]
+    },
+    {
+      "text": "specify)",
+      "bbox": [
+        76.7,
+        339.1,
+        118.7,
+        351.2
+      ]
+    },
+    {
+      "text": "Total number of Credits:",
+      "bbox": [
+        274.4,
+        351.7,
+        410.0,
+        363.8
+      ]
+    },
+    {
+      "text": "Add more rows, if required",
+      "bbox": [
+        72.0,
+        365.3,
+        210.6,
+        377.4
+      ]
+    },
+    {
+      "text": "1.2.4. Strategies for Education Reforms (05)",
+      "bbox": [
+        72.0,
+        384.7,
+        328.4,
+        396.8
+      ]
+    },
+    {
+      "text": "(A brief explanation of the plans to implement and map activities in curriculum design",
+      "bbox": [
+        108.0,
+        404.2,
+        543.1,
+        416.2
+      ]
+    },
+    {
+      "text": "with multidisciplinary and interdisciplinary programs, the establishment of an",
+      "bbox": [
+        108.0,
+        416.3,
+        543.1,
+        428.4
+      ]
+    },
+    {
+      "text": "academic bank of credits system, APAAR etc.)",
+      "bbox": [
+        108.0,
+        428.5,
+        343.9,
+        440.6
+      ]
+    },
+    {
+      "text": "1.3.  PO, PSO and their Mapping with Courses (20)",
+      "bbox": [
+        72.0,
+        445.5,
+        367.7,
+        457.5
+      ]
+    },
+    {
+      "text": "1.3.1. POs and PSOs (05)",
+      "bbox": [
+        72.0,
+        464.9,
+        218.3,
+        477.0
+      ]
+    },
+    {
+      "text": "(Program Specific Outcomes (PSOs) are defined by the program, with up to 3 PSOs",
+      "bbox": [
+        108.0,
+        484.3,
+        543.4,
+        496.4
+      ]
+    },
+    {
+      "text": "specified.)",
+      "bbox": [
+        108.0,
+        496.6,
+        163.5,
+        508.7
+      ]
+    },
+    {
+      "text": "List of POs as Defined by NBA in Annexure II.",
+      "bbox": [
+        108.0,
+        516.0,
+        341.4,
+        528.1
+      ]
+    },
+    {
+      "text": "List of PSOs (up to 3)",
+      "bbox": [
+        72.0,
+        535.5,
+        240.7,
+        547.5
+      ]
+    },
+    {
+      "text": "(Provide details of the PSOs for the program currently seeking accreditation.)",
+      "bbox": [
+        107.4,
+        559.7,
+        501.5,
+        571.8
+      ]
+    },
+    {
+      "text": "1.3.2. Mapping between the Courses and POs/PSOs (15)",
+      "bbox": [
+        72.0,
+        576.7,
+        394.4,
+        588.8
+      ]
+    },
+    {
+      "text": "(Mention the courses relevant to the POs/PSOs.)",
+      "bbox": [
+        108.0,
+        596.2,
+        356.6,
+        608.3
+      ]
+    },
+    {
+      "text": "Table No.1.3.1: Connection of courses with POs/PSOs.",
+      "bbox": [
+        165.4,
+        615.7,
+        450.1,
+        627.7
+      ]
+    },
+    {
+      "text": "PO Number",
+      "bbox": [
+        109.9,
+        628.9,
+        180.0,
+        640.9
+      ]
+    },
+    {
+      "text": "List of Courses",
+      "bbox": [
+        249.1,
+        628.9,
+        335.4,
+        640.9
+      ]
+    },
+    {
+      "text": "PO1:",
+      "bbox": [
+        109.7,
+        645.1,
+        137.7,
+        657.1
+      ]
+    },
+    {
+      "text": "PO2:",
+      "bbox": [
+        109.7,
+        665.3,
+        137.7,
+        677.4
+      ]
+    },
+    {
+      "text": "PON:",
+      "bbox": [
+        109.7,
+        683.3,
+        138.8,
+        695.4
+      ]
+    },
+    {
+      "text": "Add more rows for PSOs",
+      "bbox": [
+        108.0,
+        701.3,
+        234.4,
+        713.4
+      ]
+    },
+    {
+      "text": "11",
+      "bbox": [
+        300.4,
+        731.4,
+        314.1,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [
+    "Table No.1.3.3.1: Program curriculum grouping based on curriculum components.",
+    "Table No.1.3.1: Connection of courses with POs/PSOs."
+  ],
+  "tables": [
+    {
+      "page": 11,
+      "bbox": [
+        72.3,
+        121.5,
+        539.9,
+        365.0
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "Curriculum",
+          "Curriculum Content",
+          "Total number of",
+          "Total number of"
+        ],
+        [
+          "Component",
+          "(% of total number",
+          "contact hours",
+          "credits"
+        ],
+        [
+          "",
+          "of credits of the",
+          "",
+          ""
+        ],
+        [
+          "",
+          "program)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Basic Sciences",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Basic Engineering",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Humanities and Social Sciences",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Program Core",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Program Electives",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Open Electives",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Project(s)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Internships/Seminars",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Any other (Please specify)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Total number of Credits:",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 11,
+      "bbox": [
+        109.7,
+        631.2,
+        335.4,
+        693.5
+      ],
+      "caption": null,
+      "is_example": false,
+      "grid_cells": [
+        [
+          "PO Number",
+          "List of Courses"
+        ],
+        [
+          "PO1:",
+          ""
+        ],
+        [
+          "PO2:",
+          ""
+        ],
+        [
+          "PON:",
+          ""
+        ]
+      ],
+      "detector": "pymupdf"
+    },
+    {
+      "page": 11,
+      "bbox": [
+        24.0,
+        103.1,
+        588.0,
+        380.7
+      ],
+      "caption": "Table No.1.3.3.1: Program curriculum grouping based on curriculum components.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    },
+    {
+      "page": 11,
+      "bbox": [
+        24.0,
+        609.7,
+        588.0,
+        768.0
+      ],
+      "caption": "Table No.1.3.1: Connection of courses with POs/PSOs.",
+      "is_example": false,
+      "grid_cells": [],
+      "detector": "caption_region"
+    }
+  ],
+  "has_math_signal": true
+}

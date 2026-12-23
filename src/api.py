@@ -176,6 +176,11 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
     async def list_bundles() -> dict[str, Any]:
         return {"bundles": triple_store.list_bundles()}
 
+    @app.post("/api/admin/clear-db")
+    async def clear_db_endpoint() -> dict[str, Any]:
+        deleted = await triple_store.clear_db()
+        return {"status": "cleared", **deleted}
+
     @app.post("/api/bundles/ingest")
     async def ingest_pdf_endpoint(
         file: UploadFile | None = File(None),

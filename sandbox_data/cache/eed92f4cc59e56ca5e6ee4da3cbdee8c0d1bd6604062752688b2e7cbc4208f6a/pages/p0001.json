@@ -1,0 +1,137 @@
+{
+  "page_number": 1,
+  "width": 612.0,
+  "height": 792.0,
+  "raw_text": " \n \n1 \n \nNATIONAL BOARD OF ACCREDITATION \n \n \n \n \n \nSelf-Assessment Report (SAR) Format  \nUndergraduate Engineering Programs \nGraduate Attributes and Professional Competencies \nVersion 4.0 (GAPC V4.0) \n   (TIER-I Institutions) \n \n \n \n \n \nNBCC Place, 4th Floor East Tower, Bhisham Pitamah Marg, \nPragati Vihar New Delhi 110003 \nP: +91(11)24360620-22, 24360654 \nFax: +91(11) 24360682 \nE-mail: membersecretary@nbaind.org \nWebsite: www.nbaind.org \n(July 2024) \n \n",
+  "text_lines": [
+    {
+      "text": "NATIONAL BOARD OF ACCREDITATION",
+      "bbox": [
+        313.0,
+        39.8,
+        534.9,
+        52.6
+      ]
+    },
+    {
+      "text": "Self-Assessment Report (SAR) Format",
+      "bbox": [
+        206.7,
+        332.0,
+        445.2,
+        346.6
+      ]
+    },
+    {
+      "text": "Undergraduate Engineering Programs",
+      "bbox": [
+        208.7,
+        360.0,
+        440.2,
+        374.5
+      ]
+    },
+    {
+      "text": "Graduate Attributes and Professional Competencies",
+      "bbox": [
+        118.7,
+        387.8,
+        530.5,
+        404.8
+      ]
+    },
+    {
+      "text": "Version 4.0 (GAPC V4.0)",
+      "bbox": [
+        237.2,
+        413.4,
+        434.5,
+        430.4
+      ]
+    },
+    {
+      "text": "(TIER-I Institutions)",
+      "bbox": [
+        254.7,
+        444.9,
+        394.1,
+        459.4
+      ]
+    },
+    {
+      "text": "NBCC Place, 4th Floor East Tower, Bhisham Pitamah Marg,",
+      "bbox": [
+        144.0,
+        606.2,
+        471.5,
+        618.2
+      ]
+    },
+    {
+      "text": "Pragati Vihar New Delhi 110003",
+      "bbox": [
+        215.7,
+        618.3,
+        399.7,
+        630.4
+      ]
+    },
+    {
+      "text": "P: +91(11)24360620-22, 24360654",
+      "bbox": [
+        204.8,
+        630.5,
+        410.8,
+        642.6
+      ]
+    },
+    {
+      "text": "Fax: +91(11) 24360682",
+      "bbox": [
+        238.2,
+        642.7,
+        377.2,
+        654.7
+      ]
+    },
+    {
+      "text": "E-mail: membersecretary@nbaind.org",
+      "bbox": [
+        199.6,
+        654.8,
+        415.8,
+        666.8
+      ]
+    },
+    {
+      "text": "Website: www.nbaind.org",
+      "bbox": [
+        232.7,
+        667.0,
+        382.8,
+        679.1
+      ]
+    },
+    {
+      "text": "(July 2024)",
+      "bbox": [
+        273.4,
+        679.1,
+        342.1,
+        691.2
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        303.3,
+        731.4,
+        311.3,
+        742.4
+      ]
+    }
+  ],
+  "table_captions": [],
+  "tables": [],
+  "has_math_signal": false
+}

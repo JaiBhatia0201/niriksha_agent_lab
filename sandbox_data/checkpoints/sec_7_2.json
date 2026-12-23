@@ -1,0 +1,252 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "7.2",
+      "parent_code": "7",
+      "title": "Additional Facilities Created for Improving the Quality of Learning Experience",
+      "scope": "DEPARTMENT",
+      "marks": 20.0,
+      "source_pages": [
+        46
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of various additional facilities provided by the department to enhance the quality of learning in laboratories.",
+        "expected_evidence_artifacts": [
+          "Department additional facilities list with facility details",
+          "Records/documents evidencing purpose for creating each facility",
+          "Utilization records for each additional facility",
+          "Mapping of each facility to POs/PSOs"
+        ],
+        "mandatory_dimensions": [
+          "Name of the Facility",
+          "Details of facility",
+          "Purpose for creating facility",
+          "Utilization",
+          "Relevance to POs/PSOs"
+        ],
+        "entity_grain": "LAB",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Do not give duplicate data from sections 7.1 and 7.5"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "7.2.1",
+          "caption": "Table No.7.2.1: List of additional facilities.",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            46
+          ],
+          "bbox": [
+            71.6,
+            464.2,
+            539.4,
+            577.2
+          ],
+          "header_rows": [
+            [
+              "S. N.",
+              "Name of the Facility",
+              "Details",
+              "Purpose for creating facility",
+              "Utilization",
+              "Relevance to POs/PSOs"
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "S. N.",
+              "data_type": "int"
+            },
+            {
+              "index": 1,
+              "label": "Name of the Facility",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "Details",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "Purpose for creating facility",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "Utilization",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "Relevance to POs/PSOs",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": null,
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "7.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 46
+              },
+              "result_summary": "Detected 4 table candidate(s) on page 46:\n[{\"detector\": \"pymupdf\", \"bbox\": [64.0, 187.2, 530.5, 360.1], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"S. N.\", \"Name of the Laborato ry\", \"No. of student s per setup (Batch Size)\", \"",
+              "duration_ms": 26.72,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 46,
+                "bbox": [
+                  60.0,
+                  440.0,
+                  550.0,
+                  590.0
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 46 (bbox=[60.0, 440.0, 550.0, 590.0], 28278 bytes). Inspect visually.",
+              "duration_ms": 75.86,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "DEPARTMENT",
+                  "marks": 20.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of various additional facilities provided by the department to enhance the quality of learning in laboratories.",
+                    "expected_evidence_artifacts": [
+                      "Department additional facilities list with facility details",
+                      "Records/documents evidencing purpose for creating each facility",
+                      "Utilization records for each additional facility",
+                      "Mapping of each facility to POs/PSOs"
+                    ],
+                    "mandatory_dimensions": [
+                      "Name of the Facility",
+                      "Details of facility",
+                      "Purpose for creating facility",
+                      "Utilization",
+                      "Relevance to POs/PSOs"
+                    ],
+                    "entity_grain": "LAB",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Do not give duplicate data from sections 7.1 and 7.5"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "7.2.1",
+                      "caption": "Table No.7.2.1: List of additional facilities.",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        46
+                      ],
+                      "bbox": [
+                        71.6,
+                        464.2,
+                        539.4,
+                        577.2
+                      ],
+                      "header_rows": [
+                        [
+                          "S. N.",
+                          "Name of the Facility",
+                          "Details",
+                          "Purpose for creating facility",
+                          "Utilization",
+                          "Relevance to POs/PSOs"
+                        ]
+                      ],
+                      "col_types": [
+                        "int",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": null,
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 16049.52,
+          "prompt_tokens": 12227,
+          "completion_tokens": 825
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 12227,
+      "total_completion_tokens": 825,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

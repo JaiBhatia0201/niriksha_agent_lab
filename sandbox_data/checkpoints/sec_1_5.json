@@ -1,0 +1,336 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "1.5",
+      "parent_code": "1",
+      "title": "Program Articulation Matrix",
+      "scope": "PROGRAM",
+      "marks": 5.0,
+      "source_pages": [
+        13
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Show how each course in the program maps to Program Outcomes (PO1-PO11) and, where applicable, Program Specific Outcomes (PSOs), demonstrating curriculum articulation.",
+        "expected_evidence_artifacts": [
+          "Program articulation matrix sheet (Table No.1.5.1) listing every course code and name",
+          "Approved program curriculum / course list for the program",
+          "Program Outcomes (PO1-PO11) and PSO definitions used for mapping"
+        ],
+        "mandatory_dimensions": [
+          "Course Code for each course",
+          "Course Name for each course",
+          "Mapping level/value against each PO1 to PO11",
+          "Additional PSO columns where PSOs exist"
+        ],
+        "entity_grain": "COURSE",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Add more columns for PSOs if any - PSO columns are only included when the program has PSOs",
+          "One row per course; do not omit courses from the program"
+        ]
+      },
+      "tables": [
+        {
+          "table_id": "1.5.1",
+          "caption": "Table No.1.5.1: Program articulation matrix",
+          "archetype": "repeating_entity_table",
+          "page_span": [
+            13
+          ],
+          "bbox": [
+            72.4,
+            102.4,
+            560.0,
+            238.6
+          ],
+          "header_rows": [
+            [
+              "Course",
+              "Course",
+              "PO1",
+              "PO2",
+              "PO3",
+              "PO4",
+              "PO5",
+              "PO6",
+              "PO7",
+              "PO8",
+              "PO9",
+              "PO10",
+              "PO11"
+            ],
+            [
+              "Code",
+              "Name",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "leaf_columns": [
+            {
+              "index": 0,
+              "label": "Course - Code",
+              "data_type": "str"
+            },
+            {
+              "index": 1,
+              "label": "Course - Name",
+              "data_type": "str"
+            },
+            {
+              "index": 2,
+              "label": "PO1",
+              "data_type": "str"
+            },
+            {
+              "index": 3,
+              "label": "PO2",
+              "data_type": "str"
+            },
+            {
+              "index": 4,
+              "label": "PO3",
+              "data_type": "str"
+            },
+            {
+              "index": 5,
+              "label": "PO4",
+              "data_type": "str"
+            },
+            {
+              "index": 6,
+              "label": "PO5",
+              "data_type": "str"
+            },
+            {
+              "index": 7,
+              "label": "PO6",
+              "data_type": "str"
+            },
+            {
+              "index": 8,
+              "label": "PO7",
+              "data_type": "str"
+            },
+            {
+              "index": 9,
+              "label": "PO8",
+              "data_type": "str"
+            },
+            {
+              "index": 10,
+              "label": "PO9",
+              "data_type": "str"
+            },
+            {
+              "index": 11,
+              "label": "PO10",
+              "data_type": "str"
+            },
+            {
+              "index": 12,
+              "label": "PO11",
+              "data_type": "str"
+            }
+          ],
+          "fixed_rows": [],
+          "footer_rows": [],
+          "meta_table": {
+            "dynamic_columns_from": "PSOs if any",
+            "dynamic_row_groups_from": null,
+            "repeat_table_instances_for": null
+          }
+        }
+      ],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "1.5",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "detect_tables_docling",
+              "arguments": {
+                "page_number": 13
+              },
+              "result_summary": "Detected 2 table candidate(s) on page 13:\n[{\"detector\": \"pymupdf\", \"bbox\": [72.4, 102.4, 560.0, 238.6], \"caption\": null, \"is_example\": false, \"rows_preview\": [[\"Course\", \"Course\", \"PO1\", \"PO2\", \"PO3\", \"PO4\", \"PO5\", \"PO6\", \"PO7\", \"PO8\", \"PO9",
+              "duration_ms": 2.59,
+              "had_image": false,
+              "cached_duplicate": false
+            },
+            {
+              "step": 2,
+              "tool_name": "view_pdf_region_image",
+              "arguments": {
+                "page_number": 13,
+                "bbox": [
+                  72.4,
+                  102.4,
+                  560.0,
+                  238.6
+                ]
+              },
+              "result_summary": "Rendered PNG crop of page 13 (bbox=[72.4, 102.4, 560.0, 238.6], 28235 bytes). Inspect visually.",
+              "duration_ms": 108.06,
+              "had_image": true,
+              "cached_duplicate": false
+            },
+            {
+              "step": 3,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "PROGRAM",
+                  "marks": 5.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Show how each course in the program maps to Program Outcomes (PO1-PO11) and, where applicable, Program Specific Outcomes (PSOs), demonstrating curriculum articulation.",
+                    "expected_evidence_artifacts": [
+                      "Program articulation matrix sheet (Table No.1.5.1) listing every course code and name",
+                      "Approved program curriculum / course list for the program",
+                      "Program Outcomes (PO1-PO11) and PSO definitions used for mapping"
+                    ],
+                    "mandatory_dimensions": [
+                      "Course Code for each course",
+                      "Course Name for each course",
+                      "Mapping level/value against each PO1 to PO11",
+                      "Additional PSO columns where PSOs exist"
+                    ],
+                    "entity_grain": "COURSE",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Add more columns for PSOs if any - PSO columns are only included when the program has PSOs",
+                      "One row per course; do not omit courses from the program"
+                    ]
+                  },
+                  "tables": [
+                    {
+                      "table_id": "1.5.1",
+                      "caption": "Table No.1.5.1: Program articulation matrix",
+                      "archetype": "repeating_entity_table",
+                      "page_span": [
+                        13
+                      ],
+                      "bbox": [
+                        72.4,
+                        102.4,
+                        560.0,
+                        238.6
+                      ],
+                      "header_rows": [
+                        [
+                          "Course",
+                          "Course",
+                          "PO1",
+                          "PO2",
+                          "PO3",
+                          "PO4",
+                          "PO5",
+                          "PO6",
+                          "PO7",
+                          "PO8",
+                          "PO9",
+                          "PO10",
+                          "PO11"
+                        ],
+                        [
+                          "Code",
+                          "Name",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
+                          ""
+                        ]
+                      ],
+                      "col_types": [
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str",
+                        "str"
+                      ],
+                      "fixed_rows": [],
+                      "footer_rows": [],
+                      "meta_table": {
+                        "dynamic_columns_from": "PSOs if any",
+                        "dynamic_row_groups_from": null,
+                        "repeat_table_instances_for": null
+                      }
+                    }
+                  ],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 21660.77,
+          "prompt_tokens": 11758,
+          "completion_tokens": 1188
+        }
+      ],
+      "llm_calls_made": 4,
+      "total_prompt_tokens": 11758,
+      "total_completion_tokens": 1188,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

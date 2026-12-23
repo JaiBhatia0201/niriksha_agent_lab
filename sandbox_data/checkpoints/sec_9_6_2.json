@@ -1,0 +1,142 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.6.2",
+      "parent_code": "9.6",
+      "title": "Governing Body, Administrative Setup, Functions of Various Bodies, Service",
+      "scope": "INSTITUTION",
+      "marks": 10.0,
+      "source_pages": [
+        50
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Demonstrate that statutory and non-statutory administrative bodies exist, are approved, meet regularly with documented process, and that service rules, policies and procedures for recruitment and promotion are published and current.",
+        "expected_evidence_artifacts": [
+          "Governing body constitution/approval order with member list",
+          "Academic Council/Senate constitution and member details",
+          "Grievance Redressal Committee constitution and member details",
+          "IQAC constitution and member details",
+          "Anti-Raging Committee constitution and member details",
+          "Disciplinary Committee constitution and member details",
+          "Internal Complaints Committee (women harassment mitigation) constitution and member details",
+          "Meeting notice, agenda, minutes and action-taken records for each committee",
+          "Service rules, policies and procedures documents with year of publication",
+          "Recruitment procedures and promotion policies documents"
+        ],
+        "mandatory_dimensions": [
+          "Statutory and non-statutory administrative committees in place (Governing Body, Academic Council/Senate, Grievance Redressal Committee, IQAC, Anti-Raging Committee, Disciplinary Committee, Internal Complaints Committee)",
+          "Approval of these committees",
+          "Details of members of each committee",
+          "Meeting details: meeting notice, agenda, minutes, and action taken",
+          "Service rules, policies and procedures",
+          "Year of publication of service rules/policies/procedures",
+          "Recruitment procedures",
+          "Promotion policies"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Cover both statutory and non-statutory administrative committees, not only the Governing Body",
+          "Include all listed bodies: Governing Body, Academic Council/Senate, Grievance Redressal Committee, IQAC, Anti-Raging Committee, Disciplinary Committee, Internal Complaints Committee (Women harassment mitigation committee)",
+          "Meeting evidence must include notice, agenda, minutes and action taken, not only meeting dates"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.6.2",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": 10.0,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Demonstrate that statutory and non-statutory administrative bodies exist, are approved, meet regularly with documented process, and that service rules, policies and procedures for recruitment and promotion are published and current.",
+                    "expected_evidence_artifacts": [
+                      "Governing body constitution/approval order with member list",
+                      "Academic Council/Senate constitution and member details",
+                      "Grievance Redressal Committee constitution and member details",
+                      "IQAC constitution and member details",
+                      "Anti-Raging Committee constitution and member details",
+                      "Disciplinary Committee constitution and member details",
+                      "Internal Complaints Committee (women harassment mitigation) constitution and member details",
+                      "Meeting notice, agenda, minutes and action-taken records for each committee",
+                      "Service rules, policies and procedures documents with year of publication",
+                      "Recruitment procedures and promotion policies documents"
+                    ],
+                    "mandatory_dimensions": [
+                      "Statutory and non-statutory administrative committees in place (Governing Body, Academic Council/Senate, Grievance Redressal Committee, IQAC, Anti-Raging Committee, Disciplinary Committee, Internal Complaints Committee)",
+                      "Approval of these committees",
+                      "Details of members of each committee",
+                      "Meeting details: meeting notice, agenda, minutes, and action taken",
+                      "Service rules, policies and procedures",
+                      "Year of publication of service rules/policies/procedures",
+                      "Recruitment procedures",
+                      "Promotion policies"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Cover both statutory and non-statutory administrative committees, not only the Governing Body",
+                      "Include all listed bodies: Governing Body, Academic Council/Senate, Grievance Redressal Committee, IQAC, Anti-Raging Committee, Disciplinary Committee, Internal Complaints Committee (Women harassment mitigation committee)",
+                      "Meeting evidence must include notice, agenda, minutes and action taken, not only meeting dates"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 12807.5,
+          "prompt_tokens": 2815,
+          "completion_tokens": 656
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2815,
+      "total_completion_tokens": 656,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

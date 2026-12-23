@@ -272,3 +272,15 @@ class SandboxTripleStore:
             except Exception:
                 continue
         return items
+
+    async def clear_db(self) -> dict[str, int]:
+        """Delete all rows from the sandbox relational tables (Postgres agent_lab_db or local SQLite)."""
+        await self._init_db()
+        async with self._session_factory() as session:
+            sec_res = await session.execute(delete(SandboxSectionRow))
+            bun_res = await session.execute(delete(SandboxBundleRow))
+            await session.commit()
+            return {
+                "deleted_sections": sec_res.rowcount or 0,
+                "deleted_bundles": bun_res.rowcount or 0,
+            }

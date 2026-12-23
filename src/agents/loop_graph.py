@@ -18,7 +18,7 @@ from src.gateway.runpod_client import AgentLLMProtocol
 from src.perception.pdf_cache import PerceptionStore
 from src.tools.workbench import AgentToolWorkbench
 
-CHECKPOINT_SCHEMA_VERSION = "2.1"
+CHECKPOINT_SCHEMA_VERSION = "2.2"
 
 
 def save_checkpoint(path: Path, *, pdf_sha256: str, schema_version: str, payload: dict[str, Any]) -> None:
@@ -86,6 +86,11 @@ async def run_section_loop_engineered(
         if on_event is not None:
             on_event({"type": event_type, "section_code": window.section_code, **extra})
 
+    best_candidate: SectionRequirementContract | None = None
+    best_gates: list[EligibilityGateRule] = []
+    best_feedback: OuterLoopFeedback | None = None
+    best_error_count = 10**9
+
     async def node_act(state: _LoopGraphState) -> dict[str, Any]:
         rnd = state["round_index"]
         emit("act_start", round=rnd, title=window.title)
@@ -102,6 +107,7 @@ async def run_section_loop_engineered(
         return {"candidate": cand, "gates": gates}
 
     async def node_observe(state: _LoopGraphState) -> dict[str, Any]:
+        nonlocal best_candidate, best_gates, best_feedback, best_error_count
         rnd = state["round_index"]
         fb = await verify_section_goal(
             window=window,
@@ -115,6 +121,13 @@ async def run_section_loop_engineered(
         )
         trace.ensure_round(rnd).feedback = fb
         emit("observe_done", round=rnd, passed=fb.passed, errors=[*fb.deterministic_errors, *fb.critic_errors])
+        if state["candidate"] is not None:
+            err_count = len(fb.deterministic_errors) + len(fb.critic_errors)
+            if best_candidate is None or err_count <= best_error_count:
+                best_candidate = state["candidate"]
+                best_gates = list(state["gates"])
+                best_feedback = fb
+                best_error_count = err_count
         if fb.passed:
             return {"feedback": fb, "status": "VERIFIED"}
         if rnd >= state["max_outer_rounds"]:
@@ -145,7 +158,11 @@ async def run_section_loop_engineered(
         "status": "PENDING",
     })
 
-    contract: SectionRequirementContract = final_state["candidate"] or SectionRequirementContract(
+    chosen_candidate = final_state["candidate"] or best_candidate
+    chosen_gates = final_state["gates"] if final_state["candidate"] is not None else best_gates
+    chosen_fb = final_state["feedback"] if final_state["candidate"] is not None else (best_feedback or final_state["feedback"])
+
+    contract: SectionRequirementContract = chosen_candidate or SectionRequirementContract(
         section_code=window.section_code,
         parent_code=window.parent_code,
         title=window.title,
@@ -153,7 +170,7 @@ async def run_section_loop_engineered(
         source_pages=list(range(window.start_page, window.end_page + 1)),
         verification_status="NEEDS_HUMAN_REVIEW",
     )
-    last_fb: OuterLoopFeedback | None = final_state["feedback"]
+    last_fb: OuterLoopFeedback | None = chosen_fb
     final_status = "VERIFIED" if final_state["status"] == "VERIFIED" else "NEEDS_HUMAN_REVIEW"
     contract.verification_status = final_status  # type: ignore[assignment]
     contract.attempts_used = len(trace.rounds)
@@ -166,7 +183,7 @@ async def run_section_loop_engineered(
 
     # Drop any ungrounded eligibility gates if circuit breaker tripped so ungrounded rules never leak.
     verified_gates = [
-        g for g in final_state["gates"]
+        g for g in chosen_gates
         if not any(g.rule_code in err for err in (last_fb.deterministic_errors if last_fb else []))
     ]
 

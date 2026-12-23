@@ -1,0 +1,127 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.13",
+      "parent_code": "9",
+      "title": "Faculty Performance Appraisal and Development System (FPADS)",
+      "scope": "INSTITUTION",
+      "marks": 10.0,
+      "source_pages": [
+        53,
+        54
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Assess whether a well-defined Faculty Performance Appraisal and Development System (FPADS) exists for all assessment years and whether it is implemented and effective in optimizing individual faculty contribution to institutional performance, covering faculty roles in instruction, research/innovation, technology and self-renewal, industry/community service, and administration/cooperation.",
+        "expected_evidence_artifacts": [
+          "Approved FPADS policy / appraisal system document defining criteria, process and periodicity",
+          "Faculty appraisal forms and completed appraisal records for faculty members across assessment years",
+          "Implementation records showing appraisal cycles conducted and feedback/development actions taken",
+          "Evidence of effectiveness of the appraisal system (e.g. outcomes, development plans, follow-up actions)"
+        ],
+        "mandatory_dimensions": [
+          "Well-defined system for faculty appraisal for all assessment years",
+          "Implementation of the FPADS",
+          "Effectiveness of the FPADS",
+          "Instruction / teaching role",
+          "Innovation and research for self-renewal",
+          "Keeping abreast of changes in technology and developing expertise for curriculum implementation",
+          "Service to industry and community and contribution to solving real-life problems",
+          "Administrative responsibilities and cooperation with other faculty, heads of departments and head of institute"
+        ],
+        "entity_grain": "FACULTY_MEMBER",
+        "required_time_window": "CAY, CAYm1, CAYm2 (all assessment years)",
+        "scope_and_exclusion_rules": [
+          "Assessment is based on a well-defined system for faculty appraisal for all the assessment years and its implementation and effectiveness"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.13",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Assess whether a well-defined Faculty Performance Appraisal and Development System (FPADS) exists for all assessment years and whether it is implemented and effective in optimizing individual faculty contribution to institutional performance, covering faculty roles in instruction, research/innovation, technology and self-renewal, industry/community service, and administration/cooperation.",
+                    "expected_evidence_artifacts": [
+                      "Approved FPADS policy / appraisal system document defining criteria, process and periodicity",
+                      "Faculty appraisal forms and completed appraisal records for faculty members across assessment years",
+                      "Implementation records showing appraisal cycles conducted and feedback/development actions taken",
+                      "Evidence of effectiveness of the appraisal system (e.g. outcomes, development plans, follow-up actions)"
+                    ],
+                    "mandatory_dimensions": [
+                      "Well-defined system for faculty appraisal for all assessment years",
+                      "Implementation of the FPADS",
+                      "Effectiveness of the FPADS",
+                      "Instruction / teaching role",
+                      "Innovation and research for self-renewal",
+                      "Keeping abreast of changes in technology and developing expertise for curriculum implementation",
+                      "Service to industry and community and contribution to solving real-life problems",
+                      "Administrative responsibilities and cooperation with other faculty, heads of departments and head of institute"
+                    ],
+                    "entity_grain": "FACULTY_MEMBER",
+                    "required_time_window": "CAY, CAYm1, CAYm2 (all assessment years)",
+                    "scope_and_exclusion_rules": [
+                      "Assessment is based on a well-defined system for faculty appraisal for all the assessment years and its implementation and effectiveness"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.03,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 15532.09,
+          "prompt_tokens": 2862,
+          "completion_tokens": 685
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2862,
+      "total_completion_tokens": 685,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}

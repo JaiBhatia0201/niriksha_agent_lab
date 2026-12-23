@@ -1,0 +1,132 @@
+{
+  "pdf_sha256": "eed92f4cc59e56ca5e6ee4da3cbdee8c0d1bd6604062752688b2e7cbc4208f6a",
+  "schema_version": "2.2",
+  "payload": {
+    "contract": {
+      "section_code": "9.12",
+      "parent_code": "9",
+      "title": "Innovative Educational Initiatives and Implementation",
+      "scope": "INSTITUTION",
+      "marks": 5.0,
+      "source_pages": [
+        53
+      ],
+      "printed_caption_note": null,
+      "semantic_evidence": {
+        "intent_summary": "Provide details of innovative educational initiatives and their implementation covering student mobility, Academic Bank of Credits, holistic education including human values, multidisciplinary/interdisciplinary curriculum/programs, Indian Knowledge System, teaching in Indian languages, inclusivity and equity policies, support for economically, socially and physically challenged students, and action plans for slow learners.",
+        "expected_evidence_artifacts": [
+          "Institutional policies/documents on student mobility and Academic Bank of Credits implementation",
+          "Curriculum/program documents showing multidisciplinary/interdisciplinary offerings, human values and Indian Knowledge System components",
+          "Records of teaching/learning in Indian languages and contributions to Indian language teaching",
+          "Inclusivity and equity policies with implementation records",
+          "Support records for economically, socially and physically challenged students",
+          "Action plan for slow learners and evidence of its implementation"
+        ],
+        "mandatory_dimensions": [
+          "Student mobility initiatives",
+          "Implementation of Academic Bank of Credits",
+          "Holistic education including human values",
+          "Multidisciplinary/interdisciplinary curriculum/programs",
+          "Initiatives on Indian Knowledge System",
+          "Contribution towards and implementation of teaching in Indian language",
+          "Policies on inclusivity and equity and their implementation",
+          "Support for economically, socially and physically challenged students",
+          "Action plan and its implementation for slow learners"
+        ],
+        "entity_grain": "INSTITUTION",
+        "required_time_window": "CAY",
+        "scope_and_exclusion_rules": [
+          "Evidence must show implementation, not only policy formulation, for each initiative claimed"
+        ]
+      },
+      "tables": [],
+      "reference_examples": [],
+      "math": {
+        "exports_variables": [],
+        "imports_variables": [],
+        "formulas": [],
+        "worked_example_tests": []
+      },
+      "verification_status": "VERIFIED",
+      "attempts_used": 1,
+      "unresolved_issues": []
+    },
+    "gates": [],
+    "trace": {
+      "section_code": "9.12",
+      "rounds": [
+        {
+          "round_index": 1,
+          "tool_calls": [
+            {
+              "step": 1,
+              "tool_name": "submit_section_contract",
+              "arguments": {
+                "section_contract": {
+                  "scope": "INSTITUTION",
+                  "marks": null,
+                  "printed_caption_note": null,
+                  "semantic_evidence": {
+                    "intent_summary": "Provide details of innovative educational initiatives and their implementation covering student mobility, Academic Bank of Credits, holistic education including human values, multidisciplinary/interdisciplinary curriculum/programs, Indian Knowledge System, teaching in Indian languages, inclusivity and equity policies, support for economically, socially and physically challenged students, and action plans for slow learners.",
+                    "expected_evidence_artifacts": [
+                      "Institutional policies/documents on student mobility and Academic Bank of Credits implementation",
+                      "Curriculum/program documents showing multidisciplinary/interdisciplinary offerings, human values and Indian Knowledge System components",
+                      "Records of teaching/learning in Indian languages and contributions to Indian language teaching",
+                      "Inclusivity and equity policies with implementation records",
+                      "Support records for economically, socially and physically challenged students",
+                      "Action plan for slow learners and evidence of its implementation"
+                    ],
+                    "mandatory_dimensions": [
+                      "Student mobility initiatives",
+                      "Implementation of Academic Bank of Credits",
+                      "Holistic education including human values",
+                      "Multidisciplinary/interdisciplinary curriculum/programs",
+                      "Initiatives on Indian Knowledge System",
+                      "Contribution towards and implementation of teaching in Indian language",
+                      "Policies on inclusivity and equity and their implementation",
+                      "Support for economically, socially and physically challenged students",
+                      "Action plan and its implementation for slow learners"
+                    ],
+                    "entity_grain": "INSTITUTION",
+                    "required_time_window": "CAY",
+                    "scope_and_exclusion_rules": [
+                      "Evidence must show implementation, not only policy formulation, for each initiative claimed"
+                    ]
+                  },
+                  "tables": [],
+                  "reference_examples": [],
+                  "math": {
+                    "exports_variables": [],
+                    "imports_variables": [],
+                    "formulas": [],
+                    "worked_example_tests": []
+                  }
+                },
+                "eligibility_rules": []
+              },
+              "result_summary": "Submission received for independent verification.",
+              "duration_ms": 0.02,
+              "had_image": false,
+              "cached_duplicate": false
+            }
+          ],
+          "feedback": {
+            "round_index": 1,
+            "passed": true,
+            "deterministic_errors": [],
+            "critic_errors": [],
+            "suggested_next_tools": []
+          },
+          "latency_ms": 12246.89,
+          "prompt_tokens": 2781,
+          "completion_tokens": 581
+        }
+      ],
+      "llm_calls_made": 1,
+      "total_prompt_tokens": 2781,
+      "total_completion_tokens": 581,
+      "final_status": "VERIFIED",
+      "tool_calling_mode": "native_tools"
+    }
+  }
+}
