@@ -15,7 +15,7 @@ from src.contracts.section import SectionRequirementContract, SemanticEvidenceSp
 from src.contracts.traces import SectionExecutionTrace
 from src.gateway.runpod_client import AgentLLMProtocol, RunPodVisionToolGateway
 from src.perception.pdf_cache import PerceptionStore
-from src.storage.triple_store import SandboxTripleStore, deterministic_hash_embedding
+from src.storage.triple_store import SandboxTripleStore
 
 
 def parse_page_spec(page_spec: str | None, total_pages: int) -> list[int] | None:
@@ -175,7 +175,13 @@ async def ingest_template_pdf(
     if triple_store is not None:
         await triple_store.save_bundle(bundle)
     else:
-        own_store = SandboxTripleStore(base_dir=data_dir, embed_fn=deterministic_hash_embedding)
+        own_store = SandboxTripleStore(
+            base_dir=data_dir,
+            database_url=cfg.DATABASE_URL,
+            qdrant_url=cfg.QDRANT_URL,
+            template_collection=cfg.QDRANT_TEMPLATE_COLLECTION,
+            prequal_collection=cfg.QDRANT_PREQUAL_COLLECTION,
+        )
         try:
             await own_store.save_bundle(bundle)
         finally:
@@ -197,7 +203,13 @@ async def attach_companion_pdf_to_bundle(
     cfg = settings or get_settings()
     data_dir = Path(cfg.SANDBOX_DATA_DIR)
     own_store = triple_store is None
-    tstore = triple_store or SandboxTripleStore(base_dir=data_dir, embed_fn=deterministic_hash_embedding)
+    tstore = triple_store or SandboxTripleStore(
+        base_dir=data_dir,
+        database_url=cfg.DATABASE_URL,
+        qdrant_url=cfg.QDRANT_URL,
+        template_collection=cfg.QDRANT_TEMPLATE_COLLECTION,
+        prequal_collection=cfg.QDRANT_PREQUAL_COLLECTION,
+    )
     try:
         existing = await tstore.load_bundle(framework_code)
         comp_bundle, _ = await ingest_template_pdf(

@@ -26,7 +26,7 @@ from src.evals.golden_schema import GoldenEvalCase
 from src.evals.runner import evaluate_bundle_against_golden, render_human_eval_scorecard_html
 from src.gateway.runpod_client import RunPodVisionToolGateway
 from src.perception.pdf_cache import PerceptionStore, TemplatePerceptionError
-from src.storage.triple_store import SandboxTripleStore, deterministic_hash_embedding
+from src.storage.triple_store import SandboxTripleStore, default_fastembed_fn, deterministic_hash_embedding
 from src.tools.math_sandbox import MathEvalError, compile_and_eval_formula
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -131,7 +131,7 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
     store = PerceptionStore(cache_dir=base_dir / "cache")
     triple_store = SandboxTripleStore(
         base_dir=base_dir,
-        embed_fn=deterministic_hash_embedding,
+        embed_fn=deterministic_hash_embedding if data_dir is not None else default_fastembed_fn,
         database_url=None if data_dir is not None else cfg.DATABASE_URL,
         qdrant_url=None if data_dir is not None else cfg.QDRANT_URL,
         template_collection=cfg.QDRANT_TEMPLATE_COLLECTION,
@@ -204,11 +204,17 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
         if use_agentic and not cfg.is_llm_configured:
             raise HTTPException(400, "LLM_BASE_URL / LLM_API_KEY not configured in .env yet. Use Preview mode or configure .env.")
 
+        def _tlog(msg: str) -> None:
+            print(f"[INGEST] {msg}", flush=True)
+
         try:
+            _tlog(f"START file='{display_name}' mode={mode} pages={pages or 'ALL'}")
             sha = store.ingest_pdf(str(pdf_path), pages=pages, use_docling=False)
+            _tlog(f"Stage 0 perception cached (sha={sha[:10]}). Running Document Scout...")
             llm = RunPodVisionToolGateway(settings=cfg) if use_agentic else None
             context, windows = await run_document_scout(sha, store, llm, pages=pages)
             fillable = [w for w in windows if w.node_kind == "FILLABLE_SECTION"]
+            _tlog(f"Scout complete -> framework='{context.framework_code}', {len(fillable)} fillable sections found.")
 
             sections: list[SectionRequirementContract] = []
             gates: list[EligibilityGateRule] = []
@@ -218,13 +224,30 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
                 for win in fillable:
                     sections.append(_build_stage0_preview_contract(win, sha, store))
                     traces[win.section_code] = SectionExecutionTrace(section_code=win.section_code, final_status="PREVIEW")
+                _tlog(f"Preview built for {len(sections)} sections (0 LLM calls).")
             else:
                 assert llm is not None
                 sem = asyncio.Semaphore(max(1, cfg.RUNPOD_MAX_CONCURRENT_REQUESTS))
+                done_count = 0
+                total_count = len(fillable)
+
+                def _on_loop_event(ev: dict[str, Any]) -> None:
+                    kind = ev.get("event", "")
+                    sec_code = ev.get("section_code", "?")
+                    if kind == "cache_hit":
+                        _tlog(f"  [{sec_code}] checkpoint hit (reusing verified contract)")
+                    elif kind == "act_start":
+                        _tlog(f"  [{sec_code}] Round {ev.get('round')} ACT -> calling RunPod LLM...")
+                    elif kind == "observe_done":
+                        passed = ev.get("passed")
+                        errs = ev.get("errors") or []
+                        status_txt = "PASS" if passed else f"RETRY ({len(errs)} issues)"
+                        _tlog(f"  [{sec_code}] Round {ev.get('round')} OBSERVE -> {status_txt}")
 
                 async def _run_one(win: SectionWindow):
+                    nonlocal done_count
                     async with sem:
-                        return await run_section_loop_engineered(
+                        res = await run_section_loop_engineered(
                             window=win,
                             pdf_sha256=sha,
                             pdf_filename=display_name,
@@ -234,11 +257,16 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
                             checkpoint_dir=base_dir / "checkpoints",
                             max_outer_rounds=cfg.MAX_OUTER_ROUNDS,
                             max_tool_steps=cfg.MAX_TOOL_STEPS_PER_ROUND,
+                            on_event=_on_loop_event,
                         )
+                        done_count += 1
+                        _tlog(f"Progress: {done_count}/{total_count} done ({win.section_code} -> {res[0].verification_status})")
+                        return res
 
                 results = await asyncio.gather(*(_run_one(w) for w in fillable), return_exceptions=True)
                 for win, item in zip(fillable, results):
                     if isinstance(item, Exception):
+                        _tlog(f"  [{win.section_code}] ERROR: {item}")
                         sections.append(
                             SectionRequirementContract(
                                 section_code=win.section_code,
@@ -262,6 +290,7 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
                     gates.extend(g_list)
                     traces[sec.section_code] = tr
 
+            _tlog("Linking cross-section variable graph & saving to Vault + Postgres + Qdrant (BAAI)...")
             bundle = link_and_audit_bundle(
                 context=context,
                 source_files=[display_name],
@@ -272,6 +301,7 @@ def create_app(data_dir: Path | None = None, settings: SandboxSettings | None = 
             receipt = await triple_store.save_bundle(bundle)
             pdf_sha_by_fw[bundle.context.framework_code] = sha
             _save_sha_index()
+            _tlog(f"DONE '{bundle.context.framework_code}' -> {receipt}")
             return {"receipt": receipt, "bundle": bundle.model_dump(), "pdf_sha256": sha, "mode": mode}
         except TemplatePerceptionError as exc:
             raise HTTPException(400, str(exc)) from exc

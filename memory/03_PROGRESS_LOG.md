@@ -14,9 +14,13 @@
   - `src/evals/{golden_schema,deterministic_checks,llm_judge,runner}.py` + `tests/fixtures/{golden_dataset_nba.json,make_companion_pq_pdf.py}`
   - `src/api.py`, `src/ui/gateway_studio.html`, `src/pipeline.py`, `src/cli.py` (Split-pane Document Gateway Studio UI on `http://127.0.0.1:8090`)
 
+- [x] Switched live runtime stores (`src/api.py`, `src/cli.py`, `src/pipeline.py`) from `deterministic_hash_embedding` to real `BAAI/bge-base-en-v1.5` (`fastembed` 768-dim) while keeping offline unit tests fast on hash fallback.
+- [x] Added `python -m src.cli reindex --framework <FW_CODE>` (0 LLM calls) and re-embedded all 114 NBA GAPC V4.0 sections + 3 pre-qualifier gates into Docker Qdrant (`agent_lab_template_vectors`, `agent_lab_prequal_vectors`) & Docker Postgres (`agent_lab_db`).
+- [x] Verified live semantic search in `agent_lab_template_vectors` using synonym-only queries (`"course exit survey..."` -> `#1 9.3.1`, `"final year major engineering project..."` -> `#1 2.2 Capstone Project`).
+
 ## In Progress
-- [ ] Running full `pytest` verification suite & handing over the live **Document Gateway Studio UI** (`http://127.0.0.1:8090`) so Human Partner can test Stage 0 Preview (`0` LLM calls) and Full `muse-glimmer-1.5-30b` Agentic Loop (`Pages 6, 14, 35` -> Full PDF).
+- [ ] User reviewing Pillar 1 outputs & Qdrant semantic vectors before starting Pillar 2 & 3 architecture design.
 
 ## Up Next
-- [ ] Copy RunPod `LLM_BASE_URL` + `LLM_API_KEY` into `niriksha_agent_lab/.env` and test `Pages 6, 14, 35` live on `muse-glimmer-1.5-30b` inside the Studio UI!
 - [ ] Test colleague's NAAC PDF when received to confirm multi-framework zero-hardcoding.
+- [ ] Design **Pillar 2 (Single-Pool Source Ingestion + RBAC-Scoped Fact Ledger + Criterion 2 17-SDG Matrix)** and **Pillar 3 (Verified Draft Generation)**.
