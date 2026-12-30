@@ -1,0 +1,264 @@
+{
+  "section_id": "6.2",
+  "requirements": [
+    {
+      "id": "6.2",
+      "parent_id": null,
+      "title": "Research and Development Activities",
+      "marks": 60.0,
+      "types": [
+        "table",
+        "narrative",
+        "calculation"
+      ],
+      "instructions": "Section 6.2 covers Research and Development Activities, comprising subsections 6.2.1 to 6.2.6.",
+      "tables": [],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "Research and Development Activities"
+    },
+    {
+      "id": "6.2.1",
+      "parent_id": "6.2",
+      "title": "Academic Research",
+      "marks": 10.0,
+      "types": [
+        "table",
+        "narrative"
+      ],
+      "instructions": "Provide details of compiled list including research papers, available online or in hard-copy, from reputable publishers and should be list of Scopus/WoS. Only papers with the faculty member's affiliation aligned with the current institution are considered. Each entry in the comprehensive list includes details such as DOI, publisher, and month/year of publication.",
+      "tables": [
+        {
+          "table_id": "6.2.1.1",
+          "title": "Faculty publication details",
+          "column": [
+            "S.N.",
+            "Item",
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "row_groups": [
+            "1 - No. of peer reviewed journal papers published",
+            "2 - No. of peer reviewed conference papers published",
+            "3 - No. of books/book chapters published"
+          ],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [
+        "Only papers with the faculty member's affiliation aligned with the current institution are considered.",
+        "Papers must be from reputable publishers and should be list of Scopus/WoS."
+      ],
+      "search_query": "faculty publication details peer reviewed journal conference papers books"
+    },
+    {
+      "id": "6.2.2",
+      "parent_id": "6.2",
+      "title": "Ph.D. Student Details",
+      "marks": 5.0,
+      "types": [
+        "table"
+      ],
+      "instructions": "No. of Ph.D. students' enrollment and graduated in the Department during the assessment period.",
+      "tables": [
+        {
+          "table_id": "6.2.2.1",
+          "title": "Ph.D. details",
+          "column": [
+            "S.N.",
+            "Item",
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "row_groups": [
+            "1 - No. of students enrolled for Ph.D. in the Department",
+            "2 - No. of Ph.D. students graduated in the Department"
+          ],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "Ph.D. students enrolled graduated department"
+    },
+    {
+      "id": "6.2.3",
+      "parent_id": "6.2",
+      "title": "Development Activities",
+      "marks": 10.0,
+      "types": [
+        "narrative"
+      ],
+      "instructions": "Provide details of patents granted/published, working models, and prototypes developed by faculty members in the last 3 years.",
+      "tables": [],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "patents granted published working models prototypes faculty"
+    },
+    {
+      "id": "6.2.4",
+      "parent_id": "6.2",
+      "title": "Sponsored Research Project",
+      "marks": 15.0,
+      "types": [
+        "table",
+        "calculation"
+      ],
+      "instructions": "Provide details of funded research projects from the external sources including Corporate Social Responsibility (CSR). List includes Principal Investigator (PI), Co-PI name, name of the dept where project is sanctioned, project title, funding agency, sanctioned amount, duration and sanctioned year. Also, provide the cumulative funding amount received during CAYm1, CAYm2, and CAYm3. Please do not give duplicate data from the sections 6.2.5 and 6.2.6.",
+      "tables": [
+        {
+          "table_id": "6.2.4.1",
+          "title": "List of sponsored research projects received from external agencies",
+          "column": [
+            "S.N.",
+            "PI name",
+            "Co-PI names if any",
+            "Name of the Dept., where project is sanctioned",
+            "Project title*",
+            "Name of the Funding agency",
+            "Duration of the project",
+            "Amount (Lacs)"
+          ],
+          "row_groups": [
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "summary_rows": [
+            "Amount received (Rs.)",
+            "Total Amount (Lacs) Received for the Past 3 Years"
+          ]
+        }
+      ],
+      "scoring_rules": [
+        "Amount >20 Lacs – 15 Marks",
+        "Amount >16 Lacs and < 20 lacs – 12 Marks",
+        "Amount >12 Lacs and < 16 lacs – 9 Marks",
+        "Amount > 8 Lacs and < 12 lacs – 6 Marks",
+        "Amount > 4 Lacs and < 8 lacs – 3 Marks",
+        "Amount > 1 Lacs and < 4 lacs – 1 Mark",
+        "Amount < 1 Lac – 0 Mark"
+      ],
+      "calculations": [
+        "Provide the cumulative funding amount received during CAYm1, CAYm2, and CAYm3.",
+        "Total Amount (Lacs) Received for the Past 3 Years"
+      ],
+      "constraints": [
+        "Do not give duplicate data from the sections 6.2.5 and 6.2.6.",
+        "Note*: Only sponsored research projects will be considered. Infrastructure-based projects will not be considered here."
+      ],
+      "search_query": "sponsored research projects external agencies funding amount"
+    },
+    {
+      "id": "6.2.5",
+      "parent_id": "6.2",
+      "title": "Consultancy Work",
+      "marks": 15.0,
+      "types": [
+        "table",
+        "calculation"
+      ],
+      "instructions": "Provide details of consultancy projects from the external sources. List includes Principal Investigator (PI), Co-PI name, name of the dept where project is sanctioned, project title, funding agency, sanctioned amount, duration and sanctioned year. Also, provide the cumulative funding amount received during CAYm1, CAYm2, and CAYm3. Please do not give duplicate data from the sections 6.2.4 and 6.2.6.",
+      "tables": [
+        {
+          "table_id": "6.2.5.1",
+          "title": "List of consultancy projects received from external agencies",
+          "column": [
+            "S.N.",
+            "PI name",
+            "Co-PI names if any",
+            "Name of the Dept., where project is sanctioned",
+            "Project title*",
+            "Name of the Funding agency",
+            "Duration of the project",
+            "Amount (Lacs)"
+          ],
+          "row_groups": [
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "summary_rows": [
+            "Amount received (Rs.)",
+            "Total amount (Lacs) received for the past 3 years"
+          ]
+        }
+      ],
+      "scoring_rules": [
+        "Amount >20 Lacs – 15 Marks",
+        "Amount >16 Lacs and < 20 lacs – 12 Marks",
+        "Amount >12 Lacs and < 16 lacs – 9 Marks",
+        "Amount > 8 Lacs and < 12 lacs – 6 Marks",
+        "Amount > 4 Lacs and < 8 lacs – 3 Marks",
+        "Amount > 1 Lacs and < 4 lacs – 1 Mark",
+        "Amount < 1 Lac – 0 Mark"
+      ],
+      "calculations": [
+        "Provide the cumulative funding amount received during CAYm1, CAYm2, and CAYm3.",
+        "Total amount (Lacs) received for the past 3 years"
+      ],
+      "constraints": [
+        "Do not give duplicate data from the sections 6.2.4 and 6.2.6.",
+        "Note*: Only consultancy projects will be considered. Infrastructure-based projects will not be considered here."
+      ],
+      "search_query": "consultancy projects external agencies funding amount"
+    },
+    {
+      "id": "6.2.6",
+      "parent_id": "6.2",
+      "title": "Institution Seed Money or Internal Research Grant to its Faculty for Research Work",
+      "marks": 5.0,
+      "types": [
+        "table",
+        "calculation"
+      ],
+      "instructions": "Provide details of faculty members received Institution seed money grants to its faculty for research work. Also, provide the cumulative funding amount received and utilized during CAYm1, CAYm2, and CAYm3. Please do not give duplicate data from the sections 6.2.4 and 6.2.5. The outcomes of the project are no. of publications, no. of working models/prototypes, no. of Ph.D. students graduated, no. of M.E students graduated, amount generated, etc.",
+      "tables": [
+        {
+          "table_id": "6.2.6.1",
+          "title": "List of faculty members received seed money or internal research grant from the institution",
+          "column": [
+            "S.N.",
+            "Faculty name",
+            "Project title/ Support for Activity",
+            "Duration",
+            "Amount (Lacs)",
+            "Amount Utilized (Lacs)",
+            "Outcomes of the project"
+          ],
+          "row_groups": [
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "summary_rows": [
+            "Amount received (Rs.)",
+            "Total amount (Lacs) received for the past 3 years"
+          ]
+        }
+      ],
+      "scoring_rules": [
+        "Amount received (3 marks): Amount > 6 Lacs – 3 Marks",
+        "Amount received (3 marks): Amount > 4 Lacs and < 6 lacs – 2 Marks",
+        "Amount received (3 marks): Amount > 2 Lacs and < 4 lacs – 1 Mark",
+        "Amount received (3 marks): Amount < 1 Lac – 0 Mark",
+        "Amount utilized (2 marks)."
+      ],
+      "calculations": [
+        "Provide the cumulative funding amount received and utilized during CAYm1, CAYm2, and CAYm3.",
+        "Total amount (Lacs) received for the past 3 years"
+      ],
+      "constraints": [
+        "Do not give duplicate data from the sections 6.2.4 and 6.2.5."
+      ],
+      "search_query": "institution seed money internal research grant faculty amount utilized"
+    }
+  ]
+}

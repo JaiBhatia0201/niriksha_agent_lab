@@ -1,0 +1,302 @@
+{
+  "section_id": "6.1",
+  "requirements": [
+    {
+      "id": "6.1",
+      "parent_id": null,
+      "title": "Professional Development Activities",
+      "marks": 60.0,
+      "types": [],
+      "instructions": "",
+      "tables": [],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "Professional Development Activities faculty"
+    },
+    {
+      "id": "6.1.1",
+      "parent_id": "6.1",
+      "title": "Memberships in Profession Societies at National/International Levels",
+      "marks": 5.0,
+      "types": [
+        "table"
+      ],
+      "instructions": "(Provide details of faculty members, who have active recognized professional memberships and their positions and contributions to professional societies during the assessment period.)",
+      "tables": [
+        {
+          "table_id": "6.1.1.1",
+          "title": "List of faculty members and their memberships.",
+          "column": [
+            "S.N.",
+            "Name of the Faculty",
+            "Name of the Professional Society /Body at National and International Level",
+            "Name of the Grade/ Level/Position"
+          ],
+          "row_groups": [],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "faculty professional society memberships national international"
+    },
+    {
+      "id": "6.1.2",
+      "parent_id": "6.1",
+      "title": "Faculty as Resource Persons or Participants in STTPs/FDPs",
+      "marks": 10.0,
+      "types": [],
+      "instructions": "",
+      "tables": [],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "faculty resource persons participants STTP FDP"
+    },
+    {
+      "id": "6.1.2.1",
+      "parent_id": "6.1.2",
+      "title": "Faculty as Resource Persons in STTPs/FDPs",
+      "marks": 5.0,
+      "types": [
+        "table"
+      ],
+      "instructions": "(Provide details of the faculty involved as resource persons in STTP/FDP events during the assessment period.)",
+      "tables": [
+        {
+          "table_id": "6.1.2.1.1",
+          "title": "List of faculty members as resource person in STTP/FDP events.",
+          "column": [
+            "S.N.",
+            "Name of the Faculty as Resource Person",
+            "Name of the STTP/FDP",
+            "Date",
+            "Location",
+            "Organized by"
+          ],
+          "row_groups": [
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "faculty resource persons STTP FDP events"
+    },
+    {
+      "id": "6.1.2.2",
+      "parent_id": "6.1.2",
+      "title": "Faculty Members’ Participation in STTPs/FDPs",
+      "marks": 5.0,
+      "types": [
+        "table",
+        "calculation"
+      ],
+      "instructions": "(Provide details of faculty participated in STTP/FDP events during the assessment period with special reference to the faculty competency for the program under consideration for accreditation. Please do not give duplicate data from the section 6.1.4.)",
+      "tables": [
+        {
+          "table_id": "6.1.2.2.1",
+          "title": "List of faculty members participated in STTP/FDP events.",
+          "column": [
+            "S.N.",
+            "Name of the Faculty as Resource Person or Participant",
+            "Max. 5 per Faculty - CAYm1",
+            "Max. 5 per Faculty - CAYm2",
+            "Max. 5 per Faculty - CAYm3"
+          ],
+          "row_groups": [],
+          "summary_rows": [
+            "Sum",
+            "RDF=Number of faculty required to comply with the 20:1 student-faculty ratio in the Department alone, as per section 5.1 of SAR (RDF=DS/20).",
+            "Assessment Points (AP)= (Sum/(0.5* RDF)) (Points limited to 5 for each assessment year)",
+            "Average assessment points over 3 years= ((AP_1+AP_2+AP_3)/3) (Marks limited to 5 over the assessment period)"
+          ]
+        }
+      ],
+      "scoring_rules": [
+        "A Faculty scores maximum five points for participation",
+        "Participation in 2 to 5 days Faculty/ Faculty development program: 3 Points",
+        "Participation in >5 days Faculty/ Faculty development program: 5 points.",
+        "Points limited to 5 for each assessment year",
+        "Marks limited to 5 over the assessment period"
+      ],
+      "calculations": [
+        "RDF=Number of faculty required to comply with the 20:1 student-faculty ratio in the Department alone, as per section 5.1 of SAR (RDF=DS/20).",
+        "Assessment Points (AP)= (Sum/(0.5* RDF))",
+        "Average assessment points over 3 years= ((AP_1+AP_2+AP_3)/3)"
+      ],
+      "constraints": [
+        "1. We need to consider all students (DS) in the department alone to determine the RDF value (Number of faculty required to comply with the 20:1 student-faculty ratio in the Department).",
+        "2. Faculty members who participated in the FDP/STP programs at the parent institute will not be counted. Only participation in external programs will be considered.",
+        "Do not give duplicate data from the section 6.1.4."
+      ],
+      "search_query": "faculty participation STTP FDP duration points"
+    },
+    {
+      "id": "6.1.3",
+      "parent_id": "6.1",
+      "title": "Faculty Contribution in Development of SWAYAM MOOCs and other E-Content",
+      "marks": 5.0,
+      "types": [
+        "table"
+      ],
+      "instructions": "(Provide details of faculty members developed courses for various educational initiatives, including SWAYAM MOOCs/SWAYM PLUS/NPTEL, e-PG Pathshala and other e-contents during the assessment period.)",
+      "tables": [
+        {
+          "table_id": "6.1.3.1",
+          "title": "List of faculty members developed MOOC course for the past 3 years.",
+          "column": [
+            "S.N.",
+            "Name of the Faculty",
+            "Name of the Course Developed and available online on Swayam platform by your Department faculty"
+          ],
+          "row_groups": [],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "faculty developed SWAYAM MOOC e-content courses"
+    },
+    {
+      "id": "6.1.4",
+      "parent_id": "6.1",
+      "title": "Faculty Certification of MOOCs through SWAYAM, etc.",
+      "marks": 10.0,
+      "types": [
+        "table"
+      ],
+      "instructions": "(Provide details of faculty members, who have obtained MOOCs (Massive Open Online Courses) certification through platforms like SWAYAM/SWAYM PLUS/NPTEL and other approved programs during the assessment period.)",
+      "tables": [
+        {
+          "table_id": "6.1.4.1",
+          "title": "List of faculty members obtained certification of MOOCs for the past 3 years.",
+          "column": [
+            "S.N.",
+            "Name of the Faculty",
+            "Name of Course Passed",
+            "Course Offered by (agency)",
+            "Grade obtained if any"
+          ],
+          "row_groups": [],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "faculty MOOC certification SWAYAM NPTEL"
+    },
+    {
+      "id": "6.1.5",
+      "parent_id": "6.1",
+      "title": "FDP/STTP Organized by the Department",
+      "marks": 10.0,
+      "types": [
+        "table"
+      ],
+      "instructions": "(Provide details of the number of faculty development programs and short-term training programs organized by the department individually or in collaboration with other departments over the past 3 years.)",
+      "tables": [
+        {
+          "table_id": "6.1.5.1",
+          "title": "List of FDPs/STPs organized by Department for the past 3 years.",
+          "column": [
+            "S.N.",
+            "Name of the Program",
+            "Date of the Program",
+            "Duration of the Program",
+            "Name of the Speaker & Designation",
+            "Name of the Organization",
+            "No. of People Attended"
+          ],
+          "row_groups": [
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [
+        "2 points per FDP/STTP, with a maximum of 4 marks per assessment year and a total maximum of 10 marks"
+      ],
+      "calculations": [],
+      "constraints": [
+        "The minimum duration of FDP/STTP is 5 days."
+      ],
+      "search_query": "department organized FDP STTP programs"
+    },
+    {
+      "id": "6.1.6",
+      "parent_id": "6.1",
+      "title": "Faculty Support in Student Innovative Projects",
+      "marks": 10.0,
+      "types": [
+        "table"
+      ],
+      "instructions": "(Provide details of faculty supports as a mentor, facilitator, etc. in student innovation projects in various events like hackathons, codeathons, ideathons, open research, etc.)",
+      "tables": [
+        {
+          "table_id": "6.1.6.1",
+          "title": "List of faculty members involved in student innovative projects.",
+          "column": [
+            "S.N.",
+            "Name of the Faculty",
+            "Name of the Event",
+            "Date of Event",
+            "Place of Event",
+            "Website Link if any"
+          ],
+          "row_groups": [
+            "CAYm1",
+            "CAYm2",
+            "CAYm3"
+          ],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "faculty support student innovative projects hackathon"
+    },
+    {
+      "id": "6.1.7",
+      "parent_id": "6.1",
+      "title": "Faculty Internship/Training/Collaboration with Industry",
+      "marks": 10.0,
+      "types": [
+        "table",
+        "narrative"
+      ],
+      "instructions": "(Provide details of faculty members who have undergone internships or training in industry and research organizations, or a list of faculty members who are actively collaborating with industry. The outcomes of internships, training, and collaborations including the number of programs organized for students and faculty members, the development of working models and prototypes, the publication of joint research papers, the number of funded projects received, etc. for the assessment period.)",
+      "tables": [
+        {
+          "table_id": "6.1.7.1",
+          "title": "Faculty internship/training/collaboration details.",
+          "column": [
+            "S.N.",
+            "Name of the Faculty",
+            "Name of the Internship/Training/Collaboration",
+            "Name of the Company & Place",
+            "Duration",
+            "Outcomes of Internship/Training/Collaboration"
+          ],
+          "row_groups": [],
+          "summary_rows": []
+        }
+      ],
+      "scoring_rules": [],
+      "calculations": [],
+      "constraints": [],
+      "search_query": "faculty internship training industry collaboration outcomes"
+    }
+  ]
+}
